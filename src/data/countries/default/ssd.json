@@ -305,6 +305,14 @@
             ".ss"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0646\u0648\u0628 \u0627\u0644\u0633\u0648\u062f\u0627\u0646",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062c\u0646\u0648\u0628 \u0627\u0644\u0633\u0648\u062f\u0627\u0646"
+            },
+            "bre": {
+                "common": "Soudan ar Su",
+                "official": "Republik Soudan ar Su"
+            },
             "ces": {
                 "common": "Ji\u017en\u00ed S\u00fad\u00e1n",
                 "official": "Jihos\u00fad\u00e1nsk\u00e1 republika"
@@ -373,9 +381,17 @@
                 "common": "Sud\u00e1n del Sur",
                 "official": "Rep\u00fablica de Sud\u00e1n del Sur"
             },
+            "srp": {
+                "common": "Ju\u017eni Sudan",
+                "official": "Republika Ju\u017eni Sudan"
+            },
             "swe": {
                 "common": "Sydsudan",
                 "official": "Republiken Sydsudan"
+            },
+            "tur": {
+                "common": "G\u00fcney Sudan",
+                "official": "G\u00fcney Sudan Cumhuriyeti"
             },
             "urd": {
                 "common": "\u062c\u0646\u0648\u0628\u06cc \u0633\u0648\u0688\u0627\u0646",
@@ -629,6 +645,14 @@
         ".ss"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0646\u0648\u0628 \u0627\u0644\u0633\u0648\u062f\u0627\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062c\u0646\u0648\u0628 \u0627\u0644\u0633\u0648\u062f\u0627\u0646"
+        },
+        "bre": {
+            "common": "Soudan ar Su",
+            "official": "Republik Soudan ar Su"
+        },
         "ces": {
             "common": "Ji\u017en\u00ed S\u00fad\u00e1n",
             "official": "Jihos\u00fad\u00e1nsk\u00e1 republika"
@@ -697,9 +721,17 @@
             "common": "Sud\u00e1n del Sur",
             "official": "Rep\u00fablica de Sud\u00e1n del Sur"
         },
+        "srp": {
+            "common": "Ju\u017eni Sudan",
+            "official": "Republika Ju\u017eni Sudan"
+        },
         "swe": {
             "common": "Sydsudan",
             "official": "Republiken Sydsudan"
+        },
+        "tur": {
+            "common": "G\u00fcney Sudan",
+            "official": "G\u00fcney Sudan Cumhuriyeti"
         },
         "urd": {
             "common": "\u062c\u0646\u0648\u0628\u06cc \u0633\u0648\u0688\u0627\u0646",

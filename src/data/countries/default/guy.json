@@ -294,6 +294,14 @@
         ".gy"
     ],
     "translations": {
+        "ara": {
+            "common": "\u063a\u064a\u0627\u0646\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u064a\u0627\u0646\u0627 \u0627\u0644\u062a\u0639\u0627\u0648\u0646\u064a\u0629"
+        },
+        "bre": {
+            "common": "Guyana",
+            "official": "Republik Kevelourel Gwiana"
+        },
         "ces": {
             "common": "Guyana",
             "official": "Kooperativn\u00ed republika Guyana"
@@ -362,9 +370,17 @@
             "common": "Guyana",
             "official": "Rep\u00fablica Cooperativa de Guyana"
         },
+        "srp": {
+            "common": "Gvajana",
+            "official": "Kooperativna Republika Gvajana"
+        },
         "swe": {
             "common": "Guyana",
             "official": "Kooperativa republiken Guyana"
+        },
+        "tur": {
+            "common": "Guyana",
+            "official": "Guyana Kooperatif Cumhuriyeti"
         },
         "urd": {
             "common": "\u06af\u06cc\u0627\u0646\u0627",

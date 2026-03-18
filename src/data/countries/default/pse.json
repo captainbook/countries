@@ -454,6 +454,14 @@
             "\u0641\u0644\u0633\u0637\u064a\u0646."
         ],
         "translations": {
+            "ara": {
+                "common": "\u0641\u0644\u0633\u0637\u064a\u0646",
+                "official": "\u062f\u0648\u0644\u0629 \u0641\u0644\u0633\u0637\u064a\u0646"
+            },
+            "bre": {
+                "common": "Palestina",
+                "official": "Stad Palestina"
+            },
             "ces": {
                 "common": "Palestina",
                 "official": "St\u00e1t Palestina"
@@ -488,7 +496,7 @@
             },
             "jpn": {
                 "common": "\u30d1\u30ec\u30b9\u30c1\u30ca",
-                "official": "\u30d1\u30ec\u30b9\u30c1\u30ca\u81ea\u6cbb\u653f\u5e9c"
+                "official": "\u30d1\u30ec\u30b9\u30c1\u30ca"
             },
             "kor": {
                 "common": "\ud314\ub808\uc2a4\ud0c0\uc778",
@@ -522,9 +530,17 @@
                 "common": "Palestina",
                 "official": "Estado de Palestina"
             },
+            "srp": {
+                "common": "Palestina",
+                "official": "Dr\u017eava Palestina"
+            },
             "swe": {
                 "common": "Palestina",
                 "official": "Palestina"
+            },
+            "tur": {
+                "common": "Filistin",
+                "official": "Filistin Devleti"
             },
             "urd": {
                 "common": "\u0641\u0644\u0633\u0637\u06cc\u0646",
@@ -634,6 +650,14 @@
         "\u0641\u0644\u0633\u0637\u064a\u0646."
     ],
     "translations": {
+        "ara": {
+            "common": "\u0641\u0644\u0633\u0637\u064a\u0646",
+            "official": "\u062f\u0648\u0644\u0629 \u0641\u0644\u0633\u0637\u064a\u0646"
+        },
+        "bre": {
+            "common": "Palestina",
+            "official": "Stad Palestina"
+        },
         "ces": {
             "common": "Palestina",
             "official": "St\u00e1t Palestina"
@@ -702,9 +726,17 @@
             "common": "Palestina",
             "official": "Estado de Palestina"
         },
+        "srp": {
+            "common": "Palestina",
+            "official": "Dr\u017eava Palestina"
+        },
         "swe": {
             "common": "Palestina",
             "official": "Palestina"
+        },
+        "tur": {
+            "common": "Filistin",
+            "official": "Filistin Devleti"
         },
         "urd": {
             "common": "\u0641\u0644\u0633\u0637\u06cc\u0646",
@@ -965,6 +997,14 @@
             "\u0641\u0644\u0633\u0637\u064a\u0646."
         ],
         "translations": {
+            "ara": {
+                "common": "\u0641\u0644\u0633\u0637\u064a\u0646",
+                "official": "\u062f\u0648\u0644\u0629 \u0641\u0644\u0633\u0637\u064a\u0646"
+            },
+            "bre": {
+                "common": "Palestina",
+                "official": "Stad Palestina"
+            },
             "ces": {
                 "common": "Palestina",
                 "official": "St\u00e1t Palestina"
@@ -999,7 +1039,7 @@
             },
             "jpn": {
                 "common": "\u30d1\u30ec\u30b9\u30c1\u30ca",
-                "official": "\u30d1\u30ec\u30b9\u30c1\u30ca\u81ea\u6cbb\u653f\u5e9c"
+                "official": "\u30d1\u30ec\u30b9\u30c1\u30ca"
             },
             "kor": {
                 "common": "\ud314\ub808\uc2a4\ud0c0\uc778",
@@ -1033,9 +1073,17 @@
                 "common": "Palestina",
                 "official": "Estado de Palestina"
             },
+            "srp": {
+                "common": "Palestina",
+                "official": "Dr\u017eava Palestina"
+            },
             "swe": {
                 "common": "Palestina",
                 "official": "Palestina"
+            },
+            "tur": {
+                "common": "Filistin",
+                "official": "Filistin Devleti"
             },
             "urd": {
                 "common": "\u0641\u0644\u0633\u0637\u06cc\u0646",

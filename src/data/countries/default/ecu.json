@@ -293,6 +293,14 @@
         ".ec"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0625\u0643\u0648\u0627\u062f\u0648\u0631",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0625\u0643\u0648\u0627\u062f\u0648\u0631"
+        },
+        "bre": {
+            "common": "Ecuador",
+            "official": "Republik Ecuador"
+        },
         "ces": {
             "common": "Ekv\u00e1dor",
             "official": "Ekv\u00e1dorsk\u00e1 republika"
@@ -365,9 +373,17 @@
             "common": "Ecuador",
             "official": "Rep\u00fablica del Ecuador"
         },
+        "srp": {
+            "common": "Ekvador",
+            "official": "Republika Ekvador"
+        },
         "swe": {
             "common": "Ecuador",
             "official": "Republiken Ecuador"
+        },
+        "tur": {
+            "common": "Ekvador",
+            "official": "Ekvador Cumhuriyeti"
         },
         "urd": {
             "common": "\u0627\u06cc\u06a9\u0648\u0627\u0688\u0648\u0631",

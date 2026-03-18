@@ -53,12 +53,8 @@
     "brk_diff": "0",
     "brk_group": "",
     "brk_name": "Heard I. and McDonald Is.",
-    "calling_codes": [
-        ""
-    ],
-    "capital": [
-        ""
-    ],
+    "calling_codes": [],
+    "capital": [],
     "capital_rinvex": "",
     "cca2": "HM",
     "cca3": "HMD",
@@ -114,12 +110,8 @@
         "brk_diff": "0",
         "brk_group": "",
         "brk_name": "Heard I. and McDonald Is.",
-        "calling_codes": [
-            ""
-        ],
-        "capital": [
-            ""
-        ],
+        "calling_codes": [],
+        "capital": [],
         "cca2": "HM",
         "cca3": "HMD",
         "ccn3": "334",
@@ -200,9 +192,7 @@
         "homepart": "-99",
         "idd": {
             "root": "",
-            "suffixes": [
-                ""
-            ]
+            "suffixes": []
         },
         "income_grp": "5. Low income",
         "independent": null,
@@ -293,6 +283,14 @@
             ".aq"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f",
+                "official": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f"
+            },
+            "bre": {
+                "common": "Inizi Heard ha McDonald",
+                "official": "Enez Heard hag Inizi McDonald"
+            },
             "ces": {
                 "common": "Heard\u016fv ostrov a McDonaldovy ostrovy",
                 "official": "Heard\u016fv ostrov a McDonaldovy ostrovy"
@@ -311,7 +309,7 @@
             },
             "fra": {
                 "common": "\u00celes Heard-et-MacDonald",
-                "official": "Des \u00eeles Heard et McDonald"
+                "official": "\u00celes Heard-et-MacDonald"
             },
             "hrv": {
                 "common": "Otok Heard i oto\u010dje McDonald",
@@ -327,7 +325,7 @@
             },
             "jpn": {
                 "common": "\u30cf\u30fc\u30c9\u5cf6\u3068\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6",
-                "official": "\u30cf\u30fc\u30c9\u5cf6\u3068\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6"
+                "official": "\u30cf\u30fc\u30c9\u5cf6\u30fb\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud5c8\ub4dc \ub9e5\ub3c4\ub110\ub4dc \uc81c\ub3c4",
@@ -361,9 +359,17 @@
                 "common": "Islas Heard y McDonald",
                 "official": "Islas Heard y McDonald"
             },
+            "srp": {
+                "common": "Herdovo ostrvo i Makdonaldova ostrva",
+                "official": "Herdovo ostrvo i Makdonaldova ostrva"
+            },
             "swe": {
                 "common": "Heard- och McDonald\u00f6arna",
                 "official": "Heard- och McDonald\u00f6arna"
+            },
+            "tur": {
+                "common": "Heard Adas\u0131 ve McDonald Adalar\u0131",
+                "official": "Heard Adas\u0131 ve McDonald Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u06cc\u0631\u06c1 \u06c1\u0631\u0688 \u0648 \u062c\u0632\u0627\u0626\u0631 \u0645\u06a9\u0688\u0648\u0646\u0644\u0688",
@@ -509,9 +515,7 @@
     "homepart": "-99",
     "idd": {
         "root": "",
-        "suffixes": [
-            ""
-        ]
+        "suffixes": []
     },
     "income_grp": "5. Low income",
     "independent": {
@@ -565,12 +569,8 @@
         "brk_diff": "0",
         "brk_group": "",
         "brk_name": "Heard I. and McDonald Is.",
-        "calling_codes": [
-            ""
-        ],
-        "capital": [
-            ""
-        ],
+        "calling_codes": [],
+        "capital": [],
         "cca2": "HM",
         "cca3": "HMD",
         "ccn3": "334",
@@ -651,9 +651,7 @@
         "homepart": "-99",
         "idd": {
             "root": "",
-            "suffixes": [
-                ""
-            ]
+            "suffixes": []
         },
         "income_grp": "5. Low income",
         "independent": null,
@@ -744,6 +742,14 @@
             ".aq"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f",
+                "official": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f"
+            },
+            "bre": {
+                "common": "Inizi Heard ha McDonald",
+                "official": "Enez Heard hag Inizi McDonald"
+            },
             "ces": {
                 "common": "Heard\u016fv ostrov a McDonaldovy ostrovy",
                 "official": "Heard\u016fv ostrov a McDonaldovy ostrovy"
@@ -762,7 +768,7 @@
             },
             "fra": {
                 "common": "\u00celes Heard-et-MacDonald",
-                "official": "Des \u00eeles Heard et McDonald"
+                "official": "\u00celes Heard-et-MacDonald"
             },
             "hrv": {
                 "common": "Otok Heard i oto\u010dje McDonald",
@@ -778,7 +784,7 @@
             },
             "jpn": {
                 "common": "\u30cf\u30fc\u30c9\u5cf6\u3068\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6",
-                "official": "\u30cf\u30fc\u30c9\u5cf6\u3068\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6"
+                "official": "\u30cf\u30fc\u30c9\u5cf6\u30fb\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud5c8\ub4dc \ub9e5\ub3c4\ub110\ub4dc \uc81c\ub3c4",
@@ -812,9 +818,17 @@
                 "common": "Islas Heard y McDonald",
                 "official": "Islas Heard y McDonald"
             },
+            "srp": {
+                "common": "Herdovo ostrvo i Makdonaldova ostrva",
+                "official": "Herdovo ostrvo i Makdonaldova ostrva"
+            },
             "swe": {
                 "common": "Heard- och McDonald\u00f6arna",
                 "official": "Heard- och McDonald\u00f6arna"
+            },
+            "tur": {
+                "common": "Heard Adas\u0131 ve McDonald Adalar\u0131",
+                "official": "Heard Adas\u0131 ve McDonald Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u06cc\u0631\u06c1 \u06c1\u0631\u0688 \u0648 \u062c\u0632\u0627\u0626\u0631 \u0645\u06a9\u0688\u0648\u0646\u0644\u0688",
@@ -925,6 +939,14 @@
         ".aq"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f",
+            "official": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f"
+        },
+        "bre": {
+            "common": "Inizi Heard ha McDonald",
+            "official": "Enez Heard hag Inizi McDonald"
+        },
         "ces": {
             "common": "Heard\u016fv ostrov a McDonaldovy ostrovy",
             "official": "Heard\u016fv ostrov a McDonaldovy ostrovy"
@@ -993,9 +1015,17 @@
             "common": "Islas Heard y McDonald",
             "official": "Islas Heard y McDonald"
         },
+        "srp": {
+            "common": "Herdovo ostrvo i Makdonaldova ostrva",
+            "official": "Herdovo ostrvo i Makdonaldova ostrva"
+        },
         "swe": {
             "common": "Heard- och McDonald\u00f6arna",
             "official": "Heard- och McDonald\u00f6arna"
+        },
+        "tur": {
+            "common": "Heard Adas\u0131 ve McDonald Adalar\u0131",
+            "official": "Heard Adas\u0131 ve McDonald Adalar\u0131"
         },
         "urd": {
             "common": "\u062c\u0632\u06cc\u0631\u06c1 \u06c1\u0631\u0688 \u0648 \u062c\u0632\u0627\u0626\u0631 \u0645\u06a9\u0688\u0648\u0646\u0644\u0688",
@@ -1059,12 +1089,8 @@
         "brk_diff": "0",
         "brk_group": "",
         "brk_name": "Heard I. and McDonald Is.",
-        "calling_codes": [
-            ""
-        ],
-        "capital": [
-            ""
-        ],
+        "calling_codes": [],
+        "capital": [],
         "cca2": "HM",
         "cca3": "HMD",
         "ccn3": "334",
@@ -1145,9 +1171,7 @@
         "homepart": "-99",
         "idd": {
             "root": "",
-            "suffixes": [
-                ""
-            ]
+            "suffixes": []
         },
         "income_grp": "5. Low income",
         "independent": null,
@@ -1238,6 +1262,14 @@
             ".aq"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f",
+                "official": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f"
+            },
+            "bre": {
+                "common": "Inizi Heard ha McDonald",
+                "official": "Enez Heard hag Inizi McDonald"
+            },
             "ces": {
                 "common": "Heard\u016fv ostrov a McDonaldovy ostrovy",
                 "official": "Heard\u016fv ostrov a McDonaldovy ostrovy"
@@ -1256,7 +1288,7 @@
             },
             "fra": {
                 "common": "\u00celes Heard-et-MacDonald",
-                "official": "Des \u00eeles Heard et McDonald"
+                "official": "\u00celes Heard-et-MacDonald"
             },
             "hrv": {
                 "common": "Otok Heard i oto\u010dje McDonald",
@@ -1272,7 +1304,7 @@
             },
             "jpn": {
                 "common": "\u30cf\u30fc\u30c9\u5cf6\u3068\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6",
-                "official": "\u30cf\u30fc\u30c9\u5cf6\u3068\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6"
+                "official": "\u30cf\u30fc\u30c9\u5cf6\u30fb\u30de\u30af\u30c9\u30ca\u30eb\u30c9\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud5c8\ub4dc \ub9e5\ub3c4\ub110\ub4dc \uc81c\ub3c4",
@@ -1306,9 +1338,17 @@
                 "common": "Islas Heard y McDonald",
                 "official": "Islas Heard y McDonald"
             },
+            "srp": {
+                "common": "Herdovo ostrvo i Makdonaldova ostrva",
+                "official": "Herdovo ostrvo i Makdonaldova ostrva"
+            },
             "swe": {
                 "common": "Heard- och McDonald\u00f6arna",
                 "official": "Heard- och McDonald\u00f6arna"
+            },
+            "tur": {
+                "common": "Heard Adas\u0131 ve McDonald Adalar\u0131",
+                "official": "Heard Adas\u0131 ve McDonald Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u06cc\u0631\u06c1 \u06c1\u0631\u0688 \u0648 \u062c\u0632\u0627\u0626\u0631 \u0645\u06a9\u0688\u0648\u0646\u0644\u0688",

@@ -301,6 +301,14 @@
         ".bw"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0648\u062a\u0633\u0648\u0627\u0646\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0648\u062a\u0633\u0648\u0627\u0646\u0627"
+        },
+        "bre": {
+            "common": "Botswana",
+            "official": "Republik Botswana"
+        },
         "ces": {
             "common": "Botswana",
             "official": "Botswansk\u00e1 republika"
@@ -369,9 +377,17 @@
             "common": "Botswana",
             "official": "Rep\u00fablica de Botswana"
         },
+        "srp": {
+            "common": "Bocvana",
+            "official": "Republika Bocvana"
+        },
         "swe": {
             "common": "Botswana",
             "official": "Republiken Botswana"
+        },
+        "tur": {
+            "common": "Botsvana",
+            "official": "Botsvana Cumhuriyeti"
         },
         "urd": {
             "common": "\u0628\u0648\u0679\u0633\u0648\u0627\u0646\u0627",

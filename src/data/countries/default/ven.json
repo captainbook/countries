@@ -295,6 +295,14 @@
         ".ve"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0641\u0646\u0632\u0648\u064a\u0644\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0641\u0646\u0632\u0648\u064a\u0644\u0627 \u0627\u0644\u0628\u0648\u0644\u064a\u0641\u0627\u0631\u064a\u0629"
+        },
+        "bre": {
+            "common": "Venezuela",
+            "official": "Republik Volivarian Venezuela"
+        },
         "ces": {
             "common": "Venezuela",
             "official": "Bol\u00edvarsk\u00e1 republika Venezuela"
@@ -363,9 +371,17 @@
             "common": "Venezuela",
             "official": "Rep\u00fablica Bolivariana de Venezuela"
         },
+        "srp": {
+            "common": "Venecuela",
+            "official": "Bolivarska Republika Venecuela"
+        },
         "swe": {
             "common": "Venezuela",
             "official": "Bolivarianska republiken Venezuela"
+        },
+        "tur": {
+            "common": "Venezuela",
+            "official": "Bolivarc\u0131 Venezuela Cumhuriyeti"
         },
         "urd": {
             "common": "\u0648\u06cc\u0646\u06cc\u0632\u0648\u06cc\u0644\u0627",

@@ -294,6 +294,14 @@
         ".om"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0639\u0645\u0627\u0646",
+            "official": "\u0633\u0644\u0637\u0646\u0629 \u0639\u0645\u0627\u0646"
+        },
+        "bre": {
+            "common": "Oman",
+            "official": "Sultanelezh Oman"
+        },
         "ces": {
             "common": "Om\u00e1n",
             "official": "Sultan\u00e1t Om\u00e1n"
@@ -362,9 +370,17 @@
             "common": "Om\u00e1n",
             "official": "Sultanato de Om\u00e1n"
         },
+        "srp": {
+            "common": "Oman",
+            "official": "Sultanat Oman"
+        },
         "swe": {
             "common": "Oman",
             "official": "Sultanatet Oman"
+        },
+        "tur": {
+            "common": "Umman",
+            "official": "Umman Sultanl\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u0639\u0645\u0627\u0646",

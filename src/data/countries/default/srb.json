@@ -43,6 +43,14 @@
     "alt_spellings": [
         "RS",
         "Srbija",
+        "Republika Srbija",
+        "\u0421\u0440\u0431\u0438\u0458\u0430",
+        "\u0420\u0435\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u0421\u0440\u0431\u0438\u0458\u0430",
+        "Republic of Serbia"
+    ],
+    "alt_spellings_rinvex": [
+        "RS",
+        "Srbija",
         "Republic of Serbia",
         "\u0420\u0435\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u0421\u0440\u0431\u0438\u0458\u0430",
         "Republika Srbija"
@@ -308,6 +316,14 @@
         ".\u0441\u0440\u0431"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0635\u064a\u0631\u0628\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0635\u064a\u0631\u0628\u064a\u0627"
+        },
+        "bre": {
+            "common": "Serbia",
+            "official": "Republik Serbia"
+        },
         "ces": {
             "common": "Srbsko",
             "official": "Srbsk\u00e1 republika"
@@ -376,9 +392,17 @@
             "common": "Serbia",
             "official": "Rep\u00fablica de Serbia"
         },
+        "srp": {
+            "common": "Srbija",
+            "official": "Republika Srbija"
+        },
         "swe": {
             "common": "Serbien",
             "official": "Republiken Serbien"
+        },
+        "tur": {
+            "common": "S\u0131rbistan",
+            "official": "S\u0131rbistan Cumhuriyeti"
         },
         "urd": {
             "common": "\u0633\u0631\u0628\u06cc\u0627",

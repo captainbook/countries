@@ -299,6 +299,14 @@
             ".nf"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643",
+                "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643"
+            },
+            "bre": {
+                "common": "Enez Norfolk",
+                "official": "Tiriad Enez Norfolk"
+            },
             "ces": {
                 "common": "Norfolk",
                 "official": "Teritorium ostrova Norfolk"
@@ -333,7 +341,7 @@
             },
             "jpn": {
                 "common": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6",
-                "official": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6\u306e\u9818\u571f"
+                "official": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6"
             },
             "kor": {
                 "common": "\ub178\ud37d \uc12c",
@@ -367,9 +375,17 @@
                 "common": "Isla de Norfolk",
                 "official": "Territorio de la Isla Norfolk"
             },
+            "srp": {
+                "common": "Ostrvo Norfok",
+                "official": "Teritorija Ostrva Norfok"
+            },
             "swe": {
                 "common": "Norfolk\u00f6n",
                 "official": "Norfolk\u00f6n"
+            },
+            "tur": {
+                "common": "Norfolk Adas\u0131",
+                "official": "Norfolk Adas\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u06cc\u0631\u06c1 \u0646\u0648\u0631\u0641\u06a9",
@@ -765,6 +781,14 @@
             ".nf"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643",
+                "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643"
+            },
+            "bre": {
+                "common": "Enez Norfolk",
+                "official": "Tiriad Enez Norfolk"
+            },
             "ces": {
                 "common": "Norfolk",
                 "official": "Teritorium ostrova Norfolk"
@@ -799,7 +823,7 @@
             },
             "jpn": {
                 "common": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6",
-                "official": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6\u306e\u9818\u571f"
+                "official": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6"
             },
             "kor": {
                 "common": "\ub178\ud37d \uc12c",
@@ -833,9 +857,17 @@
                 "common": "Isla de Norfolk",
                 "official": "Territorio de la Isla Norfolk"
             },
+            "srp": {
+                "common": "Ostrvo Norfok",
+                "official": "Teritorija Ostrva Norfok"
+            },
             "swe": {
                 "common": "Norfolk\u00f6n",
                 "official": "Norfolk\u00f6n"
+            },
+            "tur": {
+                "common": "Norfolk Adas\u0131",
+                "official": "Norfolk Adas\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u06cc\u0631\u06c1 \u0646\u0648\u0631\u0641\u06a9",
@@ -949,6 +981,14 @@
         ".nf"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643",
+            "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643"
+        },
+        "bre": {
+            "common": "Enez Norfolk",
+            "official": "Tiriad Enez Norfolk"
+        },
         "ces": {
             "common": "Norfolk",
             "official": "Teritorium ostrova Norfolk"
@@ -1017,9 +1057,17 @@
             "common": "Isla de Norfolk",
             "official": "Territorio de la Isla Norfolk"
         },
+        "srp": {
+            "common": "Ostrvo Norfok",
+            "official": "Teritorija Ostrva Norfok"
+        },
         "swe": {
             "common": "Norfolk\u00f6n",
             "official": "Norfolk\u00f6n"
+        },
+        "tur": {
+            "common": "Norfolk Adas\u0131",
+            "official": "Norfolk Adas\u0131"
         },
         "urd": {
             "common": "\u062c\u0632\u06cc\u0631\u06c1 \u0646\u0648\u0631\u0641\u06a9",
@@ -1271,6 +1319,14 @@
             ".nf"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643",
+                "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643"
+            },
+            "bre": {
+                "common": "Enez Norfolk",
+                "official": "Tiriad Enez Norfolk"
+            },
             "ces": {
                 "common": "Norfolk",
                 "official": "Teritorium ostrova Norfolk"
@@ -1305,7 +1361,7 @@
             },
             "jpn": {
                 "common": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6",
-                "official": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6\u306e\u9818\u571f"
+                "official": "\u30ce\u30fc\u30d5\u30a9\u30fc\u30af\u5cf6"
             },
             "kor": {
                 "common": "\ub178\ud37d \uc12c",
@@ -1339,9 +1395,17 @@
                 "common": "Isla de Norfolk",
                 "official": "Territorio de la Isla Norfolk"
             },
+            "srp": {
+                "common": "Ostrvo Norfok",
+                "official": "Teritorija Ostrva Norfok"
+            },
             "swe": {
                 "common": "Norfolk\u00f6n",
                 "official": "Norfolk\u00f6n"
+            },
+            "tur": {
+                "common": "Norfolk Adas\u0131",
+                "official": "Norfolk Adas\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u06cc\u0631\u06c1 \u0646\u0648\u0631\u0641\u06a9",

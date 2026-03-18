@@ -305,6 +305,14 @@
         ".gr"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u064a\u0648\u0646\u0627\u0646",
+            "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0647\u064a\u0644\u064a\u0646\u064a\u0629"
+        },
+        "bre": {
+            "common": "Gres",
+            "official": "Republik Hellenek"
+        },
         "ces": {
             "common": "\u0158ecko",
             "official": "\u0158eck\u00e1 republika"
@@ -373,9 +381,17 @@
             "common": "Grecia",
             "official": "Rep\u00fablica Hel\u00e9nica"
         },
+        "srp": {
+            "common": "Gr\u010dka",
+            "official": "Republika Gr\u010dka"
+        },
         "swe": {
             "common": "Grekland",
             "official": "Republiken Grekland"
+        },
+        "tur": {
+            "common": "Yunanistan",
+            "official": "Helen Cumhuriyeti"
         },
         "urd": {
             "common": "\u06cc\u0648\u0646\u0627\u0646",

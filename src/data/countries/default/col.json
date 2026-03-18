@@ -299,6 +299,14 @@
         ".co"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0643\u0648\u0644\u0648\u0645\u0628\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0644\u0648\u0645\u0628\u064a\u0627"
+        },
+        "bre": {
+            "common": "Kolombia",
+            "official": "Republik Kolombia"
+        },
         "ces": {
             "common": "Kolumbie",
             "official": "Kolumbijsk\u00e1 republika"
@@ -371,9 +379,17 @@
             "common": "Colombia",
             "official": "Rep\u00fablica de Colombia"
         },
+        "srp": {
+            "common": "Kolumbija",
+            "official": "Republika Kolumbija"
+        },
         "swe": {
             "common": "Colombia",
             "official": "Republiken Colombia"
+        },
+        "tur": {
+            "common": "Kolombiya",
+            "official": "Kolombiya Cumhuriyeti"
         },
         "urd": {
             "common": "\u06a9\u0648\u0644\u0645\u0628\u06cc\u0627",

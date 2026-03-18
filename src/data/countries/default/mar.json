@@ -300,6 +300,14 @@
         "\u0627\u0644\u0645\u063a\u0631\u0628."
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0645\u063a\u0631\u0628",
+            "official": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629"
+        },
+        "bre": {
+            "common": "Maroko",
+            "official": "Rouantelezh Maroko"
+        },
         "ces": {
             "common": "Maroko",
             "official": "Marock\u00e9 kr\u00e1lovstv\u00ed"
@@ -368,9 +376,17 @@
             "common": "Marruecos",
             "official": "Reino de Marruecos"
         },
+        "srp": {
+            "common": "Maroko",
+            "official": "Kraljevina Maroko"
+        },
         "swe": {
             "common": "Marocko",
             "official": "Konungariket Marocko"
+        },
+        "tur": {
+            "common": "Fas",
+            "official": "Fas Krall\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u0645\u0631\u0627\u06a9\u0634",

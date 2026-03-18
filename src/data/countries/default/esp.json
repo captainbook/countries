@@ -335,6 +335,14 @@
         ".es"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0625\u0633\u0628\u0627\u0646\u064a\u0627",
+            "official": "\u0645\u0645\u0644\u0643\u0629 \u0625\u0633\u0628\u0627\u0646\u064a\u0627"
+        },
+        "bre": {
+            "common": "Spagn",
+            "official": "Rouantelezh Spagn"
+        },
         "ces": {
             "common": "\u0160pan\u011blsko",
             "official": "\u0160pan\u011blsk\u00e9 kr\u00e1lovstv\u00ed"
@@ -403,9 +411,17 @@
             "common": "Espa\u00f1a",
             "official": "Reino de Espa\u00f1a"
         },
+        "srp": {
+            "common": "\u0160panija",
+            "official": "Kraljevina \u0160panija"
+        },
         "swe": {
             "common": "Spanien",
             "official": "Konungariket Spanien"
+        },
+        "tur": {
+            "common": "\u0130spanya",
+            "official": "\u0130spanya Krall\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u06c1\u0633\u067e\u0627\u0646\u06cc\u06c1",

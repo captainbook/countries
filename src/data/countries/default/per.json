@@ -309,6 +309,14 @@
         ".pe"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u064a\u0631\u0648",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u064a\u0631\u0648"
+        },
+        "bre": {
+            "common": "Perou",
+            "official": "Republik Perou"
+        },
         "ces": {
             "common": "Peru",
             "official": "Peru\u00e1nsk\u00e1 republika"
@@ -377,9 +385,17 @@
             "common": "Per\u00fa",
             "official": "Rep\u00fablica de Per\u00fa"
         },
+        "srp": {
+            "common": "Peru",
+            "official": "Republika Peru"
+        },
         "swe": {
             "common": "Peru",
             "official": "Republiken Peru"
+        },
+        "tur": {
+            "common": "Peru",
+            "official": "Peru Cumhuriyeti"
         },
         "urd": {
             "common": "\u067e\u06cc\u0631\u0648",

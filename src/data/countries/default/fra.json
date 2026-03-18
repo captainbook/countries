@@ -313,6 +313,14 @@
         ".fr"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0641\u0631\u0646\u0633\u0627",
+            "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629"
+        },
+        "bre": {
+            "common": "Fra\u00f1s",
+            "official": "Republik Fra\u00f1s"
+        },
         "ces": {
             "common": "Francie",
             "official": "Francouzsk\u00e1 republika"
@@ -381,9 +389,17 @@
             "common": "Francia",
             "official": "Rep\u00fablica franc\u00e9s"
         },
+        "srp": {
+            "common": "Francuska",
+            "official": "Republika Francuska"
+        },
         "swe": {
             "common": "Frankrike",
             "official": "Republiken Frankrike"
+        },
+        "tur": {
+            "common": "Fransa",
+            "official": "Fransa Cumhuriyeti"
         },
         "urd": {
             "common": "\u0641\u0631\u0627\u0646\u0633",

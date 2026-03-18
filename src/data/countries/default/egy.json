@@ -295,6 +295,14 @@
         ".\u0645\u0635\u0631"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0645\u0635\u0631",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0635\u0631 \u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+        },
+        "bre": {
+            "common": "Egipt",
+            "official": "Republik arab Egipt"
+        },
         "ces": {
             "common": "Egypt",
             "official": "Egyptsk\u00e1 arabsk\u00e1 republika"
@@ -367,9 +375,17 @@
             "common": "Egipto",
             "official": "Rep\u00fablica \u00c1rabe de Egipto"
         },
+        "srp": {
+            "common": "Egipat",
+            "official": "Arapska Republika Egipat"
+        },
         "swe": {
             "common": "Egypten",
             "official": "Arabrepubliken Egypten"
+        },
+        "tur": {
+            "common": "M\u0131s\u0131r",
+            "official": "M\u0131s\u0131r Arap Cumhuriyeti"
         },
         "urd": {
             "common": "\u0645\u0635\u0631",

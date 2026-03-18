@@ -317,6 +317,14 @@
         ".ch"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0648\u064a\u0633\u0631\u0627",
+            "official": "\u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0633\u0648\u064a\u0633\u0631\u064a"
+        },
+        "bre": {
+            "common": "Suis",
+            "official": "Kengevredad Suis"
+        },
         "ces": {
             "common": "\u0160v\u00fdcarsko",
             "official": "\u0160v\u00fdcarsk\u00e1 konfederace"
@@ -385,13 +393,21 @@
             "common": "Suiza",
             "official": "Confederaci\u00f3n Suiza"
         },
+        "srp": {
+            "common": "\u0160vajcarska",
+            "official": "\u0160vajcarska Konfederacija"
+        },
         "swe": {
             "common": "Schweiz",
             "official": "Schweiziska edsf\u00f6rbundet"
         },
+        "tur": {
+            "common": "\u0130svi\u00e7re",
+            "official": "\u0130svi\u00e7re Konfederasyonu"
+        },
         "urd": {
             "common": "\u0633\u0648\u06cc\u0679\u0630\u0631\u0644\u06cc\u0646\u0688",
-            "official": "\u0633\u0648\u0626\u06cc\u0633  \u0645\u062a\u062d\u062f\u06c1"
+            "official": "\u0633\u0648\u0626\u06cc\u0633 \u0645\u062a\u062d\u062f\u06c1"
         },
         "zho": {
             "common": "\u745e\u58eb",

@@ -429,6 +429,14 @@
             ".vi"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0627\u0644\u0639\u0630\u0631\u0627\u0621 \u0627\u0644\u0627\u0645\u0631\u064a\u0643\u064a\u0629",
+                "official": "\u062c\u0632\u0631 \u0627\u0644\u0639\u0630\u0631\u0627\u0621 \u0627\u0644\u0627\u0645\u0631\u064a\u0643\u064a\u0629"
+            },
+            "bre": {
+                "common": "Inizi Gwerc'h ar Stado\u00f9-Unanet",
+                "official": "Inizi Gwerc'h ar Stado\u00f9-Unanet"
+            },
             "ces": {
                 "common": "Americk\u00e9 Panensk\u00e9 ostrovy",
                 "official": "Americk\u00e9 Panensk\u00e9 ostrovy"
@@ -463,7 +471,7 @@
             },
             "jpn": {
                 "common": "\u30a2\u30e1\u30ea\u30ab\u9818\u30f4\u30a1\u30fc\u30b8\u30f3\u8af8\u5cf6",
-                "official": "\u7c73\u56fd\u306e\u30d0\u30fc\u30b8\u30f3\u8af8\u5cf6"
+                "official": "\u7c73\u9818\u30f4\u30a1\u30fc\u30b8\u30f3\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ubbf8\uad6d\ub839 \ubc84\uc9c4\uc544\uc77c\ub79c\ub4dc",
@@ -497,9 +505,17 @@
                 "common": "Islas V\u00edrgenes de los Estados Unidos",
                 "official": "Islas V\u00edrgenes de los Estados Unidos"
             },
+            "srp": {
+                "common": "Ameri\u010dka Devi\u010danska Ostrva",
+                "official": "Devi\u010danska Ostrva Amerike"
+            },
             "swe": {
                 "common": "Amerikanska Jungfru\u00f6arna",
                 "official": "Amerikanska Jungfru\u00f6arna"
+            },
+            "tur": {
+                "common": "ABD Virjin Adalar\u0131",
+                "official": "Amerika Birle\u015fik Devletleri Virjin Adalar\u0131"
             },
             "urd": {
                 "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u062c\u0632\u0627\u0626\u0631 \u0648\u0631\u062c\u0646",
@@ -608,6 +624,14 @@
         ".vi"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u0631 \u0627\u0644\u0639\u0630\u0631\u0627\u0621 \u0627\u0644\u0627\u0645\u0631\u064a\u0643\u064a\u0629",
+            "official": "\u062c\u0632\u0631 \u0627\u0644\u0639\u0630\u0631\u0627\u0621 \u0627\u0644\u0627\u0645\u0631\u064a\u0643\u064a\u0629"
+        },
+        "bre": {
+            "common": "Inizi Gwerc'h ar Stado\u00f9-Unanet",
+            "official": "Inizi Gwerc'h ar Stado\u00f9-Unanet"
+        },
         "ces": {
             "common": "Americk\u00e9 Panensk\u00e9 ostrovy",
             "official": "Americk\u00e9 Panensk\u00e9 ostrovy"
@@ -676,9 +700,17 @@
             "common": "Islas V\u00edrgenes de los Estados Unidos",
             "official": "Islas V\u00edrgenes de los Estados Unidos"
         },
+        "srp": {
+            "common": "Ameri\u010dka Devi\u010danska Ostrva",
+            "official": "Devi\u010danska Ostrva Amerike"
+        },
         "swe": {
             "common": "Amerikanska Jungfru\u00f6arna",
             "official": "Amerikanska Jungfru\u00f6arna"
+        },
+        "tur": {
+            "common": "ABD Virjin Adalar\u0131",
+            "official": "Amerika Birle\u015fik Devletleri Virjin Adalar\u0131"
         },
         "urd": {
             "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u062c\u0632\u0627\u0626\u0631 \u0648\u0631\u062c\u0646",
@@ -924,6 +956,14 @@
             ".vi"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0627\u0644\u0639\u0630\u0631\u0627\u0621 \u0627\u0644\u0627\u0645\u0631\u064a\u0643\u064a\u0629",
+                "official": "\u062c\u0632\u0631 \u0627\u0644\u0639\u0630\u0631\u0627\u0621 \u0627\u0644\u0627\u0645\u0631\u064a\u0643\u064a\u0629"
+            },
+            "bre": {
+                "common": "Inizi Gwerc'h ar Stado\u00f9-Unanet",
+                "official": "Inizi Gwerc'h ar Stado\u00f9-Unanet"
+            },
             "ces": {
                 "common": "Americk\u00e9 Panensk\u00e9 ostrovy",
                 "official": "Americk\u00e9 Panensk\u00e9 ostrovy"
@@ -958,7 +998,7 @@
             },
             "jpn": {
                 "common": "\u30a2\u30e1\u30ea\u30ab\u9818\u30f4\u30a1\u30fc\u30b8\u30f3\u8af8\u5cf6",
-                "official": "\u7c73\u56fd\u306e\u30d0\u30fc\u30b8\u30f3\u8af8\u5cf6"
+                "official": "\u7c73\u9818\u30f4\u30a1\u30fc\u30b8\u30f3\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ubbf8\uad6d\ub839 \ubc84\uc9c4\uc544\uc77c\ub79c\ub4dc",
@@ -992,9 +1032,17 @@
                 "common": "Islas V\u00edrgenes de los Estados Unidos",
                 "official": "Islas V\u00edrgenes de los Estados Unidos"
             },
+            "srp": {
+                "common": "Ameri\u010dka Devi\u010danska Ostrva",
+                "official": "Devi\u010danska Ostrva Amerike"
+            },
             "swe": {
                 "common": "Amerikanska Jungfru\u00f6arna",
                 "official": "Amerikanska Jungfru\u00f6arna"
+            },
+            "tur": {
+                "common": "ABD Virjin Adalar\u0131",
+                "official": "Amerika Birle\u015fik Devletleri Virjin Adalar\u0131"
             },
             "urd": {
                 "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u062c\u0632\u0627\u0626\u0631 \u0648\u0631\u062c\u0646",

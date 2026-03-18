@@ -43,6 +43,12 @@
     "alt_spellings": [
         "FO",
         "F\u00f8royar",
+        "F\u00e6r\u00f8erne",
+        "Faeroe Islands"
+    ],
+    "alt_spellings_rinvex": [
+        "FO",
+        "F\u00f8royar",
         "F\u00e6r\u00f8erne"
     ],
     "borders": [],
@@ -105,7 +111,8 @@
         "alt_spellings": [
             "FO",
             "F\u00f8royar",
-            "F\u00e6r\u00f8erne"
+            "F\u00e6r\u00f8erne",
+            "Faeroe Islands"
         ],
         "borders": [],
         "brk_a3": "FRO",
@@ -303,6 +310,14 @@
             ".fo"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648",
+                "official": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648"
+            },
+            "bre": {
+                "common": "Inizi Faero",
+                "official": "Inizi Faero"
+            },
             "ces": {
                 "common": "Faersk\u00e9 ostrovy",
                 "official": "Faersk\u00e9 ostrovy"
@@ -371,9 +386,17 @@
                 "common": "Islas Faroe",
                 "official": "Islas Feroe"
             },
+            "srp": {
+                "common": "Farska Ostrva",
+                "official": "Farska Ostrva"
+            },
             "swe": {
                 "common": "F\u00e4r\u00f6arna",
                 "official": "F\u00e4r\u00f6arna"
+            },
+            "tur": {
+                "common": "Faroe Adalar\u0131",
+                "official": "Faroe Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u0641\u0627\u0631\u0648",
@@ -575,7 +598,8 @@
         "alt_spellings": [
             "FO",
             "F\u00f8royar",
-            "F\u00e6r\u00f8erne"
+            "F\u00e6r\u00f8erne",
+            "Faeroe Islands"
         ],
         "borders": [],
         "brk_a3": "FRO",
@@ -773,6 +797,14 @@
             ".fo"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648",
+                "official": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648"
+            },
+            "bre": {
+                "common": "Inizi Faero",
+                "official": "Inizi Faero"
+            },
             "ces": {
                 "common": "Faersk\u00e9 ostrovy",
                 "official": "Faersk\u00e9 ostrovy"
@@ -841,9 +873,17 @@
                 "common": "Islas Faroe",
                 "official": "Islas Feroe"
             },
+            "srp": {
+                "common": "Farska Ostrva",
+                "official": "Farska Ostrva"
+            },
             "swe": {
                 "common": "F\u00e4r\u00f6arna",
                 "official": "F\u00e4r\u00f6arna"
+            },
+            "tur": {
+                "common": "Faroe Adalar\u0131",
+                "official": "Faroe Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u0641\u0627\u0631\u0648",
@@ -957,6 +997,14 @@
         ".fo"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648",
+            "official": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648"
+        },
+        "bre": {
+            "common": "Inizi Faero",
+            "official": "Inizi Faero"
+        },
         "ces": {
             "common": "Faersk\u00e9 ostrovy",
             "official": "Faersk\u00e9 ostrovy"
@@ -1025,9 +1073,17 @@
             "common": "Islas Faroe",
             "official": "Islas Feroe"
         },
+        "srp": {
+            "common": "Farska Ostrva",
+            "official": "Farska Ostrva"
+        },
         "swe": {
             "common": "F\u00e4r\u00f6arna",
             "official": "F\u00e4r\u00f6arna"
+        },
+        "tur": {
+            "common": "Faroe Adalar\u0131",
+            "official": "Faroe Adalar\u0131"
         },
         "urd": {
             "common": "\u062c\u0632\u0627\u0626\u0631 \u0641\u0627\u0631\u0648",
@@ -1085,7 +1141,8 @@
         "alt_spellings": [
             "FO",
             "F\u00f8royar",
-            "F\u00e6r\u00f8erne"
+            "F\u00e6r\u00f8erne",
+            "Faeroe Islands"
         ],
         "borders": [],
         "brk_a3": "FRO",
@@ -1283,6 +1340,14 @@
             ".fo"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648",
+                "official": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648"
+            },
+            "bre": {
+                "common": "Inizi Faero",
+                "official": "Inizi Faero"
+            },
             "ces": {
                 "common": "Faersk\u00e9 ostrovy",
                 "official": "Faersk\u00e9 ostrovy"
@@ -1351,9 +1416,17 @@
                 "common": "Islas Faroe",
                 "official": "Islas Feroe"
             },
+            "srp": {
+                "common": "Farska Ostrva",
+                "official": "Farska Ostrva"
+            },
             "swe": {
                 "common": "F\u00e4r\u00f6arna",
                 "official": "F\u00e4r\u00f6arna"
+            },
+            "tur": {
+                "common": "Faroe Adalar\u0131",
+                "official": "Faroe Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u0641\u0627\u0631\u0648",

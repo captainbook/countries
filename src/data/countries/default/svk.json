@@ -306,6 +306,14 @@
         ".sk"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0644\u0648\u0641\u0627\u0643\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0644\u0648\u0641\u0627\u0643\u064a\u0627"
+        },
+        "bre": {
+            "common": "Slovakia",
+            "official": "Republik Slovak"
+        },
         "ces": {
             "common": "Slovensko",
             "official": "Slovensk\u00e1 republika"
@@ -374,9 +382,17 @@
             "common": "Rep\u00fablica Eslovaca",
             "official": "Rep\u00fablica Eslovaca"
         },
+        "srp": {
+            "common": "Slova\u010dka",
+            "official": "Slova\u010dka republika"
+        },
         "swe": {
             "common": "Slovakien",
             "official": "Republiken Slovakien"
+        },
+        "tur": {
+            "common": "Slovakya",
+            "official": "Slovak Cumhuriyeti"
         },
         "urd": {
             "common": "\u0633\u0644\u0648\u0648\u0627\u06a9\u06cc\u06c1",

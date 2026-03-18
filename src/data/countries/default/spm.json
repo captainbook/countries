@@ -293,6 +293,14 @@
             ".pm"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646",
+                "official": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646"
+            },
+            "bre": {
+                "common": "Sant-P\u00ear-ha-Mikelon",
+                "official": "Sant-P\u00ear-ha-Mikelon"
+            },
             "ces": {
                 "common": "Saint-Pierre a Miquelon",
                 "official": "Saint-Pierre a Miquelon"
@@ -326,8 +334,8 @@
                 "official": "Saint Pierre e Miquelon"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u30fb\u30df\u30af\u30ed\u30f3\u5cf6",
-                "official": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u00b7\u30df\u30af\u30ed\u30f3\u5cf6"
+                "common": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u53ca\u3073\u30df\u30af\u30ed\u30f3\u5cf6",
+                "official": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u30fb\u30df\u30af\u30ed\u30f3\u5cf6"
             },
             "kor": {
                 "common": "\uc0dd\ud53c\uc5d0\ub974 \ubbf8\ud074\ub871",
@@ -361,9 +369,17 @@
                 "common": "San Pedro y Miquel\u00f3n",
                 "official": "San Pedro y Miquel\u00f3n"
             },
+            "srp": {
+                "common": "Sent Pjer i Mikelon",
+                "official": "Sent Pjer i Mikelon"
+            },
             "swe": {
                 "common": "Saint-Pierre och Miquelon",
                 "official": "Saint-Pierre och Miquelon"
+            },
+            "tur": {
+                "common": "Saint Pierre ve Miquelon",
+                "official": "Saint Pierre ve Miquelon"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u067e\u06cc\u0626\u0631 \u0648 \u0645\u06cc\u06a9\u06cc\u0644\u0648\u0646",
@@ -754,6 +770,14 @@
             ".pm"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646",
+                "official": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646"
+            },
+            "bre": {
+                "common": "Sant-P\u00ear-ha-Mikelon",
+                "official": "Sant-P\u00ear-ha-Mikelon"
+            },
             "ces": {
                 "common": "Saint-Pierre a Miquelon",
                 "official": "Saint-Pierre a Miquelon"
@@ -787,8 +811,8 @@
                 "official": "Saint Pierre e Miquelon"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u30fb\u30df\u30af\u30ed\u30f3\u5cf6",
-                "official": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u00b7\u30df\u30af\u30ed\u30f3\u5cf6"
+                "common": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u53ca\u3073\u30df\u30af\u30ed\u30f3\u5cf6",
+                "official": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u30fb\u30df\u30af\u30ed\u30f3\u5cf6"
             },
             "kor": {
                 "common": "\uc0dd\ud53c\uc5d0\ub974 \ubbf8\ud074\ub871",
@@ -822,9 +846,17 @@
                 "common": "San Pedro y Miquel\u00f3n",
                 "official": "San Pedro y Miquel\u00f3n"
             },
+            "srp": {
+                "common": "Sent Pjer i Mikelon",
+                "official": "Sent Pjer i Mikelon"
+            },
             "swe": {
                 "common": "Saint-Pierre och Miquelon",
                 "official": "Saint-Pierre och Miquelon"
+            },
+            "tur": {
+                "common": "Saint Pierre ve Miquelon",
+                "official": "Saint Pierre ve Miquelon"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u067e\u06cc\u0626\u0631 \u0648 \u0645\u06cc\u06a9\u06cc\u0644\u0648\u0646",
@@ -934,6 +966,14 @@
         ".pm"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646",
+            "official": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646"
+        },
+        "bre": {
+            "common": "Sant-P\u00ear-ha-Mikelon",
+            "official": "Sant-P\u00ear-ha-Mikelon"
+        },
         "ces": {
             "common": "Saint-Pierre a Miquelon",
             "official": "Saint-Pierre a Miquelon"
@@ -1002,9 +1042,17 @@
             "common": "San Pedro y Miquel\u00f3n",
             "official": "San Pedro y Miquel\u00f3n"
         },
+        "srp": {
+            "common": "Sent Pjer i Mikelon",
+            "official": "Sent Pjer i Mikelon"
+        },
         "swe": {
             "common": "Saint-Pierre och Miquelon",
             "official": "Saint-Pierre och Miquelon"
+        },
+        "tur": {
+            "common": "Saint Pierre ve Miquelon",
+            "official": "Saint Pierre ve Miquelon"
         },
         "urd": {
             "common": "\u0633\u06cc\u0646\u0679 \u067e\u06cc\u0626\u0631 \u0648 \u0645\u06cc\u06a9\u06cc\u0644\u0648\u0646",
@@ -1251,6 +1299,14 @@
             ".pm"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646",
+                "official": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646"
+            },
+            "bre": {
+                "common": "Sant-P\u00ear-ha-Mikelon",
+                "official": "Sant-P\u00ear-ha-Mikelon"
+            },
             "ces": {
                 "common": "Saint-Pierre a Miquelon",
                 "official": "Saint-Pierre a Miquelon"
@@ -1284,8 +1340,8 @@
                 "official": "Saint Pierre e Miquelon"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u30fb\u30df\u30af\u30ed\u30f3\u5cf6",
-                "official": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u00b7\u30df\u30af\u30ed\u30f3\u5cf6"
+                "common": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u53ca\u3073\u30df\u30af\u30ed\u30f3\u5cf6",
+                "official": "\u30b5\u30f3\u30d4\u30a8\u30fc\u30eb\u5cf6\u30fb\u30df\u30af\u30ed\u30f3\u5cf6"
             },
             "kor": {
                 "common": "\uc0dd\ud53c\uc5d0\ub974 \ubbf8\ud074\ub871",
@@ -1319,9 +1375,17 @@
                 "common": "San Pedro y Miquel\u00f3n",
                 "official": "San Pedro y Miquel\u00f3n"
             },
+            "srp": {
+                "common": "Sent Pjer i Mikelon",
+                "official": "Sent Pjer i Mikelon"
+            },
             "swe": {
                 "common": "Saint-Pierre och Miquelon",
                 "official": "Saint-Pierre och Miquelon"
+            },
+            "tur": {
+                "common": "Saint Pierre ve Miquelon",
+                "official": "Saint Pierre ve Miquelon"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u067e\u06cc\u0626\u0631 \u0648 \u0645\u06cc\u06a9\u06cc\u0644\u0648\u0646",

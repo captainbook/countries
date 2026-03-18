@@ -310,6 +310,14 @@
             ".je"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u064a\u0631\u0632\u064a",
+                "official": "\u062c\u064a\u0631\u0632\u064a"
+            },
+            "bre": {
+                "common": "Jerzenez",
+                "official": "Jerzenez"
+            },
             "ces": {
                 "common": "Jersey",
                 "official": "Rycht\u00e1\u0159stv\u00ed Jersey"
@@ -344,7 +352,7 @@
             },
             "jpn": {
                 "common": "\u30b8\u30e3\u30fc\u30b8\u30fc",
-                "official": "\u30b8\u30e3\u30fc\u30b8\u306e\u5f97\u610f\u5206\u91ce"
+                "official": "\u30b8\u30e3\u30fc\u30b8\u30fc\u5cf6"
             },
             "kor": {
                 "common": "\uc800\uc9c0 \uc12c",
@@ -378,7 +386,15 @@
                 "common": "Jersey",
                 "official": "Bail\u00eda de Jersey"
             },
+            "srp": {
+                "common": "D\u017eerzi",
+                "official": "Bejlivik D\u017eerzi"
+            },
             "swe": {
+                "common": "Jersey",
+                "official": "Jersey"
+            },
+            "tur": {
                 "common": "Jersey",
                 "official": "Jersey"
             },
@@ -782,6 +798,14 @@
             ".je"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u064a\u0631\u0632\u064a",
+                "official": "\u062c\u064a\u0631\u0632\u064a"
+            },
+            "bre": {
+                "common": "Jerzenez",
+                "official": "Jerzenez"
+            },
             "ces": {
                 "common": "Jersey",
                 "official": "Rycht\u00e1\u0159stv\u00ed Jersey"
@@ -816,7 +840,7 @@
             },
             "jpn": {
                 "common": "\u30b8\u30e3\u30fc\u30b8\u30fc",
-                "official": "\u30b8\u30e3\u30fc\u30b8\u306e\u5f97\u610f\u5206\u91ce"
+                "official": "\u30b8\u30e3\u30fc\u30b8\u30fc\u5cf6"
             },
             "kor": {
                 "common": "\uc800\uc9c0 \uc12c",
@@ -850,7 +874,15 @@
                 "common": "Jersey",
                 "official": "Bail\u00eda de Jersey"
             },
+            "srp": {
+                "common": "D\u017eerzi",
+                "official": "Bejlivik D\u017eerzi"
+            },
             "swe": {
+                "common": "Jersey",
+                "official": "Jersey"
+            },
+            "tur": {
                 "common": "Jersey",
                 "official": "Jersey"
             },
@@ -971,6 +1003,14 @@
         ".je"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u064a\u0631\u0632\u064a",
+            "official": "\u062c\u064a\u0631\u0632\u064a"
+        },
+        "bre": {
+            "common": "Jerzenez",
+            "official": "Jerzenez"
+        },
         "ces": {
             "common": "Jersey",
             "official": "Rycht\u00e1\u0159stv\u00ed Jersey"
@@ -1039,7 +1079,15 @@
             "common": "Jersey",
             "official": "Bail\u00eda de Jersey"
         },
+        "srp": {
+            "common": "D\u017eerzi",
+            "official": "Bejlivik D\u017eerzi"
+        },
         "swe": {
+            "common": "Jersey",
+            "official": "Jersey"
+        },
+        "tur": {
             "common": "Jersey",
             "official": "Jersey"
         },
@@ -1303,6 +1351,14 @@
             ".je"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u064a\u0631\u0632\u064a",
+                "official": "\u062c\u064a\u0631\u0632\u064a"
+            },
+            "bre": {
+                "common": "Jerzenez",
+                "official": "Jerzenez"
+            },
             "ces": {
                 "common": "Jersey",
                 "official": "Rycht\u00e1\u0159stv\u00ed Jersey"
@@ -1337,7 +1393,7 @@
             },
             "jpn": {
                 "common": "\u30b8\u30e3\u30fc\u30b8\u30fc",
-                "official": "\u30b8\u30e3\u30fc\u30b8\u306e\u5f97\u610f\u5206\u91ce"
+                "official": "\u30b8\u30e3\u30fc\u30b8\u30fc\u5cf6"
             },
             "kor": {
                 "common": "\uc800\uc9c0 \uc12c",
@@ -1371,7 +1427,15 @@
                 "common": "Jersey",
                 "official": "Bail\u00eda de Jersey"
             },
+            "srp": {
+                "common": "D\u017eerzi",
+                "official": "Bejlivik D\u017eerzi"
+            },
             "swe": {
+                "common": "Jersey",
+                "official": "Jersey"
+            },
+            "tur": {
                 "common": "Jersey",
                 "official": "Jersey"
             },

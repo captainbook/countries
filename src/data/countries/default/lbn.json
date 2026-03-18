@@ -63,7 +63,7 @@
     "cca2": "LB",
     "cca3": "LBN",
     "ccn3": "422",
-    "cioc": "LIB",
+    "cioc": "LBN",
     "currencies": [
         "LBP"
     ],
@@ -297,6 +297,14 @@
         ".lb"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0644\u0628\u0646\u0627\u0646",
+            "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0644\u0628\u0646\u0627\u0646\u064a\u0629"
+        },
+        "bre": {
+            "common": "Liban",
+            "official": "Republik Liban"
+        },
         "ces": {
             "common": "Libanon",
             "official": "Libanonsk\u00e1 republika"
@@ -365,9 +373,17 @@
             "common": "L\u00edbano",
             "official": "Rep\u00fablica Libanesa"
         },
+        "srp": {
+            "common": "Liban",
+            "official": "Libanska Republika"
+        },
         "swe": {
             "common": "Libanon",
             "official": "Republiken Libanon"
+        },
+        "tur": {
+            "common": "L\u00fcbnan",
+            "official": "L\u00fcbnan Cumhuriyeti"
         },
         "urd": {
             "common": "\u0644\u0628\u0646\u0627\u0646",

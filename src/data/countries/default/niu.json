@@ -295,6 +295,14 @@
             ".nu"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0646\u064a\u064a\u0648\u064a",
+                "official": "\u0646\u064a\u064a\u0648\u064a"
+            },
+            "bre": {
+                "common": "Niue",
+                "official": "Niue"
+            },
             "ces": {
                 "common": "Niue",
                 "official": "Niue"
@@ -363,7 +371,15 @@
                 "common": "Niue",
                 "official": "Niue"
             },
+            "srp": {
+                "common": "Nijue",
+                "official": "Nijue"
+            },
             "swe": {
+                "common": "Niue",
+                "official": "Niue"
+            },
+            "tur": {
                 "common": "Niue",
                 "official": "Niue"
             },
@@ -759,6 +775,14 @@
             ".nu"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0646\u064a\u064a\u0648\u064a",
+                "official": "\u0646\u064a\u064a\u0648\u064a"
+            },
+            "bre": {
+                "common": "Niue",
+                "official": "Niue"
+            },
             "ces": {
                 "common": "Niue",
                 "official": "Niue"
@@ -827,7 +851,15 @@
                 "common": "Niue",
                 "official": "Niue"
             },
+            "srp": {
+                "common": "Nijue",
+                "official": "Nijue"
+            },
             "swe": {
+                "common": "Niue",
+                "official": "Niue"
+            },
+            "tur": {
                 "common": "Niue",
                 "official": "Niue"
             },
@@ -943,6 +975,14 @@
         ".nu"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0646\u064a\u064a\u0648\u064a",
+            "official": "\u0646\u064a\u064a\u0648\u064a"
+        },
+        "bre": {
+            "common": "Niue",
+            "official": "Niue"
+        },
         "ces": {
             "common": "Niue",
             "official": "Niue"
@@ -1011,7 +1051,15 @@
             "common": "Niue",
             "official": "Niue"
         },
+        "srp": {
+            "common": "Nijue",
+            "official": "Nijue"
+        },
         "swe": {
+            "common": "Niue",
+            "official": "Niue"
+        },
+        "tur": {
             "common": "Niue",
             "official": "Niue"
         },
@@ -1263,6 +1311,14 @@
             ".nu"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0646\u064a\u064a\u0648\u064a",
+                "official": "\u0646\u064a\u064a\u0648\u064a"
+            },
+            "bre": {
+                "common": "Niue",
+                "official": "Niue"
+            },
             "ces": {
                 "common": "Niue",
                 "official": "Niue"
@@ -1331,7 +1387,15 @@
                 "common": "Niue",
                 "official": "Niue"
             },
+            "srp": {
+                "common": "Nijue",
+                "official": "Nijue"
+            },
             "swe": {
+                "common": "Niue",
+                "official": "Niue"
+            },
+            "tur": {
                 "common": "Niue",
                 "official": "Niue"
             },

@@ -61,7 +61,7 @@
     "cca2": "SG",
     "cca3": "SGP",
     "ccn3": "702",
-    "cioc": "SIN",
+    "cioc": "SGP",
     "currencies": [
         "SGD"
     ],
@@ -327,6 +327,14 @@
         ".\u0b9a\u0bbf\u0b99\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0bc2\u0bb0\u0bcd"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0646\u063a\u0627\u0641\u0648\u0631\u0629",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0646\u063a\u0627\u0641\u0648\u0631\u0629"
+        },
+        "bre": {
+            "common": "Singapour",
+            "official": "Republik Singapour"
+        },
         "ces": {
             "common": "Singapur",
             "official": "Singapursk\u00e1 republika"
@@ -395,13 +403,25 @@
             "common": "Singapur",
             "official": "Rep\u00fablica de Singapur"
         },
+        "srp": {
+            "common": "Singapur",
+            "official": "Republika Singapur"
+        },
         "swe": {
             "common": "Singapore",
             "official": "Republiken Singapore"
         },
+        "tur": {
+            "common": "Singapur",
+            "official": "Singapur Cumhuriyeti"
+        },
         "urd": {
             "common": "\u0633\u0646\u06af\u0627\u067e\u0648\u0631",
             "official": "\u062c\u0645\u06c1\u0648\u0631\u06cc\u06c1 \u0633\u0646\u06af\u0627\u067e\u0648\u0631"
+        },
+        "zho": {
+            "common": "\u65b0\u52a0\u5761",
+            "official": "\u65b0\u52a0\u5761\u5171\u548c\u56fd"
         }
     },
     "type": "Sovereign country",

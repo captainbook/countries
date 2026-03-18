@@ -427,13 +427,17 @@
             ".ky"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0643\u0627\u064a\u0645\u0627\u0646",
+                "official": "\u062c\u0632\u0631 \u0643\u0627\u064a\u0645\u0627\u0646"
+            },
+            "bre": {
+                "common": "Inizi Cayman",
+                "official": "Inizi Cayman"
+            },
             "ces": {
                 "common": "Kajmansk\u00e9 ostrovy",
                 "official": "Kajmansk\u00e9 ostrovy"
-            },
-            "cym": {
-                "common": "Ynysoedd Cayman",
-                "official": "Ynysoedd Cayman"
             },
             "deu": {
                 "common": "Kaimaninseln",
@@ -499,9 +503,17 @@
                 "common": "Islas Caim\u00e1n",
                 "official": "Islas Caim\u00e1n"
             },
+            "srp": {
+                "common": "Kajmanska Ostrva",
+                "official": "Kajmanska Ostrva"
+            },
             "swe": {
                 "common": "Cayman\u00f6arna",
                 "official": "Cayman\u00f6arna"
+            },
+            "tur": {
+                "common": "Cayman Adalar\u0131",
+                "official": "Cayman Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u06a9\u06cc\u0645\u06cc\u0646",
@@ -610,6 +622,14 @@
         ".ky"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u0631 \u0643\u0627\u064a\u0645\u0627\u0646",
+            "official": "\u062c\u0632\u0631 \u0643\u0627\u064a\u0645\u0627\u0646"
+        },
+        "bre": {
+            "common": "Inizi Cayman",
+            "official": "Inizi Cayman"
+        },
         "ces": {
             "common": "Kajmansk\u00e9 ostrovy",
             "official": "Kajmansk\u00e9 ostrovy"
@@ -682,9 +702,17 @@
             "common": "Islas Caim\u00e1n",
             "official": "Islas Caim\u00e1n"
         },
+        "srp": {
+            "common": "Kajmanska Ostrva",
+            "official": "Kajmanska Ostrva"
+        },
         "swe": {
             "common": "Cayman\u00f6arna",
             "official": "Cayman\u00f6arna"
+        },
+        "tur": {
+            "common": "Cayman Adalar\u0131",
+            "official": "Cayman Adalar\u0131"
         },
         "urd": {
             "common": "\u062c\u0632\u0627\u0626\u0631 \u06a9\u06cc\u0645\u06cc\u0646",
@@ -929,13 +957,17 @@
             ".ky"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0643\u0627\u064a\u0645\u0627\u0646",
+                "official": "\u062c\u0632\u0631 \u0643\u0627\u064a\u0645\u0627\u0646"
+            },
+            "bre": {
+                "common": "Inizi Cayman",
+                "official": "Inizi Cayman"
+            },
             "ces": {
                 "common": "Kajmansk\u00e9 ostrovy",
                 "official": "Kajmansk\u00e9 ostrovy"
-            },
-            "cym": {
-                "common": "Ynysoedd Cayman",
-                "official": "Ynysoedd Cayman"
             },
             "deu": {
                 "common": "Kaimaninseln",
@@ -1001,9 +1033,17 @@
                 "common": "Islas Caim\u00e1n",
                 "official": "Islas Caim\u00e1n"
             },
+            "srp": {
+                "common": "Kajmanska Ostrva",
+                "official": "Kajmanska Ostrva"
+            },
             "swe": {
                 "common": "Cayman\u00f6arna",
                 "official": "Cayman\u00f6arna"
+            },
+            "tur": {
+                "common": "Cayman Adalar\u0131",
+                "official": "Cayman Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u06a9\u06cc\u0645\u06cc\u0646",

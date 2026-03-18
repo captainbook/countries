@@ -306,6 +306,14 @@
             ".sx"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+                "official": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
+            },
+            "bre": {
+                "common": "Sint Maarten",
+                "official": "Sint Maarten"
+            },
             "ces": {
                 "common": "Svat\u00fd Martin (Nizozemsko)",
                 "official": "Svat\u00fd Martin"
@@ -340,7 +348,7 @@
             },
             "jpn": {
                 "common": "\u30b7\u30f3\u30c8\u30fb\u30de\u30fc\u30eb\u30c6\u30f3",
-                "official": "\u30b7\u30f3\u30c8\u30de\u30fc\u30eb\u30c6\u30f3\u5cf6"
+                "official": "\u30b7\u30f3\u30c8\u30fb\u30de\u30fc\u30eb\u30c6\u30f3"
             },
             "kor": {
                 "common": "\uc2e0\ud2b8\ub9c8\ub974\ud134",
@@ -374,7 +382,15 @@
                 "common": "Sint Maarten",
                 "official": "Sint Maarten"
             },
+            "srp": {
+                "common": "Sveti Martin",
+                "official": "Sveti Martin"
+            },
             "swe": {
+                "common": "Sint Maarten",
+                "official": "Sint Maarten"
+            },
+            "tur": {
                 "common": "Sint Maarten",
                 "official": "Sint Maarten"
             },
@@ -780,6 +796,14 @@
             ".sx"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+                "official": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
+            },
+            "bre": {
+                "common": "Sint Maarten",
+                "official": "Sint Maarten"
+            },
             "ces": {
                 "common": "Svat\u00fd Martin (Nizozemsko)",
                 "official": "Svat\u00fd Martin"
@@ -814,7 +838,7 @@
             },
             "jpn": {
                 "common": "\u30b7\u30f3\u30c8\u30fb\u30de\u30fc\u30eb\u30c6\u30f3",
-                "official": "\u30b7\u30f3\u30c8\u30de\u30fc\u30eb\u30c6\u30f3\u5cf6"
+                "official": "\u30b7\u30f3\u30c8\u30fb\u30de\u30fc\u30eb\u30c6\u30f3"
             },
             "kor": {
                 "common": "\uc2e0\ud2b8\ub9c8\ub974\ud134",
@@ -848,7 +872,15 @@
                 "common": "Sint Maarten",
                 "official": "Sint Maarten"
             },
+            "srp": {
+                "common": "Sveti Martin",
+                "official": "Sveti Martin"
+            },
             "swe": {
+                "common": "Sint Maarten",
+                "official": "Sint Maarten"
+            },
+            "tur": {
                 "common": "Sint Maarten",
                 "official": "Sint Maarten"
             },
@@ -969,6 +1001,14 @@
         ".sx"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+            "official": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
+        },
+        "bre": {
+            "common": "Sint Maarten",
+            "official": "Sint Maarten"
+        },
         "ces": {
             "common": "Svat\u00fd Martin (Nizozemsko)",
             "official": "Svat\u00fd Martin"
@@ -1037,7 +1077,15 @@
             "common": "Sint Maarten",
             "official": "Sint Maarten"
         },
+        "srp": {
+            "common": "Sveti Martin",
+            "official": "Sveti Martin"
+        },
         "swe": {
+            "common": "Sint Maarten",
+            "official": "Sint Maarten"
+        },
+        "tur": {
             "common": "Sint Maarten",
             "official": "Sint Maarten"
         },
@@ -1297,6 +1345,14 @@
             ".sx"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+                "official": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
+            },
+            "bre": {
+                "common": "Sint Maarten",
+                "official": "Sint Maarten"
+            },
             "ces": {
                 "common": "Svat\u00fd Martin (Nizozemsko)",
                 "official": "Svat\u00fd Martin"
@@ -1331,7 +1387,7 @@
             },
             "jpn": {
                 "common": "\u30b7\u30f3\u30c8\u30fb\u30de\u30fc\u30eb\u30c6\u30f3",
-                "official": "\u30b7\u30f3\u30c8\u30de\u30fc\u30eb\u30c6\u30f3\u5cf6"
+                "official": "\u30b7\u30f3\u30c8\u30fb\u30de\u30fc\u30eb\u30c6\u30f3"
             },
             "kor": {
                 "common": "\uc2e0\ud2b8\ub9c8\ub974\ud134",
@@ -1365,7 +1421,15 @@
                 "common": "Sint Maarten",
                 "official": "Sint Maarten"
             },
+            "srp": {
+                "common": "Sveti Martin",
+                "official": "Sveti Martin"
+            },
             "swe": {
+                "common": "Sint Maarten",
+                "official": "Sint Maarten"
+            },
+            "tur": {
                 "common": "Sint Maarten",
                 "official": "Sint Maarten"
             },

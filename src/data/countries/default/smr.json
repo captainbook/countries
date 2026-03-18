@@ -293,6 +293,14 @@
         ".sm"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0627\u0646 \u0645\u0627\u0631\u064a\u0646\u0648",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0627\u0646 \u0645\u0627\u0631\u064a\u0646\u0648"
+        },
+        "bre": {
+            "common": "San Marino",
+            "official": "Republik San Marino"
+        },
         "ces": {
             "common": "San Marino",
             "official": "Republika San Marino"
@@ -361,9 +369,17 @@
             "common": "San Marino",
             "official": "Seren\u00edsima Rep\u00fablica de San Marino"
         },
+        "srp": {
+            "common": "San Marino",
+            "official": "Republika San Marino"
+        },
         "swe": {
             "common": "San Marino",
             "official": "Republiken San Marino"
+        },
+        "tur": {
+            "common": "San Marino",
+            "official": "San Marino Cumhuriyeti"
         },
         "urd": {
             "common": "\u0633\u0627\u0646 \u0645\u0627\u0631\u06cc\u0646\u0648",

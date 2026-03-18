@@ -294,6 +294,14 @@
             ".wf"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627",
+                "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u0631 \u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627"
+            },
+            "bre": {
+                "common": "Wallis ha Futuna",
+                "official": "Tiriad Inizi Wallis ha Futuna"
+            },
             "ces": {
                 "common": "Wallis a Futuna",
                 "official": "Teritorium ostrov\u016f Wallis a Futuna"
@@ -328,7 +336,7 @@
             },
             "jpn": {
                 "common": "\u30a6\u30a9\u30ea\u30b9\u30fb\u30d5\u30c4\u30ca",
-                "official": "\u30a6\u30a9\u30ea\u30b9\u00b7\u30d5\u30c4\u30ca\u8af8\u5cf6\u306e\u9818\u571f"
+                "official": "\u30ef\u30ea\u30b9\u30fb\u30d5\u30c6\u30e5\u30ca\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\uc648\ub9ac\uc2a4 \ud4cc\ud280\ub098",
@@ -362,9 +370,17 @@
                 "common": "Wallis y Futuna",
                 "official": "Territorio de las Islas Wallis y Futuna"
             },
+            "srp": {
+                "common": "Valis i Futuna ostrva",
+                "official": "Teritorija ostrva Valis i Futuna"
+            },
             "swe": {
                 "common": "Wallis- och Futuna\u00f6arna",
                 "official": "Territoriet Wallis- och Futuna\u00f6arna"
+            },
+            "tur": {
+                "common": "Wallis ve Futuna Adalar\u0131 B\u00f6lgesi",
+                "official": "Wallis ve Futuna Adalar\u0131 B\u00f6lgesi"
             },
             "urd": {
                 "common": "\u0648\u0627\u0644\u0633 \u0648 \u0641\u062a\u0648\u0646\u06c1",
@@ -755,6 +771,14 @@
             ".wf"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627",
+                "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u0631 \u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627"
+            },
+            "bre": {
+                "common": "Wallis ha Futuna",
+                "official": "Tiriad Inizi Wallis ha Futuna"
+            },
             "ces": {
                 "common": "Wallis a Futuna",
                 "official": "Teritorium ostrov\u016f Wallis a Futuna"
@@ -789,7 +813,7 @@
             },
             "jpn": {
                 "common": "\u30a6\u30a9\u30ea\u30b9\u30fb\u30d5\u30c4\u30ca",
-                "official": "\u30a6\u30a9\u30ea\u30b9\u00b7\u30d5\u30c4\u30ca\u8af8\u5cf6\u306e\u9818\u571f"
+                "official": "\u30ef\u30ea\u30b9\u30fb\u30d5\u30c6\u30e5\u30ca\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\uc648\ub9ac\uc2a4 \ud4cc\ud280\ub098",
@@ -823,9 +847,17 @@
                 "common": "Wallis y Futuna",
                 "official": "Territorio de las Islas Wallis y Futuna"
             },
+            "srp": {
+                "common": "Valis i Futuna ostrva",
+                "official": "Teritorija ostrva Valis i Futuna"
+            },
             "swe": {
                 "common": "Wallis- och Futuna\u00f6arna",
                 "official": "Territoriet Wallis- och Futuna\u00f6arna"
+            },
+            "tur": {
+                "common": "Wallis ve Futuna Adalar\u0131 B\u00f6lgesi",
+                "official": "Wallis ve Futuna Adalar\u0131 B\u00f6lgesi"
             },
             "urd": {
                 "common": "\u0648\u0627\u0644\u0633 \u0648 \u0641\u062a\u0648\u0646\u06c1",
@@ -934,6 +966,14 @@
         ".wf"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627",
+            "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u0631 \u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627"
+        },
+        "bre": {
+            "common": "Wallis ha Futuna",
+            "official": "Tiriad Inizi Wallis ha Futuna"
+        },
         "ces": {
             "common": "Wallis a Futuna",
             "official": "Teritorium ostrov\u016f Wallis a Futuna"
@@ -1002,9 +1042,17 @@
             "common": "Wallis y Futuna",
             "official": "Territorio de las Islas Wallis y Futuna"
         },
+        "srp": {
+            "common": "Valis i Futuna ostrva",
+            "official": "Teritorija ostrva Valis i Futuna"
+        },
         "swe": {
             "common": "Wallis- och Futuna\u00f6arna",
             "official": "Territoriet Wallis- och Futuna\u00f6arna"
+        },
+        "tur": {
+            "common": "Wallis ve Futuna Adalar\u0131 B\u00f6lgesi",
+            "official": "Wallis ve Futuna Adalar\u0131 B\u00f6lgesi"
         },
         "urd": {
             "common": "\u0648\u0627\u0644\u0633 \u0648 \u0641\u062a\u0648\u0646\u06c1",
@@ -1251,6 +1299,14 @@
             ".wf"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627",
+                "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u0631 \u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627"
+            },
+            "bre": {
+                "common": "Wallis ha Futuna",
+                "official": "Tiriad Inizi Wallis ha Futuna"
+            },
             "ces": {
                 "common": "Wallis a Futuna",
                 "official": "Teritorium ostrov\u016f Wallis a Futuna"
@@ -1285,7 +1341,7 @@
             },
             "jpn": {
                 "common": "\u30a6\u30a9\u30ea\u30b9\u30fb\u30d5\u30c4\u30ca",
-                "official": "\u30a6\u30a9\u30ea\u30b9\u00b7\u30d5\u30c4\u30ca\u8af8\u5cf6\u306e\u9818\u571f"
+                "official": "\u30ef\u30ea\u30b9\u30fb\u30d5\u30c6\u30e5\u30ca\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\uc648\ub9ac\uc2a4 \ud4cc\ud280\ub098",
@@ -1319,9 +1375,17 @@
                 "common": "Wallis y Futuna",
                 "official": "Territorio de las Islas Wallis y Futuna"
             },
+            "srp": {
+                "common": "Valis i Futuna ostrva",
+                "official": "Teritorija ostrva Valis i Futuna"
+            },
             "swe": {
                 "common": "Wallis- och Futuna\u00f6arna",
                 "official": "Territoriet Wallis- och Futuna\u00f6arna"
+            },
+            "tur": {
+                "common": "Wallis ve Futuna Adalar\u0131 B\u00f6lgesi",
+                "official": "Wallis ve Futuna Adalar\u0131 B\u00f6lgesi"
             },
             "urd": {
                 "common": "\u0648\u0627\u0644\u0633 \u0648 \u0641\u062a\u0648\u0646\u06c1",

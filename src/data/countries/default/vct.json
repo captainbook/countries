@@ -284,6 +284,14 @@
         ".vc"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0627\u0646\u062a \u0641\u064a\u0646\u0633\u0646\u062a \u0648\u0627\u0644\u063a\u0631\u064a\u0646\u0627\u062f\u064a\u0646",
+            "official": "\u0633\u0627\u0646\u062a \u0641\u064a\u0646\u0633\u0646\u062a \u0648\u0627\u0644\u063a\u0631\u064a\u0646\u0627\u062f\u064a\u0646"
+        },
+        "bre": {
+            "common": "Sant-Visant hag ar Grenadinez",
+            "official": "Sant-Visant hag ar Grenadinez"
+        },
         "ces": {
             "common": "Svat\u00fd Vincenc a Grenadiny",
             "official": "Svat\u00fd Vincenc a Grenadiny"
@@ -352,9 +360,17 @@
             "common": "San Vicente y Granadinas",
             "official": "San Vicente y las Granadinas"
         },
+        "srp": {
+            "common": "Sveti Vinsent i Grenadini",
+            "official": "Sent Vinsent i Grenadini"
+        },
         "swe": {
             "common": "Saint Vincent och Grenadinerna",
             "official": "Saint Vincent och Grenadinerna"
+        },
+        "tur": {
+            "common": "Saint Vincent ve Grenadinler",
+            "official": "Saint Vincent ve Grenadinler"
         },
         "urd": {
             "common": "\u0633\u06cc\u0646\u0679 \u0648\u06cc\u0646\u0633\u06cc\u0646\u0679 \u0648 \u06af\u0631\u06cc\u0646\u0627\u0688\u0627\u0626\u0646\u0632",

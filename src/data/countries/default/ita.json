@@ -328,6 +328,14 @@
         ".it"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0625\u064a\u0637\u0627\u0644\u064a\u0627",
+            "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0625\u064a\u0637\u0627\u0644\u064a\u0629"
+        },
+        "bre": {
+            "common": "Italia",
+            "official": "Republik Italia"
+        },
         "ces": {
             "common": "It\u00e1lie",
             "official": "Italsk\u00e1 republika"
@@ -396,9 +404,17 @@
             "common": "Italia",
             "official": "Rep\u00fablica Italiana"
         },
+        "srp": {
+            "common": "Italija",
+            "official": "Republika Italija"
+        },
         "swe": {
             "common": "Italien",
             "official": "Republiken Italien"
+        },
+        "tur": {
+            "common": "\u0130talya",
+            "official": "\u0130talya Cumhuriyeti"
         },
         "urd": {
             "common": "\u0627\u0637\u0627\u0644\u06cc\u06c1",

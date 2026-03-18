@@ -302,6 +302,14 @@
         ".ml"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0645\u0627\u0644\u064a",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0627\u0644\u064a"
+        },
+        "bre": {
+            "common": "Mali",
+            "official": "Republik Mali"
+        },
         "ces": {
             "common": "Mali",
             "official": "Republika Mali"
@@ -370,9 +378,17 @@
             "common": "Mali",
             "official": "Rep\u00fablica de Mal\u00ed"
         },
+        "srp": {
+            "common": "Mali",
+            "official": "Republika Mali"
+        },
         "swe": {
             "common": "Mali",
             "official": "Republiken Mali"
+        },
+        "tur": {
+            "common": "Mali",
+            "official": "Mali Cumhuriyeti"
         },
         "urd": {
             "common": "\u0645\u0627\u0644\u06cc",

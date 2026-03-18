@@ -303,6 +303,14 @@
         ".kg"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0642\u064a\u0631\u063a\u064a\u0632\u0633\u062a\u0627\u0646",
+            "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0642\u064a\u0631\u063a\u064a\u0632\u064a\u0629"
+        },
+        "bre": {
+            "common": "Kirgizstan",
+            "official": "Republik Kirgiz"
+        },
         "ces": {
             "common": "Kyrgyzst\u00e1n",
             "official": "Kyrgyzsk\u00e1 republika"
@@ -371,9 +379,17 @@
             "common": "Kirguizist\u00e1n",
             "official": "Rep\u00fablica Kirguisa"
         },
+        "srp": {
+            "common": "Kirgistan",
+            "official": "Kirgiska Republika"
+        },
         "swe": {
             "common": "Kirgizistan",
             "official": "Republiken Kirgizistan"
+        },
+        "tur": {
+            "common": "K\u0131rg\u0131zistan",
+            "official": "K\u0131rg\u0131z Cumhuriyeti"
         },
         "urd": {
             "common": "\u06a9\u0631\u063a\u06cc\u0632\u0633\u062a\u0627\u0646",

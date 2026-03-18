@@ -239,8 +239,8 @@
         "common": "Eritrea",
         "native": {
             "ara": {
-                "common": "\u0625\u0631\u062a\u0631\u064a\u0627\u200e",
-                "official": "\u062f\u0648\u0644\u0629 \u0625\u0631\u062a\u0631\u064a\u0627"
+                "common": "\u0625\u0631\u064a\u062a\u0631\u064a\u0627",
+                "official": "\u062f\u0648\u0644\u0629 \u0625\u0631\u064a\u062a\u0631\u064a\u0627"
             },
             "eng": {
                 "common": "Eritrea",
@@ -276,6 +276,24 @@
     "name_nl": "Eritrea",
     "name_pl": "Erytrea",
     "name_pt": "Eritreia",
+    "name_rinvex": {
+        "common": "Eritrea",
+        "native": {
+            "ara": {
+                "common": "\u0625\u0631\u062a\u0631\u064a\u0627\u200e",
+                "official": "\u062f\u0648\u0644\u0629 \u0625\u0631\u062a\u0631\u064a\u0627"
+            },
+            "eng": {
+                "common": "Eritrea",
+                "official": "State of Eritrea"
+            },
+            "tir": {
+                "common": "\u12a4\u122d\u1275\u122b",
+                "official": "\u1203\u1308\u1228 \u12a4\u122d\u1275\u122b"
+            }
+        },
+        "official": "State of Eritrea"
+    },
     "name_ru": "\u042d\u0440\u0438\u0442\u0440\u0435\u044f",
     "name_sort": "Eritrea",
     "name_sv": "Eritrea",
@@ -307,6 +325,14 @@
         ".er"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0625\u0631\u064a\u062a\u0631\u064a\u0627",
+            "official": "\u062f\u0648\u0644\u0629 \u0625\u0631\u064a\u062a\u0631\u064a\u0627"
+        },
+        "bre": {
+            "common": "Eritrea",
+            "official": "Stad Eritrea"
+        },
         "ces": {
             "common": "Eritrea",
             "official": "St\u00e1t Eritrea"
@@ -379,9 +405,17 @@
             "common": "Eritrea",
             "official": "Estado de Eritrea"
         },
+        "srp": {
+            "common": "Eritreja",
+            "official": "Dr\u017eava Eritreja"
+        },
         "swe": {
             "common": "Eritrea",
             "official": "Staten Eritrea"
+        },
+        "tur": {
+            "common": "Eritre",
+            "official": "Eritre Devleti"
         },
         "urd": {
             "common": "\u0627\u0631\u062a\u0631\u06cc\u0627",

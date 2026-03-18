@@ -300,6 +300,14 @@
         ".bi"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0648\u0631\u0648\u0646\u062f\u064a",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0648\u0631\u0648\u0646\u062f\u064a"
+        },
+        "bre": {
+            "common": "Burundi",
+            "official": "Republik Burundi"
+        },
         "ces": {
             "common": "Burundi",
             "official": "Burundsk\u00e1 republika"
@@ -372,9 +380,17 @@
             "common": "Burundi",
             "official": "Rep\u00fablica de Burundi"
         },
+        "srp": {
+            "common": "Burundi",
+            "official": "Republika Burundi"
+        },
         "swe": {
             "common": "Burundi",
             "official": "Republiken Burundi"
+        },
+        "tur": {
+            "common": "Burundi",
+            "official": "Burundi Cumhuriyeti"
         },
         "urd": {
             "common": "\u0628\u0631\u0648\u0646\u0688\u06cc",

@@ -292,6 +292,14 @@
         ".ws"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0627\u0645\u0648\u0627",
+            "official": "\u062f\u0648\u0644\u0629 \u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0645\u0633\u062a\u0642\u0644\u0629"
+        },
+        "bre": {
+            "common": "Samoa",
+            "official": "Stad Dizalc'h Samoa"
+        },
         "ces": {
             "common": "Samoa",
             "official": "Nez\u00e1visl\u00fd st\u00e1t Samoa"
@@ -360,9 +368,17 @@
             "common": "Samoa",
             "official": "Estado Independiente de Samoa"
         },
+        "srp": {
+            "common": "Samoa",
+            "official": "Nezavisna Dr\u017eava Samoa"
+        },
         "swe": {
             "common": "Samoa",
             "official": "Sj\u00e4lvst\u00e4ndiga staten Samoa"
+        },
+        "tur": {
+            "common": "Ba\u011f\u0131ms\u0131z Samoa Devleti",
+            "official": "Ba\u011f\u0131ms\u0131z Samoa Devleti"
         },
         "urd": {
             "common": "\u0633\u0627\u0645\u0648\u0648\u0627",

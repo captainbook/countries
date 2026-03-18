@@ -296,6 +296,14 @@
             ".bl"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646 \u0628\u0627\u0631\u062a\u0644\u064a\u0645\u064a",
+                "official": "\u0627\u0644\u062a\u062c\u0645\u0639 \u0627\u0644\u0625\u0642\u0644\u064a\u0645\u064a \u0644\u0633\u0627\u0646\u062a \u0628\u0627\u0631\u062a\u064a\u0644\u064a\u0645\u064a"
+            },
+            "bre": {
+                "common": "Saint-Barth\u00e9lemy",
+                "official": "Saint-Barth\u00e9lemy"
+            },
             "ces": {
                 "common": "Svat\u00fd Bartolom\u011bj",
                 "official": "Svat\u00fd Bartolom\u011bj"
@@ -329,8 +337,8 @@
                 "official": "Collettivit\u00e0 di Saint Barth\u00e9lemy"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30fb\u30d0\u30eb\u30c6\u30eb\u30df\u30fc",
-                "official": "\u30b5\u30f3\u00b7\u30d0\u30eb\u30c6\u30eb\u30df\u30fc\u5cf6\u306e\u96c6\u5408\u4f53"
+                "common": "\u30b5\u30f3\u30fb\u30d0\u30eb\u30c6\u30eb\u30df\u30fc\u5cf6",
+                "official": "\u30b5\u30f3\u30d0\u30eb\u30c6\u30eb\u30df\u30fc"
             },
             "kor": {
                 "common": "\uc0dd\ubc14\ub974\ud154\ub808\ubbf8",
@@ -364,9 +372,17 @@
                 "common": "San Bartolom\u00e9",
                 "official": "Colectividad de San Barth\u00e9lemy"
             },
+            "srp": {
+                "common": "kolektivitet Sveti Bartolomej",
+                "official": "Sveti Bartolomej"
+            },
             "swe": {
                 "common": "Saint-Barth\u00e9lemy",
                 "official": "Saint-Barth\u00e9lemy"
+            },
+            "tur": {
+                "common": "Saint Barth\u00e9lemy",
+                "official": "Saint Barth\u00e9lemy"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u0628\u0627\u0631\u062a\u06be\u06cc\u0645\u0644\u06d2",
@@ -754,6 +770,14 @@
             ".bl"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646 \u0628\u0627\u0631\u062a\u0644\u064a\u0645\u064a",
+                "official": "\u0627\u0644\u062a\u062c\u0645\u0639 \u0627\u0644\u0625\u0642\u0644\u064a\u0645\u064a \u0644\u0633\u0627\u0646\u062a \u0628\u0627\u0631\u062a\u064a\u0644\u064a\u0645\u064a"
+            },
+            "bre": {
+                "common": "Saint-Barth\u00e9lemy",
+                "official": "Saint-Barth\u00e9lemy"
+            },
             "ces": {
                 "common": "Svat\u00fd Bartolom\u011bj",
                 "official": "Svat\u00fd Bartolom\u011bj"
@@ -787,8 +811,8 @@
                 "official": "Collettivit\u00e0 di Saint Barth\u00e9lemy"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30fb\u30d0\u30eb\u30c6\u30eb\u30df\u30fc",
-                "official": "\u30b5\u30f3\u00b7\u30d0\u30eb\u30c6\u30eb\u30df\u30fc\u5cf6\u306e\u96c6\u5408\u4f53"
+                "common": "\u30b5\u30f3\u30fb\u30d0\u30eb\u30c6\u30eb\u30df\u30fc\u5cf6",
+                "official": "\u30b5\u30f3\u30d0\u30eb\u30c6\u30eb\u30df\u30fc"
             },
             "kor": {
                 "common": "\uc0dd\ubc14\ub974\ud154\ub808\ubbf8",
@@ -822,9 +846,17 @@
                 "common": "San Bartolom\u00e9",
                 "official": "Colectividad de San Barth\u00e9lemy"
             },
+            "srp": {
+                "common": "kolektivitet Sveti Bartolomej",
+                "official": "Sveti Bartolomej"
+            },
             "swe": {
                 "common": "Saint-Barth\u00e9lemy",
                 "official": "Saint-Barth\u00e9lemy"
+            },
+            "tur": {
+                "common": "Saint Barth\u00e9lemy",
+                "official": "Saint Barth\u00e9lemy"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u0628\u0627\u0631\u062a\u06be\u06cc\u0645\u0644\u06d2",
@@ -933,6 +965,14 @@
         ".bl"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0627\u0646 \u0628\u0627\u0631\u062a\u0644\u064a\u0645\u064a",
+            "official": "\u0627\u0644\u062a\u062c\u0645\u0639 \u0627\u0644\u0625\u0642\u0644\u064a\u0645\u064a \u0644\u0633\u0627\u0646\u062a \u0628\u0627\u0631\u062a\u064a\u0644\u064a\u0645\u064a"
+        },
+        "bre": {
+            "common": "Saint-Barth\u00e9lemy",
+            "official": "Saint-Barth\u00e9lemy"
+        },
         "ces": {
             "common": "Svat\u00fd Bartolom\u011bj",
             "official": "Svat\u00fd Bartolom\u011bj"
@@ -1001,9 +1041,17 @@
             "common": "San Bartolom\u00e9",
             "official": "Colectividad de San Barth\u00e9lemy"
         },
+        "srp": {
+            "common": "kolektivitet Sveti Bartolomej",
+            "official": "Sveti Bartolomej"
+        },
         "swe": {
             "common": "Saint-Barth\u00e9lemy",
             "official": "Saint-Barth\u00e9lemy"
+        },
+        "tur": {
+            "common": "Saint Barth\u00e9lemy",
+            "official": "Saint Barth\u00e9lemy"
         },
         "urd": {
             "common": "\u0633\u06cc\u0646\u0679 \u0628\u0627\u0631\u062a\u06be\u06cc\u0645\u0644\u06d2",
@@ -1251,6 +1299,14 @@
             ".bl"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646 \u0628\u0627\u0631\u062a\u0644\u064a\u0645\u064a",
+                "official": "\u0627\u0644\u062a\u062c\u0645\u0639 \u0627\u0644\u0625\u0642\u0644\u064a\u0645\u064a \u0644\u0633\u0627\u0646\u062a \u0628\u0627\u0631\u062a\u064a\u0644\u064a\u0645\u064a"
+            },
+            "bre": {
+                "common": "Saint-Barth\u00e9lemy",
+                "official": "Saint-Barth\u00e9lemy"
+            },
             "ces": {
                 "common": "Svat\u00fd Bartolom\u011bj",
                 "official": "Svat\u00fd Bartolom\u011bj"
@@ -1284,8 +1340,8 @@
                 "official": "Collettivit\u00e0 di Saint Barth\u00e9lemy"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30fb\u30d0\u30eb\u30c6\u30eb\u30df\u30fc",
-                "official": "\u30b5\u30f3\u00b7\u30d0\u30eb\u30c6\u30eb\u30df\u30fc\u5cf6\u306e\u96c6\u5408\u4f53"
+                "common": "\u30b5\u30f3\u30fb\u30d0\u30eb\u30c6\u30eb\u30df\u30fc\u5cf6",
+                "official": "\u30b5\u30f3\u30d0\u30eb\u30c6\u30eb\u30df\u30fc"
             },
             "kor": {
                 "common": "\uc0dd\ubc14\ub974\ud154\ub808\ubbf8",
@@ -1319,9 +1375,17 @@
                 "common": "San Bartolom\u00e9",
                 "official": "Colectividad de San Barth\u00e9lemy"
             },
+            "srp": {
+                "common": "kolektivitet Sveti Bartolomej",
+                "official": "Sveti Bartolomej"
+            },
             "swe": {
                 "common": "Saint-Barth\u00e9lemy",
                 "official": "Saint-Barth\u00e9lemy"
+            },
+            "tur": {
+                "common": "Saint Barth\u00e9lemy",
+                "official": "Saint Barth\u00e9lemy"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u0628\u0627\u0631\u062a\u06be\u06cc\u0645\u0644\u06d2",

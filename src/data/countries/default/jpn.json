@@ -288,6 +288,14 @@
         ".\u307f\u3093\u306a"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u064a\u0627\u0628\u0627\u0646",
+            "official": "\u0627\u0644\u064a\u0627\u0628\u0627\u0646"
+        },
+        "bre": {
+            "common": "Japan",
+            "official": "Japan"
+        },
         "ces": {
             "common": "Japonsko",
             "official": "Japonsko"
@@ -356,9 +364,17 @@
             "common": "Jap\u00f3n",
             "official": "Jap\u00f3n"
         },
+        "srp": {
+            "common": "Japan",
+            "official": "Japan"
+        },
         "swe": {
             "common": "Japan",
             "official": "Japan"
+        },
+        "tur": {
+            "common": "Japonya",
+            "official": "Japonya"
         },
         "urd": {
             "common": "\u062c\u0627\u067e\u0627\u0646",

@@ -432,6 +432,14 @@
             ".aw"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0623\u0631\u0648\u0628\u0627",
+                "official": "\u0623\u0631\u0648\u0628\u0627"
+            },
+            "bre": {
+                "common": "Aruba",
+                "official": "Aruba"
+            },
             "ces": {
                 "common": "Aruba",
                 "official": "Aruba"
@@ -500,7 +508,15 @@
                 "common": "Aruba",
                 "official": "Aruba"
             },
+            "srp": {
+                "common": "Aruba",
+                "official": "Aruba"
+            },
             "swe": {
+                "common": "Aruba",
+                "official": "Aruba"
+            },
+            "tur": {
                 "common": "Aruba",
                 "official": "Aruba"
             },
@@ -616,6 +632,14 @@
         ".aw"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0623\u0631\u0648\u0628\u0627",
+            "official": "\u0623\u0631\u0648\u0628\u0627"
+        },
+        "bre": {
+            "common": "Aruba",
+            "official": "Aruba"
+        },
         "ces": {
             "common": "Aruba",
             "official": "Aruba"
@@ -684,7 +708,15 @@
             "common": "Aruba",
             "official": "Aruba"
         },
+        "srp": {
+            "common": "Aruba",
+            "official": "Aruba"
+        },
         "swe": {
+            "common": "Aruba",
+            "official": "Aruba"
+        },
+        "tur": {
             "common": "Aruba",
             "official": "Aruba"
         },
@@ -936,6 +968,14 @@
             ".aw"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0623\u0631\u0648\u0628\u0627",
+                "official": "\u0623\u0631\u0648\u0628\u0627"
+            },
+            "bre": {
+                "common": "Aruba",
+                "official": "Aruba"
+            },
             "ces": {
                 "common": "Aruba",
                 "official": "Aruba"
@@ -1004,7 +1044,15 @@
                 "common": "Aruba",
                 "official": "Aruba"
             },
+            "srp": {
+                "common": "Aruba",
+                "official": "Aruba"
+            },
             "swe": {
+                "common": "Aruba",
+                "official": "Aruba"
+            },
+            "tur": {
                 "common": "Aruba",
                 "official": "Aruba"
             },

@@ -341,6 +341,14 @@
         ".\u7f51\u7edc"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0635\u064a\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u064a\u0646 \u0627\u0644\u0634\u0639\u0628\u064a\u0629"
+        },
+        "bre": {
+            "common": "Sina",
+            "official": "Republik Pobl Sina"
+        },
         "ces": {
             "common": "\u010c\u00edna",
             "official": "\u010c\u00ednsk\u00e1 lidov\u00e1 republika"
@@ -413,13 +421,25 @@
             "common": "China",
             "official": "Rep\u00fablica Popular de China"
         },
+        "srp": {
+            "common": "Kina",
+            "official": "Narodna Republika Kina"
+        },
         "swe": {
             "common": "Kina",
             "official": "Folkrepubliken Kina"
         },
+        "tur": {
+            "common": "\u00e7in",
+            "official": "\u00e7in Halk Cumhuriyeti"
+        },
         "urd": {
             "common": "\u0686\u06cc\u0646",
             "official": "\u0639\u0648\u0627\u0645\u06cc \u062c\u0645\u06c1\u0648\u0631\u06cc\u06c1 \u0686\u06cc\u0646"
+        },
+        "zho": {
+            "common": "\u4e2d\u56fd",
+            "official": "\u4e2d\u534e\u4eba\u6c11\u5171\u548c\u56fd"
         }
     },
     "type": "Country",

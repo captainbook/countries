@@ -291,6 +291,14 @@
         ".to"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062a\u0648\u0646\u063a\u0627",
+            "official": "\u0645\u0645\u0644\u0643\u0629 \u062a\u0648\u0646\u063a\u0627"
+        },
+        "bre": {
+            "common": "Tonga",
+            "official": "Rouantelezh Tonga"
+        },
         "ces": {
             "common": "Tonga",
             "official": "Kr\u00e1lovstv\u00ed Tonga"
@@ -359,9 +367,17 @@
             "common": "Tonga",
             "official": "Reino de Tonga"
         },
+        "srp": {
+            "common": "Tonga",
+            "official": "Kraljevina Tonga"
+        },
         "swe": {
             "common": "Tonga",
             "official": "Konungariket Tonga"
+        },
+        "tur": {
+            "common": "Tonga",
+            "official": "Tonga Krall\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u0679\u0648\u0646\u06af\u0627",

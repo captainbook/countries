@@ -301,6 +301,14 @@
         ".ee"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0625\u0633\u062a\u0648\u0646\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0625\u0633\u062a\u0648\u0646\u064a\u0627"
+        },
+        "bre": {
+            "common": "Estonia",
+            "official": "Republik Estonia"
+        },
         "ces": {
             "common": "Estonsko",
             "official": "Estonsk\u00e1 republika"
@@ -373,9 +381,17 @@
             "common": "Estonia",
             "official": "Rep\u00fablica de Estonia"
         },
+        "srp": {
+            "common": "Estonija",
+            "official": "Republika Estonija"
+        },
         "swe": {
             "common": "Estland",
             "official": "Republiken Estland"
+        },
+        "tur": {
+            "common": "Estonya",
+            "official": "Estonya Cumhuriyeti"
         },
         "urd": {
             "common": "\u0627\u0633\u0679\u0648\u0646\u06cc\u0627",

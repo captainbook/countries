@@ -301,6 +301,14 @@
             ".gp"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+                "official": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
+            },
+            "bre": {
+                "common": "Saint-Martin",
+                "official": "Saint-Martin"
+            },
             "ces": {
                 "common": "Svat\u00fd Martin (Francie)",
                 "official": "Svat\u00fd Martin"
@@ -334,8 +342,8 @@
                 "official": "saint Martin"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30fb\u30de\u30eb\u30bf\u30f3\uff08\u30d5\u30e9\u30f3\u30b9\u9818\uff09",
-                "official": "\u30b5\u30f3\u30de\u30eb\u30bf\u30f3\u5cf6"
+                "common": "\u30b5\u30f3\u30fb\u30de\u30eb\u30bf\u30f3",
+                "official": "\u30b5\u30f3\u30de\u30eb\u30bf\u30f3"
             },
             "kor": {
                 "common": "\uc0dd\ub9c8\ub974\ud0f1",
@@ -369,9 +377,17 @@
                 "common": "Saint Martin",
                 "official": "Saint Martin"
             },
+            "srp": {
+                "common": "Sveti Martin",
+                "official": "Sveti Martin"
+            },
             "swe": {
                 "common": "Saint-Martin",
                 "official": "F\u00f6rvaltningsomr\u00e5det Saint-Martin"
+            },
+            "tur": {
+                "common": "Saint Martin",
+                "official": "Saint Martin"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u0645\u0627\u0631\u0679\u0646",
@@ -764,6 +780,14 @@
             ".gp"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+                "official": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
+            },
+            "bre": {
+                "common": "Saint-Martin",
+                "official": "Saint-Martin"
+            },
             "ces": {
                 "common": "Svat\u00fd Martin (Francie)",
                 "official": "Svat\u00fd Martin"
@@ -797,8 +821,8 @@
                 "official": "saint Martin"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30fb\u30de\u30eb\u30bf\u30f3\uff08\u30d5\u30e9\u30f3\u30b9\u9818\uff09",
-                "official": "\u30b5\u30f3\u30de\u30eb\u30bf\u30f3\u5cf6"
+                "common": "\u30b5\u30f3\u30fb\u30de\u30eb\u30bf\u30f3",
+                "official": "\u30b5\u30f3\u30de\u30eb\u30bf\u30f3"
             },
             "kor": {
                 "common": "\uc0dd\ub9c8\ub974\ud0f1",
@@ -832,9 +856,17 @@
                 "common": "Saint Martin",
                 "official": "Saint Martin"
             },
+            "srp": {
+                "common": "Sveti Martin",
+                "official": "Sveti Martin"
+            },
             "swe": {
                 "common": "Saint-Martin",
                 "official": "F\u00f6rvaltningsomr\u00e5det Saint-Martin"
+            },
+            "tur": {
+                "common": "Saint Martin",
+                "official": "Saint Martin"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u0645\u0627\u0631\u0679\u0646",
@@ -944,6 +976,14 @@
         ".gp"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+            "official": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
+        },
+        "bre": {
+            "common": "Saint-Martin",
+            "official": "Saint-Martin"
+        },
         "ces": {
             "common": "Svat\u00fd Martin (Francie)",
             "official": "Svat\u00fd Martin"
@@ -1012,9 +1052,17 @@
             "common": "Saint Martin",
             "official": "Saint Martin"
         },
+        "srp": {
+            "common": "Sveti Martin",
+            "official": "Sveti Martin"
+        },
         "swe": {
             "common": "Saint-Martin",
             "official": "F\u00f6rvaltningsomr\u00e5det Saint-Martin"
+        },
+        "tur": {
+            "common": "Saint Martin",
+            "official": "Saint Martin"
         },
         "urd": {
             "common": "\u0633\u06cc\u0646\u0679 \u0645\u0627\u0631\u0679\u0646",
@@ -1265,6 +1313,14 @@
             ".gp"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+                "official": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
+            },
+            "bre": {
+                "common": "Saint-Martin",
+                "official": "Saint-Martin"
+            },
             "ces": {
                 "common": "Svat\u00fd Martin (Francie)",
                 "official": "Svat\u00fd Martin"
@@ -1298,8 +1354,8 @@
                 "official": "saint Martin"
             },
             "jpn": {
-                "common": "\u30b5\u30f3\u30fb\u30de\u30eb\u30bf\u30f3\uff08\u30d5\u30e9\u30f3\u30b9\u9818\uff09",
-                "official": "\u30b5\u30f3\u30de\u30eb\u30bf\u30f3\u5cf6"
+                "common": "\u30b5\u30f3\u30fb\u30de\u30eb\u30bf\u30f3",
+                "official": "\u30b5\u30f3\u30de\u30eb\u30bf\u30f3"
             },
             "kor": {
                 "common": "\uc0dd\ub9c8\ub974\ud0f1",
@@ -1333,9 +1389,17 @@
                 "common": "Saint Martin",
                 "official": "Saint Martin"
             },
+            "srp": {
+                "common": "Sveti Martin",
+                "official": "Sveti Martin"
+            },
             "swe": {
                 "common": "Saint-Martin",
                 "official": "F\u00f6rvaltningsomr\u00e5det Saint-Martin"
+            },
+            "tur": {
+                "common": "Saint Martin",
+                "official": "Saint Martin"
             },
             "urd": {
                 "common": "\u0633\u06cc\u0646\u0679 \u0645\u0627\u0631\u0679\u0646",

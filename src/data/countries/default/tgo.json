@@ -295,6 +295,14 @@
         ".tg"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062a\u0648\u063a\u0648",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0648\u063a\u0648"
+        },
+        "bre": {
+            "common": "Togo",
+            "official": "Republik Togoat"
+        },
         "ces": {
             "common": "Togo",
             "official": "Republika Togo"
@@ -363,9 +371,17 @@
             "common": "Togo",
             "official": "Rep\u00fablica de Togo"
         },
+        "srp": {
+            "common": "Togo",
+            "official": "Republika Togo"
+        },
         "swe": {
             "common": "Togo",
             "official": "Republiken Togo"
+        },
+        "tur": {
+            "common": "Togo",
+            "official": "Togo Cumhuriyeti"
         },
         "urd": {
             "common": "\u0679\u0648\u06af\u0648",

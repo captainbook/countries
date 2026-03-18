@@ -298,6 +298,14 @@
         ".mw"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0645\u0627\u0644\u0627\u0648\u064a",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0627\u0644\u0627\u0648\u064a"
+        },
+        "bre": {
+            "common": "Malawi",
+            "official": "Republik Malawi"
+        },
         "ces": {
             "common": "Malawi",
             "official": "Malawisk\u00e1 republika"
@@ -366,9 +374,17 @@
             "common": "Malawi",
             "official": "Rep\u00fablica de Malawi"
         },
+        "srp": {
+            "common": "Malavi",
+            "official": "Republika Malavi"
+        },
         "swe": {
             "common": "Malawi",
             "official": "Republiken Malawi"
+        },
+        "tur": {
+            "common": "Malavi",
+            "official": "Malavi Cumhuriyeti"
         },
         "urd": {
             "common": "\u0645\u0644\u0627\u0648\u06cc",

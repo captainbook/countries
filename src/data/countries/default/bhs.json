@@ -285,6 +285,14 @@
         ".bs"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0628\u0647\u0627\u0645\u0627",
+            "official": "\u0643\u0648\u0645\u0646\u0648\u0644\u062b \u062c\u0632\u0631 \u0627\u0644\u0628\u0647\u0627\u0645\u0627"
+        },
+        "bre": {
+            "common": "Bahamas",
+            "official": "Kenglad ar Bahamas"
+        },
         "ces": {
             "common": "Bahamy",
             "official": "Bahamsk\u00e9 spole\u010denstv\u00ed"
@@ -357,9 +365,17 @@
             "common": "Bahamas",
             "official": "Commonwealth de las Bahamas"
         },
+        "srp": {
+            "common": "Bahami",
+            "official": "Komonvelt Bahama"
+        },
         "swe": {
             "common": "Bahamas",
             "official": "Samv\u00e4ldet Bahamas"
+        },
+        "tur": {
+            "common": "Bahamalar",
+            "official": "Bahama Milletler Toplulu\u011fu"
         },
         "urd": {
             "common": "\u0628\u06c1\u0627\u0645\u0627\u0633",

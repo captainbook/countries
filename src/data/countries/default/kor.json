@@ -309,6 +309,14 @@
         ".\ud55c\uad6d"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0643\u0648\u0631\u064a\u0627 \u0627\u0644\u062c\u0646\u0648\u0628\u064a\u0629",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0631\u064a\u0627"
+        },
+        "bre": {
+            "common": "Korea ar Su",
+            "official": "Republik Korea"
+        },
         "ces": {
             "common": "Ji\u017en\u00ed Korea",
             "official": "Korejsk\u00e1 republika"
@@ -377,9 +385,17 @@
             "common": "Corea del Sur",
             "official": "Rep\u00fablica de Corea"
         },
+        "srp": {
+            "common": "Ju\u017ena Koreja",
+            "official": "Republika Koreja"
+        },
         "swe": {
             "common": "Sydkorea",
             "official": "Republiken Korea"
+        },
+        "tur": {
+            "common": "G\u00fcney Kore",
+            "official": "Kore Cumhuriyeti"
         },
         "urd": {
             "common": "\u062c\u0646\u0648\u0628\u06cc \u06a9\u0648\u0631\u06cc\u0627",

@@ -61,8 +61,14 @@
                     },
                     {
                         "amount": 0.15,
+                        "end_date": "2023-12-31",
                         "id": "cz_vat_reduced_2013",
                         "start_date": "2013-01-01"
+                    },
+                    {
+                        "amount": 0.12,
+                        "id": "cz_vat_reduced_2024",
+                        "start_date": "2024-01-01"
                     }
                 ],
                 "id": "cz_vat_reduced",
@@ -72,8 +78,14 @@
                 "amounts": [
                     {
                         "amount": 0.1,
+                        "end_date": "2023-12-31",
                         "id": "cz_vat_second_reduced_2015",
                         "start_date": "2015-01-01"
+                    },
+                    {
+                        "amount": 0.12,
+                        "id": "cz_vat_second_reduced_2024",
+                        "start_date": "2024-01-01"
                     }
                 ],
                 "id": "cz_vat_second_reduced",

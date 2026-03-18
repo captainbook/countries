@@ -293,6 +293,14 @@
         ".ph"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0641\u0644\u0628\u064a\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0641\u0644\u0628\u064a\u0646"
+        },
+        "bre": {
+            "common": "Filipinez",
+            "official": "Republik Filipinez"
+        },
         "ces": {
             "common": "Filip\u00edny",
             "official": "Filip\u00ednsk\u00e1 republika"
@@ -361,9 +369,17 @@
             "common": "Filipinas",
             "official": "Rep\u00fablica de las Filipinas"
         },
+        "srp": {
+            "common": "Filipini",
+            "official": "Republika Filipini"
+        },
         "swe": {
             "common": "Filippinerna",
             "official": "Republiken Filippinerna"
+        },
+        "tur": {
+            "common": "Filipinler",
+            "official": "Filipinler Cumhuriyeti"
         },
         "urd": {
             "common": "\u0641\u0644\u067e\u0627\u0626\u0646",

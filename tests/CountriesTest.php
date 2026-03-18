@@ -22,7 +22,7 @@ class CountriesTest extends PHPUnitTestCase
 
     public function testUpdateCountries()
     {
-        if (! function_exists('xdebug_get_code_coverage')) {
+        if (getenv('COUNTRIES_RUN_UPDATER') === '1') {
             ini_set('memory_limit', '4096M');
 
             $config = new ServiceConfig();
@@ -34,7 +34,7 @@ class CountriesTest extends PHPUnitTestCase
             $updater->update();
         }
 
-        $this->assertTrue(! false);
+        $this->assertTrue(true);
     }
 
     public function testCountriesCanFilterOneCountry()

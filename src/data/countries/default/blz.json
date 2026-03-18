@@ -300,6 +300,14 @@
         ".bz"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0644\u064a\u0632",
+            "official": "\u0628\u0644\u064a\u0632"
+        },
+        "bre": {
+            "common": "Belize",
+            "official": "Belize"
+        },
         "ces": {
             "common": "Belize",
             "official": "Belize"
@@ -372,7 +380,15 @@
             "common": "Belice",
             "official": "Belice"
         },
+        "srp": {
+            "common": "Belize",
+            "official": "Belize"
+        },
         "swe": {
+            "common": "Belize",
+            "official": "Belize"
+        },
+        "tur": {
             "common": "Belize",
             "official": "Belize"
         },

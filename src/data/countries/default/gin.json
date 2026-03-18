@@ -300,6 +300,14 @@
         ".gn"
     ],
     "translations": {
+        "ara": {
+            "common": "\u063a\u064a\u0646\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u064a\u0646\u064a\u0627"
+        },
+        "bre": {
+            "common": "Ginea",
+            "official": "Republik Ginea"
+        },
         "ces": {
             "common": "Guinea",
             "official": "Guinejsk\u00e1 republika"
@@ -368,9 +376,17 @@
             "common": "Guinea",
             "official": "Rep\u00fablica de Guinea"
         },
+        "srp": {
+            "common": "Gvineja",
+            "official": "Republika Gvineja"
+        },
         "swe": {
             "common": "Guinea",
             "official": "Republiken Guinea"
+        },
+        "tur": {
+            "common": "Gine",
+            "official": "Gine Cumhuriyeti"
         },
         "urd": {
             "common": "\u06af\u0646\u06cc",

@@ -304,6 +304,14 @@
         ".ie"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0623\u064a\u0631\u0644\u0646\u062f\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u064a\u0631\u0644\u0646\u062f\u0627"
+        },
+        "bre": {
+            "common": "Iwerzhon",
+            "official": "Republik Iwerzhon"
+        },
         "ces": {
             "common": "Irsko",
             "official": "Irsko"
@@ -372,9 +380,17 @@
             "common": "Irlanda",
             "official": "Rep\u00fablica de Irlanda"
         },
+        "srp": {
+            "common": "Irska",
+            "official": "Republika Irska"
+        },
         "swe": {
             "common": "Irland",
             "official": "Irland"
+        },
+        "tur": {
+            "common": "\u0130rlanda",
+            "official": "\u0130rlanda Cumhuriyeti"
         },
         "urd": {
             "common": "\u062c\u0632\u06cc\u0631\u06c1 \u0622\u0626\u0631\u0644\u06cc\u0646\u0688",

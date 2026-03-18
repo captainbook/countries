@@ -295,6 +295,14 @@
         ".hn"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0647\u0646\u062f\u0648\u0631\u0627\u0633",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0647\u0646\u062f\u0648\u0631\u0627\u0633"
+        },
+        "bre": {
+            "common": "Honduras",
+            "official": "Republik Honduras"
+        },
         "ces": {
             "common": "Honduras",
             "official": "Hondurask\u00e1 republika"
@@ -363,9 +371,17 @@
             "common": "Honduras",
             "official": "Rep\u00fablica de Honduras"
         },
+        "srp": {
+            "common": "Honduras",
+            "official": "Republika Honduras"
+        },
         "swe": {
             "common": "Honduras",
             "official": "Republiken Honduras"
+        },
+        "tur": {
+            "common": "Honduras",
+            "official": "Honduras Cumhuriyeti"
         },
         "urd": {
             "common": "\u06c1\u0648\u0646\u0688\u0648\u0631\u0627\u0633",

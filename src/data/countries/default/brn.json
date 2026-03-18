@@ -291,6 +291,14 @@
         ".bn"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0631\u0648\u0646\u0627\u064a",
+            "official": "\u0628\u0631\u0648\u0646\u0627\u064a \u062f\u0627\u0631 \u0627\u0644\u0633\u0644\u0627\u0645"
+        },
+        "bre": {
+            "common": "Brunei",
+            "official": "Stad Brunei Darussalam"
+        },
         "ces": {
             "common": "Brunej",
             "official": "Sultan\u00e1t Brunej"
@@ -363,9 +371,17 @@
             "common": "Brunei",
             "official": "Naci\u00f3n de Brunei, Morada de la Paz"
         },
+        "srp": {
+            "common": "Brunej",
+            "official": "Brunej Darusalam"
+        },
         "swe": {
             "common": "Brunei",
             "official": "Brunei Darussalam"
+        },
+        "tur": {
+            "common": "Brunei",
+            "official": "Brunei Bar\u0131\u015f \u00fclkesi Devleti (Dar\u00fc's-Selam)"
         },
         "urd": {
             "common": "\u0628\u0631\u0648\u0646\u0627\u0626\u06cc",

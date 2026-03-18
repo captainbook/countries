@@ -449,6 +449,14 @@
             ".\u53f0\u6e7e"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062a\u0627\u064a\u0648\u0627\u0646",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u064a\u0646 (\u062a\u0627\u064a\u0648\u0627\u0646)"
+            },
+            "bre": {
+                "common": "Taiwan",
+                "official": "Republik Sina (Taiwan)"
+            },
             "ces": {
                 "common": "Tchaj-wan",
                 "official": "\u010c\u00ednsk\u00e1 republika"
@@ -482,8 +490,8 @@
                 "official": "Repubblica cinese (Taiwan)"
             },
             "jpn": {
-                "common": "\u53f0\u6e7e",
-                "official": "\u4e2d\u83ef\u6c11\u56fd"
+                "common": "\u4e2d\u83ef\u6c11\u56fd",
+                "official": "\u53f0\u6e7e"
             },
             "kor": {
                 "common": "\ub300\ub9cc",
@@ -517,13 +525,25 @@
                 "common": "Taiw\u00e1n",
                 "official": "Rep\u00fablica de China en Taiw\u00e1n"
             },
+            "srp": {
+                "common": "Tajvan",
+                "official": "Republika Kina (Tajvan)"
+            },
             "swe": {
                 "common": "Taiwan",
                 "official": "Republiken Kina"
             },
+            "tur": {
+                "common": "Tayvan",
+                "official": "\u00e7in Cumhuriyeti (Tayvan)"
+            },
             "urd": {
                 "common": "\u062a\u0627\u0626\u06cc\u0648\u0627\u0646",
                 "official": "\u062c\u0645\u06c1\u0648\u0631\u06cc\u06c1 \u0686\u06cc\u0646 (\u062a\u0627\u0626\u06cc\u0648\u0627\u0646)"
+            },
+            "zho": {
+                "common": "\u53f0\u7063",
+                "official": "\u4e2d\u83ef\u6c11\u570b"
             }
         },
         "type": "Sovereign country",
@@ -641,6 +661,14 @@
         ".\u53f0\u7063"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062a\u0627\u064a\u0648\u0627\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u064a\u0646 (\u062a\u0627\u064a\u0648\u0627\u0646)"
+        },
+        "bre": {
+            "common": "Taiwan",
+            "official": "Republik Sina (Taiwan)"
+        },
         "ces": {
             "common": "Tchaj-wan",
             "official": "\u010c\u00ednsk\u00e1 republika"
@@ -709,13 +737,25 @@
             "common": "Taiw\u00e1n",
             "official": "Rep\u00fablica de China en Taiw\u00e1n"
         },
+        "srp": {
+            "common": "Tajvan",
+            "official": "Republika Kina (Tajvan)"
+        },
         "swe": {
             "common": "Taiwan",
             "official": "Republiken Kina"
         },
+        "tur": {
+            "common": "Tayvan",
+            "official": "\u00e7in Cumhuriyeti (Tayvan)"
+        },
         "urd": {
             "common": "\u062a\u0627\u0626\u06cc\u0648\u0627\u0646",
             "official": "\u062c\u0645\u06c1\u0648\u0631\u06cc\u06c1 \u0686\u06cc\u0646 (\u062a\u0627\u0626\u06cc\u0648\u0627\u0646)"
+        },
+        "zho": {
+            "common": "\u53f0\u7063",
+            "official": "\u4e2d\u83ef\u6c11\u570b"
         }
     },
     "type": "Sovereign country",
@@ -959,6 +999,14 @@
             ".\u53f0\u6e7e"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062a\u0627\u064a\u0648\u0627\u0646",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u064a\u0646 (\u062a\u0627\u064a\u0648\u0627\u0646)"
+            },
+            "bre": {
+                "common": "Taiwan",
+                "official": "Republik Sina (Taiwan)"
+            },
             "ces": {
                 "common": "Tchaj-wan",
                 "official": "\u010c\u00ednsk\u00e1 republika"
@@ -992,8 +1040,8 @@
                 "official": "Repubblica cinese (Taiwan)"
             },
             "jpn": {
-                "common": "\u53f0\u6e7e",
-                "official": "\u4e2d\u83ef\u6c11\u56fd"
+                "common": "\u4e2d\u83ef\u6c11\u56fd",
+                "official": "\u53f0\u6e7e"
             },
             "kor": {
                 "common": "\ub300\ub9cc",
@@ -1027,13 +1075,25 @@
                 "common": "Taiw\u00e1n",
                 "official": "Rep\u00fablica de China en Taiw\u00e1n"
             },
+            "srp": {
+                "common": "Tajvan",
+                "official": "Republika Kina (Tajvan)"
+            },
             "swe": {
                 "common": "Taiwan",
                 "official": "Republiken Kina"
             },
+            "tur": {
+                "common": "Tayvan",
+                "official": "\u00e7in Cumhuriyeti (Tayvan)"
+            },
             "urd": {
                 "common": "\u062a\u0627\u0626\u06cc\u0648\u0627\u0646",
                 "official": "\u062c\u0645\u06c1\u0648\u0631\u06cc\u06c1 \u0686\u06cc\u0646 (\u062a\u0627\u0626\u06cc\u0648\u0627\u0646)"
+            },
+            "zho": {
+                "common": "\u53f0\u7063",
+                "official": "\u4e2d\u83ef\u6c11\u570b"
             }
         },
         "type": "Sovereign country",

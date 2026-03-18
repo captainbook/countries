@@ -296,6 +296,14 @@
         ".ht"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0647\u0627\u064a\u062a\u064a",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0647\u0627\u064a\u062a\u064a"
+        },
+        "bre": {
+            "common": "Haiti",
+            "official": "Republik Haiti"
+        },
         "ces": {
             "common": "Haiti",
             "official": "Republika Haiti"
@@ -364,9 +372,17 @@
             "common": "Haiti",
             "official": "Rep\u00fablica de Hait\u00ed"
         },
+        "srp": {
+            "common": "Haiti",
+            "official": "Republika Haiti"
+        },
         "swe": {
             "common": "Haiti",
             "official": "Republiken Haiti"
+        },
+        "tur": {
+            "common": "Haiti",
+            "official": "Haiti Cumhuriyeti"
         },
         "urd": {
             "common": "\u06c1\u06cc\u0679\u06cc",

@@ -296,6 +296,14 @@
         ".ao"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0646\u063a\u0648\u0644\u0627",
+            "official": "\u0623\u0646\u063a\u0648\u0644\u0627"
+        },
+        "bre": {
+            "common": "Angola",
+            "official": "Republik Angola"
+        },
         "ces": {
             "common": "Angola",
             "official": "Angolsk\u00e1 republika"
@@ -368,9 +376,17 @@
             "common": "Angola",
             "official": "Rep\u00fablica de Angola"
         },
+        "srp": {
+            "common": "Angola",
+            "official": "Republika Angola"
+        },
         "swe": {
             "common": "Angola",
             "official": "Republiken Angola"
+        },
+        "tur": {
+            "common": "Angola",
+            "official": "Angola Cumhuriyeti"
         },
         "urd": {
             "common": "\u0627\u0646\u06af\u0648\u0644\u06c1",

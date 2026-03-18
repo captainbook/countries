@@ -305,6 +305,14 @@
         ".cy"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0642\u0628\u0631\u0635",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0642\u0628\u0631\u0635"
+        },
+        "bre": {
+            "common": "Kiprenez",
+            "official": "Republik Kiprenez"
+        },
         "ces": {
             "common": "Kypr",
             "official": "Kypersk\u00e1 republika"
@@ -377,9 +385,17 @@
             "common": "Chipre",
             "official": "Rep\u00fablica de Chipre"
         },
+        "srp": {
+            "common": "Kipar",
+            "official": "Republika Kipar"
+        },
         "swe": {
             "common": "Cypern",
             "official": "Republiken Cypern"
+        },
+        "tur": {
+            "common": "K\u0131br\u0131s",
+            "official": "K\u0131br\u0131s Cumhuriyeti"
         },
         "urd": {
             "common": "\u0642\u0628\u0631\u0635",

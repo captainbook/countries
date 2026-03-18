@@ -438,6 +438,14 @@
             ".as"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629",
+                "official": "\u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629"
+            },
+            "bre": {
+                "common": "Samoa Amerikan",
+                "official": "Samoa Amerikan"
+            },
             "ces": {
                 "common": "Americk\u00e1 Samoa",
                 "official": "Americk\u00e1 Samoa"
@@ -472,7 +480,7 @@
             },
             "jpn": {
                 "common": "\u30a2\u30e1\u30ea\u30ab\u9818\u30b5\u30e2\u30a2",
-                "official": "\u7c73\u30b5\u30e2\u30a2"
+                "official": "\u7c73\u9818\u30b5\u30e2\u30a2"
             },
             "kor": {
                 "common": "\uc544\uba54\ub9ac\uce78\uc0ac\ubaa8\uc544",
@@ -506,9 +514,17 @@
                 "common": "Samoa Americana",
                 "official": "Samoa Americana"
             },
+            "srp": {
+                "common": "Ameri\u010dka Samoa",
+                "official": "Ameri\u010dka Samoa"
+            },
             "swe": {
                 "common": "Amerikanska Samoa",
                 "official": "Amerikanska Samoa"
+            },
+            "tur": {
+                "common": "Amerikan Samoas\u0131",
+                "official": "Amerikan Samoas\u0131"
             },
             "urd": {
                 "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u0633\u0645\u0648\u0648\u0627",
@@ -622,6 +638,14 @@
         ".as"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629",
+            "official": "\u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629"
+        },
+        "bre": {
+            "common": "Samoa Amerikan",
+            "official": "Samoa Amerikan"
+        },
         "ces": {
             "common": "Americk\u00e1 Samoa",
             "official": "Americk\u00e1 Samoa"
@@ -690,9 +714,17 @@
             "common": "Samoa Americana",
             "official": "Samoa Americana"
         },
+        "srp": {
+            "common": "Ameri\u010dka Samoa",
+            "official": "Ameri\u010dka Samoa"
+        },
         "swe": {
             "common": "Amerikanska Samoa",
             "official": "Amerikanska Samoa"
+        },
+        "tur": {
+            "common": "Amerikan Samoas\u0131",
+            "official": "Amerikan Samoas\u0131"
         },
         "urd": {
             "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u0633\u0645\u0648\u0648\u0627",
@@ -945,6 +977,14 @@
             ".as"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629",
+                "official": "\u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629"
+            },
+            "bre": {
+                "common": "Samoa Amerikan",
+                "official": "Samoa Amerikan"
+            },
             "ces": {
                 "common": "Americk\u00e1 Samoa",
                 "official": "Americk\u00e1 Samoa"
@@ -979,7 +1019,7 @@
             },
             "jpn": {
                 "common": "\u30a2\u30e1\u30ea\u30ab\u9818\u30b5\u30e2\u30a2",
-                "official": "\u7c73\u30b5\u30e2\u30a2"
+                "official": "\u7c73\u9818\u30b5\u30e2\u30a2"
             },
             "kor": {
                 "common": "\uc544\uba54\ub9ac\uce78\uc0ac\ubaa8\uc544",
@@ -1013,9 +1053,17 @@
                 "common": "Samoa Americana",
                 "official": "Samoa Americana"
             },
+            "srp": {
+                "common": "Ameri\u010dka Samoa",
+                "official": "Ameri\u010dka Samoa"
+            },
             "swe": {
                 "common": "Amerikanska Samoa",
                 "official": "Amerikanska Samoa"
+            },
+            "tur": {
+                "common": "Amerikan Samoas\u0131",
+                "official": "Amerikan Samoas\u0131"
             },
             "urd": {
                 "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u0633\u0645\u0648\u0648\u0627",

@@ -304,6 +304,14 @@
         "\u0627\u06cc\u0631\u0627\u0646."
     ],
     "translations": {
+        "ara": {
+            "common": "\u0625\u064a\u0631\u0627\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0625\u064a\u0631\u0627\u0646 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064a\u0629"
+        },
+        "bre": {
+            "common": "Iran",
+            "official": "Republik Islamek Iran"
+        },
         "ces": {
             "common": "\u00cdr\u00e1n",
             "official": "Isl\u00e1msk\u00e1 republika \u00cdr\u00e1n"
@@ -348,6 +356,10 @@
             "common": "Iran",
             "official": "Islamitische Republiek Iran"
         },
+        "per": {
+            "common": "\u0627\u06cc\u0631\u0627\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u06cc \u0627\u0633\u0644\u0627\u0645\u06cc \u0627\u06cc\u0631\u0627\u0646"
+        },
         "pol": {
             "common": "Iran",
             "official": "Islamska Republika Iranu"
@@ -368,9 +380,17 @@
             "common": "Iran",
             "official": "Rep\u00fablica Isl\u00e1mica de Ir\u00e1n"
         },
+        "srp": {
+            "common": "Iran",
+            "official": "Islamska Republika Iran"
+        },
         "swe": {
             "common": "Iran",
             "official": "Islamiska republiken Iran"
+        },
+        "tur": {
+            "common": "\u0130ran",
+            "official": "\u0130ran \u0130slam Cumhuriyeti"
         },
         "urd": {
             "common": "\u0627\u06cc\u0631\u0627\u0646",

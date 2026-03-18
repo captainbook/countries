@@ -305,6 +305,14 @@
         ".cm"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0643\u0627\u0645\u064a\u0631\u0648\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0643\u0627\u0645\u064a\u0631\u0648\u0646"
+        },
+        "bre": {
+            "common": "Kameroun",
+            "official": "Republik Kameroun"
+        },
         "ces": {
             "common": "Kamerun",
             "official": "Kamerunsk\u00e1 republika"
@@ -377,9 +385,17 @@
             "common": "Camer\u00fan",
             "official": "Rep\u00fablica de Camer\u00fan"
         },
+        "srp": {
+            "common": "Kamerun",
+            "official": "Republika Kamerun"
+        },
         "swe": {
             "common": "Kamerun",
             "official": "Republiken Kamerun"
+        },
+        "tur": {
+            "common": "Kamerun",
+            "official": "Kamerun Cumhuriyeti"
         },
         "urd": {
             "common": "\u06a9\u06cc\u0645\u0631\u0648\u0646",

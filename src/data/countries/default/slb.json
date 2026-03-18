@@ -284,6 +284,14 @@
         ".sb"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u0631 \u0633\u0644\u064a\u0645\u0627\u0646",
+            "official": "\u062c\u0632\u0631 \u0633\u0644\u064a\u0645\u0627\u0646"
+        },
+        "bre": {
+            "common": "Inizi Salomon",
+            "official": "Inizi Salomon"
+        },
         "ces": {
             "common": "\u0160alamounovy ostrovy",
             "official": "\u0160alamounovy ostrovy"
@@ -352,9 +360,17 @@
             "common": "Islas Salom\u00f3n",
             "official": "islas Salom\u00f3n"
         },
+        "srp": {
+            "common": "Solomonova Ostrva",
+            "official": "Solomonova Ostrva"
+        },
         "swe": {
             "common": "Salomon\u00f6arna",
             "official": "Salomon\u00f6arna"
+        },
+        "tur": {
+            "common": "Solomon Adalar\u0131",
+            "official": "Solomon Adalar\u0131"
         },
         "urd": {
             "common": "\u062c\u0632\u0627\u0626\u0631 \u0633\u0644\u06cc\u0645\u0627\u0646",

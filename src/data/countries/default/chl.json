@@ -295,6 +295,14 @@
         ".cl"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062a\u0634\u064a\u0644\u064a",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0634\u064a\u0644\u064a"
+        },
+        "bre": {
+            "common": "Chile",
+            "official": "Republik Chile"
+        },
         "ces": {
             "common": "Chile",
             "official": "Chilsk\u00e1 republika"
@@ -367,9 +375,17 @@
             "common": "Chile",
             "official": "Rep\u00fablica de Chile"
         },
+        "srp": {
+            "common": "\u010cile",
+            "official": "Republika \u010cile"
+        },
         "swe": {
             "common": "Chile",
             "official": "Republiken Chile"
+        },
+        "tur": {
+            "common": "\u015fili",
+            "official": "\u015fili Cumhuriyeti"
         },
         "urd": {
             "common": "\u0686\u0644\u06cc",

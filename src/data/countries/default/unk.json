@@ -291,8 +291,18 @@
             "region": "Europe",
             "status": "user-assigned",
             "subregion": "Southeast Europe",
-            "tld": [],
+            "tld": [
+                ".xk"
+            ],
             "translations": {
+                "ara": {
+                    "common": "\u0643\u0648\u0633\u0648\u0641\u0648",
+                    "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0633\u0648\u0641\u0648"
+                },
+                "bre": {
+                    "common": "Kosovo",
+                    "official": "Republik Kosovo"
+                },
                 "ces": {
                     "common": "Kosovo",
                     "official": "Kosovsk\u00e1 republika"
@@ -324,6 +334,10 @@
                 "ita": {
                     "common": "Kosovo",
                     "official": "Repubblica del Kosovo"
+                },
+                "jpn": {
+                    "common": "\u30b3\u30bd\u30dc",
+                    "official": "\u30b3\u30bd\u30dc\u5171\u548c\u56fd"
                 },
                 "kor": {
                     "common": "\ucf54\uc18c\ubcf4",
@@ -357,9 +371,17 @@
                     "common": "Kosovo",
                     "official": "Rep\u00fablica de Kosovo"
                 },
+                "srp": {
+                    "common": "Kosovo",
+                    "official": "Republika Kosovo"
+                },
                 "swe": {
                     "common": "Kosovo",
                     "official": "Republiken Kosovo"
+                },
+                "tur": {
+                    "common": "Kosova",
+                    "official": "Kosova Cumhuriyeti"
                 },
                 "urd": {
                     "common": "\u06a9\u0648\u0633\u0648\u0648\u06c1",
@@ -459,8 +481,18 @@
         "tiny": "-99",
         "tlc": "1",
         "tlc_diff": "1",
-        "tld": [],
+        "tld": [
+            ".xk"
+        ],
         "translations": {
+            "ara": {
+                "common": "\u0643\u0648\u0633\u0648\u0641\u0648",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0633\u0648\u0641\u0648"
+            },
+            "bre": {
+                "common": "Kosovo",
+                "official": "Republik Kosovo"
+            },
             "ces": {
                 "common": "Kosovo",
                 "official": "Kosovsk\u00e1 republika"
@@ -492,6 +524,10 @@
             "ita": {
                 "common": "Kosovo",
                 "official": "Repubblica del Kosovo"
+            },
+            "jpn": {
+                "common": "\u30b3\u30bd\u30dc",
+                "official": "\u30b3\u30bd\u30dc\u5171\u548c\u56fd"
             },
             "kor": {
                 "common": "\ucf54\uc18c\ubcf4",
@@ -525,9 +561,17 @@
                 "common": "Kosovo",
                 "official": "Rep\u00fablica de Kosovo"
             },
+            "srp": {
+                "common": "Kosovo",
+                "official": "Republika Kosovo"
+            },
             "swe": {
                 "common": "Kosovo",
                 "official": "Republiken Kosovo"
+            },
+            "tur": {
+                "common": "Kosova",
+                "official": "Kosova Cumhuriyeti"
             },
             "urd": {
                 "common": "\u06a9\u0648\u0633\u0648\u0648\u06c1",
@@ -762,8 +806,18 @@
         "region": "Europe",
         "status": "user-assigned",
         "subregion": "Southeast Europe",
-        "tld": [],
+        "tld": [
+            ".xk"
+        ],
         "translations": {
+            "ara": {
+                "common": "\u0643\u0648\u0633\u0648\u0641\u0648",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0633\u0648\u0641\u0648"
+            },
+            "bre": {
+                "common": "Kosovo",
+                "official": "Republik Kosovo"
+            },
             "ces": {
                 "common": "Kosovo",
                 "official": "Kosovsk\u00e1 republika"
@@ -795,6 +849,10 @@
             "ita": {
                 "common": "Kosovo",
                 "official": "Repubblica del Kosovo"
+            },
+            "jpn": {
+                "common": "\u30b3\u30bd\u30dc",
+                "official": "\u30b3\u30bd\u30dc\u5171\u548c\u56fd"
             },
             "kor": {
                 "common": "\ucf54\uc18c\ubcf4",
@@ -828,9 +886,17 @@
                 "common": "Kosovo",
                 "official": "Rep\u00fablica de Kosovo"
             },
+            "srp": {
+                "common": "Kosovo",
+                "official": "Republika Kosovo"
+            },
             "swe": {
                 "common": "Kosovo",
                 "official": "Republiken Kosovo"
+            },
+            "tur": {
+                "common": "Kosova",
+                "official": "Kosova Cumhuriyeti"
             },
             "urd": {
                 "common": "\u06a9\u0648\u0633\u0648\u0648\u06c1",
@@ -933,8 +999,19 @@
     "tiny": "-99",
     "tlc": "1",
     "tlc_diff": "1",
-    "tld": [],
+    "tld": [
+        ".xk"
+    ],
+    "tld_rinvex": [],
     "translations": {
+        "ara": {
+            "common": "\u0643\u0648\u0633\u0648\u0641\u0648",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0633\u0648\u0641\u0648"
+        },
+        "bre": {
+            "common": "Kosovo",
+            "official": "Republik Kosovo"
+        },
         "ces": {
             "common": "Kosovo",
             "official": "Kosovsk\u00e1 republika"
@@ -966,6 +1043,10 @@
         "ita": {
             "common": "Kosovo",
             "official": "Repubblica del Kosovo"
+        },
+        "jpn": {
+            "common": "\u30b3\u30bd\u30dc",
+            "official": "\u30b3\u30bd\u30dc\u5171\u548c\u56fd"
         },
         "kor": {
             "common": "\ucf54\uc18c\ubcf4",
@@ -999,9 +1080,17 @@
             "common": "Kosovo",
             "official": "Rep\u00fablica de Kosovo"
         },
+        "srp": {
+            "common": "Kosovo",
+            "official": "Republika Kosovo"
+        },
         "swe": {
             "common": "Kosovo",
             "official": "Republiken Kosovo"
+        },
+        "tur": {
+            "common": "Kosova",
+            "official": "Kosova Cumhuriyeti"
         },
         "urd": {
             "common": "\u06a9\u0648\u0633\u0648\u0648\u06c1",
@@ -1242,8 +1331,18 @@
             "region": "Europe",
             "status": "user-assigned",
             "subregion": "Southeast Europe",
-            "tld": [],
+            "tld": [
+                ".xk"
+            ],
             "translations": {
+                "ara": {
+                    "common": "\u0643\u0648\u0633\u0648\u0641\u0648",
+                    "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0633\u0648\u0641\u0648"
+                },
+                "bre": {
+                    "common": "Kosovo",
+                    "official": "Republik Kosovo"
+                },
                 "ces": {
                     "common": "Kosovo",
                     "official": "Kosovsk\u00e1 republika"
@@ -1275,6 +1374,10 @@
                 "ita": {
                     "common": "Kosovo",
                     "official": "Repubblica del Kosovo"
+                },
+                "jpn": {
+                    "common": "\u30b3\u30bd\u30dc",
+                    "official": "\u30b3\u30bd\u30dc\u5171\u548c\u56fd"
                 },
                 "kor": {
                     "common": "\ucf54\uc18c\ubcf4",
@@ -1308,9 +1411,17 @@
                     "common": "Kosovo",
                     "official": "Rep\u00fablica de Kosovo"
                 },
+                "srp": {
+                    "common": "Kosovo",
+                    "official": "Republika Kosovo"
+                },
                 "swe": {
                     "common": "Kosovo",
                     "official": "Republiken Kosovo"
+                },
+                "tur": {
+                    "common": "Kosova",
+                    "official": "Kosova Cumhuriyeti"
                 },
                 "urd": {
                     "common": "\u06a9\u0648\u0633\u0648\u0648\u06c1",
@@ -1410,8 +1521,18 @@
         "tiny": "-99",
         "tlc": "1",
         "tlc_diff": "1",
-        "tld": [],
+        "tld": [
+            ".xk"
+        ],
         "translations": {
+            "ara": {
+                "common": "\u0643\u0648\u0633\u0648\u0641\u0648",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0633\u0648\u0641\u0648"
+            },
+            "bre": {
+                "common": "Kosovo",
+                "official": "Republik Kosovo"
+            },
             "ces": {
                 "common": "Kosovo",
                 "official": "Kosovsk\u00e1 republika"
@@ -1443,6 +1564,10 @@
             "ita": {
                 "common": "Kosovo",
                 "official": "Repubblica del Kosovo"
+            },
+            "jpn": {
+                "common": "\u30b3\u30bd\u30dc",
+                "official": "\u30b3\u30bd\u30dc\u5171\u548c\u56fd"
             },
             "kor": {
                 "common": "\ucf54\uc18c\ubcf4",
@@ -1476,9 +1601,17 @@
                 "common": "Kosovo",
                 "official": "Rep\u00fablica de Kosovo"
             },
+            "srp": {
+                "common": "Kosovo",
+                "official": "Republika Kosovo"
+            },
             "swe": {
                 "common": "Kosovo",
                 "official": "Republiken Kosovo"
+            },
+            "tur": {
+                "common": "Kosova",
+                "official": "Kosova Cumhuriyeti"
             },
             "urd": {
                 "common": "\u06a9\u0648\u0633\u0648\u0648\u06c1",

@@ -321,6 +321,14 @@
         ".be"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0644\u062c\u064a\u0643\u0627",
+            "official": "\u0645\u0645\u0644\u0643\u0629 \u0628\u0644\u062c\u064a\u0643\u0627"
+        },
+        "bre": {
+            "common": "Belgia",
+            "official": "Rouantelezh Belgia"
+        },
         "ces": {
             "common": "Belgie",
             "official": "Belgick\u00e9 kr\u00e1lovstv\u00ed"
@@ -393,9 +401,17 @@
             "common": "B\u00e9lgica",
             "official": "Reino de B\u00e9lgica"
         },
+        "srp": {
+            "common": "Belgija",
+            "official": "Kraljevina Belgija"
+        },
         "swe": {
             "common": "Belgien",
             "official": "Konungariket Belgien"
+        },
+        "tur": {
+            "common": "Bel\u00e7ika",
+            "official": "Bel\u00e7ika Krall\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u0628\u0644\u062c\u0626\u06cc\u0645",

@@ -310,6 +310,14 @@
         ".tz"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062a\u0646\u0632\u0627\u0646\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0646\u0632\u0627\u0646\u064a\u0627 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629"
+        },
+        "bre": {
+            "common": "Tanzania",
+            "official": "Republik Unanet Tanzania"
+        },
         "ces": {
             "common": "Tanzanie",
             "official": "Sjednocen\u00e1 tanzansk\u00e1 republika"
@@ -378,9 +386,17 @@
             "common": "Tanzania",
             "official": "Rep\u00fablica Unida de Tanzania"
         },
+        "srp": {
+            "common": "Tanzanija",
+            "official": "Ujedinjena Republika Tanzanija"
+        },
         "swe": {
             "common": "Tanzania",
             "official": "F\u00f6renade republiken Tanzania"
+        },
+        "tur": {
+            "common": "Tanzanya",
+            "official": "Tanzanya Birle\u015fik Cumhuriyeti"
         },
         "urd": {
             "common": "\u062a\u0646\u0632\u0627\u0646\u06cc\u06c1",

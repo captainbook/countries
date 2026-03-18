@@ -284,6 +284,14 @@
         ".au"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0623\u0633\u062a\u0631\u0627\u0644\u064a\u0627",
+            "official": "\u0643\u0648\u0645\u0648\u0646\u0648\u0644\u062b \u0623\u0633\u062a\u0631\u0627\u0644\u064a\u0627"
+        },
+        "bre": {
+            "common": "Aostralia",
+            "official": "Kenglad Aostralia"
+        },
         "ces": {
             "common": "Austr\u00e1lie",
             "official": "Australsk\u00e9 spole\u010denstv\u00ed"
@@ -356,9 +364,17 @@
             "common": "Australia",
             "official": "Mancomunidad de Australia"
         },
+        "srp": {
+            "common": "Australija",
+            "official": "Komonvelt Australija"
+        },
         "swe": {
             "common": "Australien",
             "official": "Australiska statsf\u00f6rbundet"
+        },
+        "tur": {
+            "common": "Avustralya",
+            "official": "Avustralya Federal Devleti"
         },
         "urd": {
             "common": "\u0622\u0633\u0679\u0631\u06cc\u0644\u06cc\u0627",

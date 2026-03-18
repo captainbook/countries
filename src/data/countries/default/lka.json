@@ -297,6 +297,14 @@
         ".\u0dbd\u0d82\u0d9a\u0dcf"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0631\u064a\u0644\u0627\u0646\u0643\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0631\u064a\u0644\u0627\u0646\u0643\u0627 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629 \u0627\u0644\u0634\u0639\u0628\u064a\u0629"
+        },
+        "bre": {
+            "common": "Sri Lanka",
+            "official": "Republik Demokratel ha Sokialour Sri Lanka"
+        },
         "ces": {
             "common": "Sr\u00ed Lanka",
             "official": "Sr\u00edlansk\u00e1 demokratick\u00e1 socialistick\u00e1 republika"
@@ -365,9 +373,17 @@
             "common": "Sri Lanka",
             "official": "Rep\u00fablica Democr\u00e1tica Socialista de Sri Lanka"
         },
+        "srp": {
+            "common": "\u0160ri Lanka",
+            "official": "Demokratska Socijalisti\u010dka Republika \u0160ri Lanka"
+        },
         "swe": {
             "common": "Sri Lanka",
             "official": "Demokratiska socialistiska republiken Sri Lanka"
+        },
+        "tur": {
+            "common": "Sri Lanka",
+            "official": "Sri Lanka Demokratik Sosyalist Cumhuriyeti"
         },
         "urd": {
             "common": "\u0633\u0631\u06cc \u0644\u0646\u06a9\u0627",

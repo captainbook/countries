@@ -308,6 +308,14 @@
         ".bg"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0644\u063a\u0627\u0631\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0644\u063a\u0627\u0631\u064a\u0627"
+        },
+        "bre": {
+            "common": "Bulgaria",
+            "official": "Republik Bulgaria"
+        },
         "ces": {
             "common": "Bulharsko",
             "official": "Bulharsk\u00e1 republika"
@@ -380,9 +388,17 @@
             "common": "Bulgaria",
             "official": "Rep\u00fablica de Bulgaria"
         },
+        "srp": {
+            "common": "Bugarska",
+            "official": "Republika Bugarska"
+        },
         "swe": {
             "common": "Bulgarien",
             "official": "Republiken Bulgarien"
+        },
+        "tur": {
+            "common": "Bulgaristan",
+            "official": "Bulgaristan Cumhuriyeti"
         },
         "urd": {
             "common": "\u0628\u0644\u063a\u0627\u0631\u06cc\u06c1",

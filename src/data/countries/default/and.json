@@ -295,6 +295,14 @@
         ".ad"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0623\u0646\u062f\u0648\u0631\u0627",
+            "official": "\u0625\u0645\u0627\u0631\u0629 \u0623\u0646\u062f\u0648\u0631\u0627"
+        },
+        "bre": {
+            "common": "Andorra",
+            "official": "Pri\u00f1selezh Andorra"
+        },
         "ces": {
             "common": "Andorra",
             "official": "Andorrsk\u00e9 kn\u00ed\u017eectv\u00ed"
@@ -367,9 +375,17 @@
             "common": "Andorra",
             "official": "Principado de Andorra"
         },
+        "srp": {
+            "common": "Andora",
+            "official": "Kne\u017eevina Andora"
+        },
         "swe": {
             "common": "Andorra",
             "official": "Furstend\u00f6met Andorra"
+        },
+        "tur": {
+            "common": "Andorra",
+            "official": "Andorra Prensli\u011fi"
         },
         "urd": {
             "common": "\u0627\u0646\u0688\u0648\u0631\u0627",

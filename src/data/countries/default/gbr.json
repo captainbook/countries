@@ -298,6 +298,14 @@
         ".uk"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629",
+            "official": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0644\u0628\u0631\u064a\u0637\u0627\u0646\u064a\u0627 \u0627\u0644\u0639\u0638\u0645\u0649 \u0648\u0627\u064a\u0631\u0644\u0646\u062f\u0627 \u0627\u0644\u0634\u0645\u0627\u0644\u064a\u0629"
+        },
+        "bre": {
+            "common": "Rouantelezh-Unanet",
+            "official": "Rouantelezh-Unanet Breizh-Veur ha Norzhiwerzhon"
+        },
         "ces": {
             "common": "Spojen\u00e9 kr\u00e1lovstv\u00ed",
             "official": "Spojen\u00e9 kr\u00e1lovstv\u00ed Velk\u00e9 Brit\u00e1nie a Severn\u00edho Irska"
@@ -347,7 +355,7 @@
             "official": "\u067e\u0627\u062f\u0634\u0627\u0647\u06cc \u0645\u062a\u062d\u062f \u0628\u0631\u06cc\u062a\u0627\u0646\u06cc\u0627\u06cc \u06a9\u0628\u06cc\u0631 \u0648 \u0627\u06cc\u0631\u0644\u0646\u062f \u0634\u0645\u0627\u0644\u06cc"
         },
         "pol": {
-            "common": "Zjednoczone Kr\u0142lestwo",
+            "common": "Zjednoczone Kr\u00f3lestwo",
             "official": "Zjednoczone Kr\u00f3lestwo Wielkiej Brytanii i Irlandii P\u00f3\u0142nocnej"
         },
         "por": {
@@ -366,9 +374,17 @@
             "common": "Reino Unido",
             "official": "Reino Unido de Gran Breta\u00f1a e Irlanda del Norte"
         },
+        "srp": {
+            "common": "Ujedinjeno Kraljevstvo",
+            "official": "Ujedinjeno Kraljevstvo Velike Britanije i Severne Irske"
+        },
         "swe": {
             "common": "Storbritannien",
             "official": "F\u00f6renade konungariket Storbritannien och Nordirland"
+        },
+        "tur": {
+            "common": "Birle\u015fik Krall\u0131k",
+            "official": "B\u00fcy\u00fck Britanya ve Kuzey \u0130rlanda Birle\u015fik Krall\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u0645\u0645\u0644\u06a9\u062a\u0650 \u0645\u062a\u062d\u062f\u06c1",

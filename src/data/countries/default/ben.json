@@ -296,6 +296,14 @@
         ".bj"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0646\u064a\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0646\u064a\u0646"
+        },
+        "bre": {
+            "common": "Benin",
+            "official": "Republik Benin"
+        },
         "ces": {
             "common": "Benin",
             "official": "Beninsk\u00e1 republika"
@@ -368,9 +376,17 @@
             "common": "Ben\u00edn",
             "official": "Rep\u00fablica de Benin"
         },
+        "srp": {
+            "common": "Benin",
+            "official": "Republika Benin"
+        },
         "swe": {
             "common": "Benin",
             "official": "Republiken Benin"
+        },
+        "tur": {
+            "common": "Benin",
+            "official": "Benin Cumhuriyeti"
         },
         "urd": {
             "common": "\u0628\u06cc\u0646\u0646",

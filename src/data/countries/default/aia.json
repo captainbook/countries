@@ -290,6 +290,14 @@
             ".ai"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627",
+                "official": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627"
+            },
+            "bre": {
+                "common": "Anguilla",
+                "official": "Anguilla"
+            },
             "ces": {
                 "common": "Anguilla",
                 "official": "Anguilla"
@@ -324,7 +332,7 @@
             },
             "jpn": {
                 "common": "\u30a2\u30f3\u30ae\u30e9",
-                "official": "\u30a2\u30f3\u30b0\u30a3\u30e9"
+                "official": "\u30a2\u30f3\u30ae\u30e9"
             },
             "kor": {
                 "common": "\uc575\uadc8\ub77c",
@@ -358,7 +366,15 @@
                 "common": "Anguilla",
                 "official": "Anguila"
             },
+            "srp": {
+                "common": "Angvila",
+                "official": "Angvila"
+            },
             "swe": {
+                "common": "Anguilla",
+                "official": "Anguilla"
+            },
+            "tur": {
                 "common": "Anguilla",
                 "official": "Anguilla"
             },
@@ -749,6 +765,14 @@
             ".ai"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627",
+                "official": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627"
+            },
+            "bre": {
+                "common": "Anguilla",
+                "official": "Anguilla"
+            },
             "ces": {
                 "common": "Anguilla",
                 "official": "Anguilla"
@@ -783,7 +807,7 @@
             },
             "jpn": {
                 "common": "\u30a2\u30f3\u30ae\u30e9",
-                "official": "\u30a2\u30f3\u30b0\u30a3\u30e9"
+                "official": "\u30a2\u30f3\u30ae\u30e9"
             },
             "kor": {
                 "common": "\uc575\uadc8\ub77c",
@@ -817,7 +841,15 @@
                 "common": "Anguilla",
                 "official": "Anguila"
             },
+            "srp": {
+                "common": "Angvila",
+                "official": "Angvila"
+            },
             "swe": {
+                "common": "Anguilla",
+                "official": "Anguilla"
+            },
+            "tur": {
                 "common": "Anguilla",
                 "official": "Anguilla"
             },
@@ -928,6 +960,14 @@
         ".ai"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627",
+            "official": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627"
+        },
+        "bre": {
+            "common": "Anguilla",
+            "official": "Anguilla"
+        },
         "ces": {
             "common": "Anguilla",
             "official": "Anguilla"
@@ -996,7 +1036,15 @@
             "common": "Anguilla",
             "official": "Anguila"
         },
+        "srp": {
+            "common": "Angvila",
+            "official": "Angvila"
+        },
         "swe": {
+            "common": "Anguilla",
+            "official": "Anguilla"
+        },
+        "tur": {
             "common": "Anguilla",
             "official": "Anguilla"
         },
@@ -1243,6 +1291,14 @@
             ".ai"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627",
+                "official": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627"
+            },
+            "bre": {
+                "common": "Anguilla",
+                "official": "Anguilla"
+            },
             "ces": {
                 "common": "Anguilla",
                 "official": "Anguilla"
@@ -1277,7 +1333,7 @@
             },
             "jpn": {
                 "common": "\u30a2\u30f3\u30ae\u30e9",
-                "official": "\u30a2\u30f3\u30b0\u30a3\u30e9"
+                "official": "\u30a2\u30f3\u30ae\u30e9"
             },
             "kor": {
                 "common": "\uc575\uadc8\ub77c",
@@ -1311,7 +1367,15 @@
                 "common": "Anguilla",
                 "official": "Anguila"
             },
+            "srp": {
+                "common": "Angvila",
+                "official": "Angvila"
+            },
             "swe": {
+                "common": "Anguilla",
+                "official": "Anguilla"
+            },
+            "tur": {
                 "common": "Anguilla",
                 "official": "Anguilla"
             },

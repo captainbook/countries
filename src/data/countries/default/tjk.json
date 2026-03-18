@@ -303,6 +303,14 @@
         ".tj"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0637\u0627\u062c\u064a\u0643\u0633\u062a\u0627\u0646",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0637\u0627\u062c\u064a\u0643\u0633\u062a\u0627\u0646"
+        },
+        "bre": {
+            "common": "Tadjikistan",
+            "official": "Republik Tadjikistan"
+        },
         "ces": {
             "common": "T\u00e1d\u017eikist\u00e1n",
             "official": "Republika T\u00e1d\u017eikist\u00e1n"
@@ -371,9 +379,17 @@
             "common": "Tayikist\u00e1n",
             "official": "Rep\u00fablica de Tayikist\u00e1n"
         },
+        "srp": {
+            "common": "Tad\u017eikistan",
+            "official": "Republika Tad\u017eikistan"
+        },
         "swe": {
             "common": "Tadzjikistan",
             "official": "Republiken Tadzjikistan"
+        },
+        "tur": {
+            "common": "Tacikistan",
+            "official": "Tacikistan Cumhuriyeti"
         },
         "urd": {
             "common": "\u062a\u0627\u062c\u06a9\u0633\u062a\u0627\u0646",

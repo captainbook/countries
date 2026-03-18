@@ -309,6 +309,14 @@
         ".pt"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0628\u0631\u062a\u063a\u0627\u0644",
+            "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0628\u0631\u062a\u063a\u0627\u0644\u064a\u0629"
+        },
+        "bre": {
+            "common": "Portugal",
+            "official": "Republik Portugalat"
+        },
         "ces": {
             "common": "Portugalsko",
             "official": "Portugalsk\u00e1 republika"
@@ -377,9 +385,17 @@
             "common": "Portugal",
             "official": "Rep\u00fablica Portuguesa"
         },
+        "srp": {
+            "common": "Portugal",
+            "official": "Republika Portugal"
+        },
         "swe": {
             "common": "Portugal",
             "official": "Republiken Portugal"
+        },
+        "tur": {
+            "common": "Portekiz",
+            "official": "Portekiz Cumhuriyeti"
         },
         "urd": {
             "common": "\u067e\u0631\u062a\u06af\u0627\u0644",

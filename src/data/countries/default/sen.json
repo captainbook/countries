@@ -298,6 +298,14 @@
         ".sn"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0633\u0646\u063a\u0627\u0644",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0633\u0646\u063a\u0627\u0644"
+        },
+        "bre": {
+            "common": "Senegal",
+            "official": "Republik Senegal"
+        },
         "ces": {
             "common": "Senegal",
             "official": "Senegalsk\u00e1 republika"
@@ -366,9 +374,17 @@
             "common": "Senegal",
             "official": "Rep\u00fablica de Senegal"
         },
+        "srp": {
+            "common": "Senegal",
+            "official": "Republika Senegal"
+        },
         "swe": {
             "common": "Senegal",
             "official": "Republiken Senegal"
+        },
+        "tur": {
+            "common": "Senegal",
+            "official": "Senegal Cumhuriyeti"
         },
         "urd": {
             "common": "\u0633\u06cc\u0646\u06cc\u06af\u0627\u0644",

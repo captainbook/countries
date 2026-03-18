@@ -368,6 +368,14 @@
         ".zw"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0632\u064a\u0645\u0628\u0627\u0628\u0648\u064a",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0632\u064a\u0645\u0628\u0627\u0628\u0648\u064a"
+        },
+        "bre": {
+            "common": "Zimbabwe",
+            "official": "Republik Zimbabwe"
+        },
         "ces": {
             "common": "Zimbabwe",
             "official": "Zimbabwsk\u00e1 republika"
@@ -436,9 +444,17 @@
             "common": "Zimbabue",
             "official": "Rep\u00fablica de Zimbabue"
         },
+        "srp": {
+            "common": "Zimbabve",
+            "official": "Republika Zimbabve"
+        },
         "swe": {
             "common": "Zimbabwe",
             "official": "Republiken Zimbabwe"
+        },
+        "tur": {
+            "common": "Zimbabve",
+            "official": "Zimbabve Cumhuriyeti"
         },
         "urd": {
             "common": "\u0632\u0645\u0628\u0627\u0628\u0648\u06d2",

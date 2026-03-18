@@ -28,7 +28,7 @@
 
     "require": {
         "php": ">=8.2 <8.5",
-        "pragmarx/coollection": "^1.0",
+        "pragmarx/coollection": "dev-laravel-12-with-php-v84",
         "psr/simple-cache": "^1.0|^2.0|^3.0",
         "nette/caching": "^2.5|^3.0",
         "colinodell/json5": "^1.0|^2.0"

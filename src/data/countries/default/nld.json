@@ -315,6 +315,14 @@
         ".nl"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0647\u0648\u0644\u0646\u062f\u0627",
+            "official": "\u0647\u0648\u0644\u0646\u062f\u0627"
+        },
+        "bre": {
+            "common": "Izelvroio\u00f9",
+            "official": "Rouantelezh an Izelvroio\u00f9"
+        },
         "ces": {
             "common": "Nizozemsko",
             "official": "Nizozemsk\u00e9 kr\u00e1lovstv\u00ed"
@@ -383,9 +391,17 @@
             "common": "Pa\u00edses Bajos",
             "official": "Pa\u00edses Bajos"
         },
+        "srp": {
+            "common": "Holandija",
+            "official": "Kraljevina Holandija"
+        },
         "swe": {
             "common": "Nederl\u00e4nderna",
             "official": "Nederl\u00e4nderna"
+        },
+        "tur": {
+            "common": "Hollanda",
+            "official": "Hollanda Krall\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u0646\u06cc\u062f\u0631\u0644\u06cc\u0646\u0688\u0632",

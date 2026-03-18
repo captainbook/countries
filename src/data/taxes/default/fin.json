@@ -25,8 +25,14 @@
                     },
                     {
                         "amount": 0.24,
+                        "end_date": "2024-08-31",
                         "id": "fi_vat_standard_2013",
                         "start_date": "2013-01-01"
+                    },
+                    {
+                        "amount": 0.255,
+                        "id": "fi_vat_standard_2024",
+                        "start_date": "2024-09-01"
                     }
                 ],
                 "default": true,

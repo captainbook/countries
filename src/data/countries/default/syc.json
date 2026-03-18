@@ -297,6 +297,14 @@
         ".sc"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u064a\u0634\u0644",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u064a\u0634\u0644"
+        },
+        "bre": {
+            "common": "Sechelez",
+            "official": "Republik Sechelez"
+        },
         "ces": {
             "common": "Seychely",
             "official": "Seychelsk\u00e1 republika"
@@ -365,9 +373,17 @@
             "common": "Seychelles",
             "official": "Rep\u00fablica de las Seychelles"
         },
+        "srp": {
+            "common": "Sej\u0161eli",
+            "official": "Republika Sej\u0161eli"
+        },
         "swe": {
             "common": "Seychellerna",
             "official": "Republiken Seychellerna"
+        },
+        "tur": {
+            "common": "Sey\u015feller",
+            "official": "Sey\u015feller Cumhuriyeti"
         },
         "urd": {
             "common": "\u0633\u06cc\u0686\u06cc\u0644\u06cc\u0633",

@@ -292,6 +292,14 @@
         ".bt"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0648\u062a\u0627\u0646",
+            "official": "\u0645\u0645\u0644\u0643\u0629 \u0628\u0648\u062a\u0627\u0646"
+        },
+        "bre": {
+            "common": "Bhoutan",
+            "official": "Rouantelezh Bhoutan"
+        },
         "ces": {
             "common": "Bh\u00fat\u00e1n",
             "official": "Bh\u00fat\u00e1nsk\u00e9 kr\u00e1lovstv\u00ed"
@@ -364,9 +372,17 @@
             "common": "But\u00e1n",
             "official": "Reino de But\u00e1n"
         },
+        "srp": {
+            "common": "Butan",
+            "official": "Kraljevina Butan"
+        },
         "swe": {
             "common": "Bhutan",
             "official": "Konungariket Bhutan"
+        },
+        "tur": {
+            "common": "Butan",
+            "official": "Butan Krall\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u0628\u06be\u0648\u0679\u0627\u0646",

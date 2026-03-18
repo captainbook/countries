@@ -51,9 +51,7 @@
     "calling_codes": [
         "+268"
     ],
-    "capital": [
-        ""
-    ],
+    "capital": [],
     "capital_rinvex": "",
     "cca2": "UM",
     "cca3": "UMI",
@@ -111,9 +109,7 @@
         "calling_codes": [
             "+268"
         ],
-        "capital": [
-            ""
-        ],
+        "capital": [],
         "cca2": "UM",
         "cca3": "UMI",
         "ccn3": "581",
@@ -291,6 +287,14 @@
             ".us"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629",
+                "official": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629"
+            },
+            "bre": {
+                "common": "Inizi Minor A-bell Stado\u00f9-Unanet",
+                "official": "Inizi Minor A-bell Stado\u00f9-Unanet"
+            },
             "ces": {
                 "common": "Men\u0161\u00ed odlehl\u00e9 ostrovy USA",
                 "official": "Men\u0161\u00ed odlehl\u00e9 ostrovy Spojen\u00fdch st\u00e1t\u016f americk\u00fdch"
@@ -325,7 +329,7 @@
             },
             "jpn": {
                 "common": "\u5408\u8846\u56fd\u9818\u6709\u5c0f\u96e2\u5cf6",
-                "official": "\u30a2\u30e1\u30ea\u30ab\u5408\u8846\u56fd\u5916\u8af8\u5cf6"
+                "official": "\u7c73\u9818\u5c0f\u96e2\u5cf6"
             },
             "kor": {
                 "common": "\ubbf8\uad6d\ub839 \uad70\uc18c \uc81c\ub3c4",
@@ -359,9 +363,17 @@
                 "common": "Islas Ultramarinas Menores de Estados Unidos",
                 "official": "Estados Unidos Islas menores alejadas de"
             },
+            "srp": {
+                "common": "Mala udaljena ostrva SAD-a",
+                "official": "Mala udaljena ostrva Sjedinjenih Ameri\u010dkih Dr\u017eava"
+            },
             "swe": {
                 "common": "F\u00f6renta staternas mindre \u00f6ar i Oceanien och V\u00e4stindien",
                 "official": "F\u00f6renta staternas mindre \u00f6ar i Oceanien och V\u00e4stindien"
+            },
+            "tur": {
+                "common": "Amerika Birle\u015fik Devletleri K\u00fc\u00e7\u00fck D\u0131\u015f Adalar\u0131",
+                "official": "Amerika Birle\u015fik Devletleri K\u00fc\u00e7\u00fck D\u0131\u015f Adalar\u0131"
             },
             "urd": {
                 "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u0686\u06be\u0648\u0679\u06d2 \u0628\u06cc\u0631\u0648\u0646\u06cc \u062c\u0632\u0627\u0626\u0631",
@@ -565,9 +577,7 @@
         "calling_codes": [
             "+268"
         ],
-        "capital": [
-            ""
-        ],
+        "capital": [],
         "cca2": "UM",
         "cca3": "UMI",
         "ccn3": "581",
@@ -745,6 +755,14 @@
             ".us"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629",
+                "official": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629"
+            },
+            "bre": {
+                "common": "Inizi Minor A-bell Stado\u00f9-Unanet",
+                "official": "Inizi Minor A-bell Stado\u00f9-Unanet"
+            },
             "ces": {
                 "common": "Men\u0161\u00ed odlehl\u00e9 ostrovy USA",
                 "official": "Men\u0161\u00ed odlehl\u00e9 ostrovy Spojen\u00fdch st\u00e1t\u016f americk\u00fdch"
@@ -779,7 +797,7 @@
             },
             "jpn": {
                 "common": "\u5408\u8846\u56fd\u9818\u6709\u5c0f\u96e2\u5cf6",
-                "official": "\u30a2\u30e1\u30ea\u30ab\u5408\u8846\u56fd\u5916\u8af8\u5cf6"
+                "official": "\u7c73\u9818\u5c0f\u96e2\u5cf6"
             },
             "kor": {
                 "common": "\ubbf8\uad6d\ub839 \uad70\uc18c \uc81c\ub3c4",
@@ -813,9 +831,17 @@
                 "common": "Islas Ultramarinas Menores de Estados Unidos",
                 "official": "Estados Unidos Islas menores alejadas de"
             },
+            "srp": {
+                "common": "Mala udaljena ostrva SAD-a",
+                "official": "Mala udaljena ostrva Sjedinjenih Ameri\u010dkih Dr\u017eava"
+            },
             "swe": {
                 "common": "F\u00f6renta staternas mindre \u00f6ar i Oceanien och V\u00e4stindien",
                 "official": "F\u00f6renta staternas mindre \u00f6ar i Oceanien och V\u00e4stindien"
+            },
+            "tur": {
+                "common": "Amerika Birle\u015fik Devletleri K\u00fc\u00e7\u00fck D\u0131\u015f Adalar\u0131",
+                "official": "Amerika Birle\u015fik Devletleri K\u00fc\u00e7\u00fck D\u0131\u015f Adalar\u0131"
             },
             "urd": {
                 "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u0686\u06be\u0648\u0679\u06d2 \u0628\u06cc\u0631\u0648\u0646\u06cc \u062c\u0632\u0627\u0626\u0631",
@@ -925,6 +951,14 @@
         ".us"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629",
+            "official": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629"
+        },
+        "bre": {
+            "common": "Inizi Minor A-bell Stado\u00f9-Unanet",
+            "official": "Inizi Minor A-bell Stado\u00f9-Unanet"
+        },
         "ces": {
             "common": "Men\u0161\u00ed odlehl\u00e9 ostrovy USA",
             "official": "Men\u0161\u00ed odlehl\u00e9 ostrovy Spojen\u00fdch st\u00e1t\u016f americk\u00fdch"
@@ -993,9 +1027,17 @@
             "common": "Islas Ultramarinas Menores de Estados Unidos",
             "official": "Estados Unidos Islas menores alejadas de"
         },
+        "srp": {
+            "common": "Mala udaljena ostrva SAD-a",
+            "official": "Mala udaljena ostrva Sjedinjenih Ameri\u010dkih Dr\u017eava"
+        },
         "swe": {
             "common": "F\u00f6renta staternas mindre \u00f6ar i Oceanien och V\u00e4stindien",
             "official": "F\u00f6renta staternas mindre \u00f6ar i Oceanien och V\u00e4stindien"
+        },
+        "tur": {
+            "common": "Amerika Birle\u015fik Devletleri K\u00fc\u00e7\u00fck D\u0131\u015f Adalar\u0131",
+            "official": "Amerika Birle\u015fik Devletleri K\u00fc\u00e7\u00fck D\u0131\u015f Adalar\u0131"
         },
         "urd": {
             "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u0686\u06be\u0648\u0679\u06d2 \u0628\u06cc\u0631\u0648\u0646\u06cc \u062c\u0632\u0627\u0626\u0631",
@@ -1061,9 +1103,7 @@
         "calling_codes": [
             "+268"
         ],
-        "capital": [
-            ""
-        ],
+        "capital": [],
         "cca2": "UM",
         "cca3": "UMI",
         "ccn3": "581",
@@ -1241,6 +1281,14 @@
             ".us"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629",
+                "official": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629"
+            },
+            "bre": {
+                "common": "Inizi Minor A-bell Stado\u00f9-Unanet",
+                "official": "Inizi Minor A-bell Stado\u00f9-Unanet"
+            },
             "ces": {
                 "common": "Men\u0161\u00ed odlehl\u00e9 ostrovy USA",
                 "official": "Men\u0161\u00ed odlehl\u00e9 ostrovy Spojen\u00fdch st\u00e1t\u016f americk\u00fdch"
@@ -1275,7 +1323,7 @@
             },
             "jpn": {
                 "common": "\u5408\u8846\u56fd\u9818\u6709\u5c0f\u96e2\u5cf6",
-                "official": "\u30a2\u30e1\u30ea\u30ab\u5408\u8846\u56fd\u5916\u8af8\u5cf6"
+                "official": "\u7c73\u9818\u5c0f\u96e2\u5cf6"
             },
             "kor": {
                 "common": "\ubbf8\uad6d\ub839 \uad70\uc18c \uc81c\ub3c4",
@@ -1309,9 +1357,17 @@
                 "common": "Islas Ultramarinas Menores de Estados Unidos",
                 "official": "Estados Unidos Islas menores alejadas de"
             },
+            "srp": {
+                "common": "Mala udaljena ostrva SAD-a",
+                "official": "Mala udaljena ostrva Sjedinjenih Ameri\u010dkih Dr\u017eava"
+            },
             "swe": {
                 "common": "F\u00f6renta staternas mindre \u00f6ar i Oceanien och V\u00e4stindien",
                 "official": "F\u00f6renta staternas mindre \u00f6ar i Oceanien och V\u00e4stindien"
+            },
+            "tur": {
+                "common": "Amerika Birle\u015fik Devletleri K\u00fc\u00e7\u00fck D\u0131\u015f Adalar\u0131",
+                "official": "Amerika Birle\u015fik Devletleri K\u00fc\u00e7\u00fck D\u0131\u015f Adalar\u0131"
             },
             "urd": {
                 "common": "\u0627\u0645\u0631\u06cc\u06a9\u06cc \u0686\u06be\u0648\u0679\u06d2 \u0628\u06cc\u0631\u0648\u0646\u06cc \u062c\u0632\u0627\u0626\u0631",

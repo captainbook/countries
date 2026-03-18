@@ -303,6 +303,14 @@
         ".ke"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0643\u064a\u0646\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u064a\u0646\u064a\u0627"
+        },
+        "bre": {
+            "common": "Kenya",
+            "official": "Republik Kenya"
+        },
         "ces": {
             "common": "Ke\u0148a",
             "official": "Ke\u0148sk\u00e1 republika"
@@ -371,9 +379,17 @@
             "common": "Kenia",
             "official": "Rep\u00fablica de Kenya"
         },
+        "srp": {
+            "common": "Kenija",
+            "official": "Republika Kenija"
+        },
         "swe": {
             "common": "Kenya",
             "official": "Republiken Kenya"
+        },
+        "tur": {
+            "common": "Kenya",
+            "official": "Kenya Cumhuriyeti"
         },
         "urd": {
             "common": "\u06a9\u06cc\u0646\u06cc\u0627",

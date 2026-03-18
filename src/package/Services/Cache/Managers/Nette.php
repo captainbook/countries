@@ -146,7 +146,9 @@ class Nette implements CacheInterface
      */
     public function clear(): bool
     {
-        return $this->cache->clean([NetteCache::ALL => true]);
+        $this->cache->clean([NetteCache::ALL => true]);
+
+        return true;
     }
 
     /**
@@ -158,9 +160,14 @@ class Nette implements CacheInterface
      */
     public function getMultiple($keys, $default = null): array
     {
-        return coollect($keys)->map(function ($key) {
-            return $this->get($key);
-        });
+        $result = [];
+
+        foreach ($keys as $key) {
+            $value = $this->get($key);
+            $result[$key] = $value ?? $default;
+        }
+
+        return $result;
     }
 
     /**
@@ -172,9 +179,13 @@ class Nette implements CacheInterface
      */
     public function setMultiple($values, $ttl = null): bool
     {
-        return coollect($values)->map(function ($value, $key) use ($ttl) {
-            return $this->set($key, $value, $ttl);
-        });
+        foreach ($values as $key => $value) {
+            if (! $this->set((string) $key, $value, $ttl)) {
+                return false;
+            }
+        }
+
+        return true;
     }
 
     /**
@@ -185,9 +196,13 @@ class Nette implements CacheInterface
      */
     public function deleteMultiple(Traversable|array $keys): bool
     {
-        coollect($keys)->map(function ($key) {
-            $this->forget($key);
-        });
+        foreach ($keys as $key) {
+            if (! $this->delete((string) $key)) {
+                return false;
+            }
+        }
+
+        return true;
     }
 
     /**

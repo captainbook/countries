@@ -290,6 +290,14 @@
             ".tc"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633",
+                "official": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633"
+            },
+            "bre": {
+                "common": "Inizi Turks ha Caicos",
+                "official": "Inizi Turks ha Caicos"
+            },
             "ces": {
                 "common": "Turks a Caicos",
                 "official": "Turks a Caicos"
@@ -324,7 +332,7 @@
             },
             "jpn": {
                 "common": "\u30bf\u30fc\u30af\u30b9\u30fb\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6",
-                "official": "\u30bf\u30fc\u30af\u30b9\u00b7\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6"
+                "official": "\u30bf\u30fc\u30af\u30b9\u30fb\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud130\ud06c\uc2a4 \ucf00\uc774\ucee4\uc2a4 \uc81c\ub3c4",
@@ -358,9 +366,17 @@
                 "common": "Islas Turks y Caicos",
                 "official": "Islas Turcas y Caicos"
             },
+            "srp": {
+                "common": "Ostrva Terks i Kejkos",
+                "official": "Ostrva Terks i Kejkos"
+            },
             "swe": {
                 "common": "Turks- och Caicos\u00f6arna",
                 "official": "Turks- och Caicos\u00f6arna"
+            },
+            "tur": {
+                "common": "Turks ve Caicos Adalar\u0131",
+                "official": "Turks ve Caicos Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u06a9\u06cc\u06a9\u0633 \u0648 \u062a\u0631\u06a9\u06cc\u06c1",
@@ -749,6 +765,14 @@
             ".tc"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633",
+                "official": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633"
+            },
+            "bre": {
+                "common": "Inizi Turks ha Caicos",
+                "official": "Inizi Turks ha Caicos"
+            },
             "ces": {
                 "common": "Turks a Caicos",
                 "official": "Turks a Caicos"
@@ -783,7 +807,7 @@
             },
             "jpn": {
                 "common": "\u30bf\u30fc\u30af\u30b9\u30fb\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6",
-                "official": "\u30bf\u30fc\u30af\u30b9\u00b7\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6"
+                "official": "\u30bf\u30fc\u30af\u30b9\u30fb\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud130\ud06c\uc2a4 \ucf00\uc774\ucee4\uc2a4 \uc81c\ub3c4",
@@ -817,9 +841,17 @@
                 "common": "Islas Turks y Caicos",
                 "official": "Islas Turcas y Caicos"
             },
+            "srp": {
+                "common": "Ostrva Terks i Kejkos",
+                "official": "Ostrva Terks i Kejkos"
+            },
             "swe": {
                 "common": "Turks- och Caicos\u00f6arna",
                 "official": "Turks- och Caicos\u00f6arna"
+            },
+            "tur": {
+                "common": "Turks ve Caicos Adalar\u0131",
+                "official": "Turks ve Caicos Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u06a9\u06cc\u06a9\u0633 \u0648 \u062a\u0631\u06a9\u06cc\u06c1",
@@ -928,6 +960,14 @@
         ".tc"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633",
+            "official": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633"
+        },
+        "bre": {
+            "common": "Inizi Turks ha Caicos",
+            "official": "Inizi Turks ha Caicos"
+        },
         "ces": {
             "common": "Turks a Caicos",
             "official": "Turks a Caicos"
@@ -996,9 +1036,17 @@
             "common": "Islas Turks y Caicos",
             "official": "Islas Turcas y Caicos"
         },
+        "srp": {
+            "common": "Ostrva Terks i Kejkos",
+            "official": "Ostrva Terks i Kejkos"
+        },
         "swe": {
             "common": "Turks- och Caicos\u00f6arna",
             "official": "Turks- och Caicos\u00f6arna"
+        },
+        "tur": {
+            "common": "Turks ve Caicos Adalar\u0131",
+            "official": "Turks ve Caicos Adalar\u0131"
         },
         "urd": {
             "common": "\u062c\u0632\u0627\u0626\u0631 \u06a9\u06cc\u06a9\u0633 \u0648 \u062a\u0631\u06a9\u06cc\u06c1",
@@ -1243,6 +1291,14 @@
             ".tc"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633",
+                "official": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633"
+            },
+            "bre": {
+                "common": "Inizi Turks ha Caicos",
+                "official": "Inizi Turks ha Caicos"
+            },
             "ces": {
                 "common": "Turks a Caicos",
                 "official": "Turks a Caicos"
@@ -1277,7 +1333,7 @@
             },
             "jpn": {
                 "common": "\u30bf\u30fc\u30af\u30b9\u30fb\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6",
-                "official": "\u30bf\u30fc\u30af\u30b9\u00b7\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6"
+                "official": "\u30bf\u30fc\u30af\u30b9\u30fb\u30ab\u30a4\u30b3\u30b9\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud130\ud06c\uc2a4 \ucf00\uc774\ucee4\uc2a4 \uc81c\ub3c4",
@@ -1311,9 +1367,17 @@
                 "common": "Islas Turks y Caicos",
                 "official": "Islas Turcas y Caicos"
             },
+            "srp": {
+                "common": "Ostrva Terks i Kejkos",
+                "official": "Ostrva Terks i Kejkos"
+            },
             "swe": {
                 "common": "Turks- och Caicos\u00f6arna",
                 "official": "Turks- och Caicos\u00f6arna"
+            },
+            "tur": {
+                "common": "Turks ve Caicos Adalar\u0131",
+                "official": "Turks ve Caicos Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u06a9\u06cc\u06a9\u0633 \u0648 \u062a\u0631\u06a9\u06cc\u06c1",

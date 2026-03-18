@@ -292,6 +292,14 @@
         ".kw"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0643\u0648\u064a\u062a",
+            "official": "\u062f\u0648\u0644\u0629 \u0627\u0644\u0643\u0648\u064a\u062a"
+        },
+        "bre": {
+            "common": "Koweit",
+            "official": "Stad Koweit"
+        },
         "ces": {
             "common": "Kuvajt",
             "official": "St\u00e1t Kuvajt"
@@ -360,9 +368,17 @@
             "common": "Kuwait",
             "official": "Estado de Kuwait"
         },
+        "srp": {
+            "common": "Kuvajt",
+            "official": "Dr\u017eava Kuvajt"
+        },
         "swe": {
             "common": "Kuwait",
             "official": "Staten Kuwait"
+        },
+        "tur": {
+            "common": "Kuveyt",
+            "official": "Kuveyt Devleti"
         },
         "urd": {
             "common": "\u06a9\u0648\u06cc\u062a",

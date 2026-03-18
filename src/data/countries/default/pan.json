@@ -292,6 +292,14 @@
         ".pa"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0646\u0645\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0646\u0645\u0627"
+        },
+        "bre": {
+            "common": "Panama",
+            "official": "Republik Panama"
+        },
         "ces": {
             "common": "Panama",
             "official": "Panamsk\u00e1 republika"
@@ -360,9 +368,17 @@
             "common": "Panam\u00e1",
             "official": "Rep\u00fablica de Panam\u00e1"
         },
+        "srp": {
+            "common": "Panama",
+            "official": "Republika Panama"
+        },
         "swe": {
             "common": "Panama",
             "official": "Republiken Panama"
+        },
+        "tur": {
+            "common": "Panama",
+            "official": "Panama Cumhuriyeti"
         },
         "urd": {
             "common": "\u067e\u0627\u0646\u0627\u0645\u0627",

@@ -301,6 +301,14 @@
         ".mz"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0645\u0648\u0632\u0645\u0628\u064a\u0642",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0648\u0632\u0645\u0628\u064a\u0642"
+        },
+        "bre": {
+            "common": "Mozambik",
+            "official": "Republik Mozambik"
+        },
         "ces": {
             "common": "Mosambik",
             "official": "Mosambick\u00e1 republika"
@@ -369,9 +377,17 @@
             "common": "Mozambique",
             "official": "Rep\u00fablica de Mozambique"
         },
+        "srp": {
+            "common": "Mozambik",
+            "official": "Republika Mozambik"
+        },
         "swe": {
             "common": "Mo\u00e7ambique",
             "official": "Republiken Mo\u00e7ambique"
+        },
+        "tur": {
+            "common": "Mozambik",
+            "official": "Mozambik Cumhuriyeti"
         },
         "urd": {
             "common": "\u0645\u0648\u0632\u0645\u0628\u06cc\u0642",

@@ -293,6 +293,14 @@
         ".kh"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0643\u0645\u0628\u0648\u062f\u064a\u0627",
+            "official": "\u0645\u0645\u0644\u0643\u0629 \u0643\u0645\u0628\u0648\u062f\u064a\u0627"
+        },
+        "bre": {
+            "common": "Kambodja",
+            "official": "Rouantelezh Kambodja"
+        },
         "ces": {
             "common": "Kambod\u017ea",
             "official": "Kambod\u017esk\u00e9 kr\u00e1lovstv\u00ed"
@@ -365,9 +373,17 @@
             "common": "Camboya",
             "official": "Reino de Camboya"
         },
+        "srp": {
+            "common": "Kambod\u017ea",
+            "official": "Kraljevina Kambod\u017ea"
+        },
         "swe": {
             "common": "Kambodja",
             "official": "Konungariket Kambodja"
+        },
+        "tur": {
+            "common": "Kambo\u00e7ya",
+            "official": "Kambo\u00e7ya Krall\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u06a9\u0645\u0628\u0648\u0688\u06cc\u0627",

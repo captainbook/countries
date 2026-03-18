@@ -292,6 +292,14 @@
         ".sv"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0633\u0644\u0641\u0627\u062f\u0648\u0631",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0633\u0644\u0641\u0627\u062f\u0648\u0631"
+        },
+        "bre": {
+            "common": "El Salvador",
+            "official": "Republik El Salvador"
+        },
         "ces": {
             "common": "Salvador",
             "official": "Salvadorsk\u00e1 republika"
@@ -364,9 +372,17 @@
             "common": "El Salvador",
             "official": "Rep\u00fablica de El Salvador"
         },
+        "srp": {
+            "common": "El Salvador",
+            "official": "Republika El Salvador"
+        },
         "swe": {
             "common": "El Salvador",
             "official": "Republiken El Salvador"
+        },
+        "tur": {
+            "common": "El Salvador",
+            "official": "El Salvador Cumhuriyeti"
         },
         "urd": {
             "common": "\u0627\u06cc\u0644 \u0633\u06cc\u0644\u0648\u0627\u0688\u0648\u0631",

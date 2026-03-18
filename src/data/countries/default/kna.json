@@ -295,6 +295,14 @@
         ".kn"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0627\u0646\u062a \u0643\u064a\u062a\u0633 \u0648\u0646\u064a\u0641\u064a\u0633",
+            "official": "\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0642\u062f\u064a\u0633 \u0643\u0631\u064a\u0633\u062a\u0648\u0641\u0631 \u0648\u0646\u064a\u0641\u064a\u0633"
+        },
+        "bre": {
+            "common": "Saint Kitts ha Nevis",
+            "official": "Kevread Saint Kitts ha Nevis"
+        },
         "ces": {
             "common": "Svat\u00fd Kry\u0161tof a Nevis",
             "official": "Federace Sv. Kry\u0161tof a Nevis"
@@ -363,9 +371,17 @@
             "common": "San Crist\u00f3bal y Nieves",
             "official": "Federaci\u00f3n de San Crist\u00f3bal y Nevisa"
         },
+        "srp": {
+            "common": "Sveti Kits i Nevis",
+            "official": "Federacija Sent Kits i Nevis"
+        },
         "swe": {
             "common": "Saint Kitts och Nevis",
             "official": "Federationen Saint Kitts och Nevis"
+        },
+        "tur": {
+            "common": "Saint Kitts ve Nevis",
+            "official": "Saint Kitts ve Nevis Federasyonu"
         },
         "urd": {
             "common": "\u0633\u06cc\u0646\u0679 \u06a9\u06cc\u0679\u0632 \u0648 \u0646\u0627\u0648\u06cc\u0633",

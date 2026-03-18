@@ -284,6 +284,14 @@
         ".ag"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0623\u0646\u062a\u064a\u063a\u0648\u0627 \u0648\u0628\u0627\u0631\u0628\u0648\u062f\u0627",
+            "official": "\u0623\u0646\u062a\u064a\u063a\u0648\u0627 \u0648\u0628\u0627\u0631\u0628\u0648\u062f\u0627"
+        },
+        "bre": {
+            "common": "Antigua ha Barbuda",
+            "official": "Antigua ha Barbuda"
+        },
         "ces": {
             "common": "Antigua a Barbuda",
             "official": "Antigua a Barbuda"
@@ -356,9 +364,17 @@
             "common": "Antigua y Barbuda",
             "official": "Antigua y Barbuda"
         },
+        "srp": {
+            "common": "Antigva i Barbuda",
+            "official": "Antigva i Barbuda"
+        },
         "swe": {
             "common": "Antigua och Barbuda",
             "official": "Antigua och Barbuda"
+        },
+        "tur": {
+            "common": "Antigua ve Barbuda",
+            "official": "Antigua ve Barbuda"
         },
         "urd": {
             "common": "\u0627\u06cc\u0646\u0679\u06cc\u06af\u0648\u0627 \u0648 \u0628\u0627\u0631\u0628\u0648\u0688\u0627",

@@ -308,6 +308,14 @@
             ".gg"
         ],
         "translations": {
+            "ara": {
+                "common": "\u063a\u064a\u0631\u0646\u0632\u064a",
+                "official": "\u063a\u064a\u0631\u0646\u0632\u064a"
+            },
+            "bre": {
+                "common": "Gwernenez",
+                "official": "Gwernenez"
+            },
             "ces": {
                 "common": "Guernsey",
                 "official": "Rycht\u00e1\u0159stv\u00ed Guernsey"
@@ -342,7 +350,7 @@
             },
             "jpn": {
                 "common": "\u30ac\u30fc\u30f3\u30b8\u30fc",
-                "official": "\u30ac\u30fc\u30f3\u30b8\u30fc\u306e\u5f97\u610f\u5206\u91ce"
+                "official": "\u30ac\u30fc\u30f3\u30b8\u30fc\u5cf6"
             },
             "kor": {
                 "common": "\uac74\uc9c0 \uc12c",
@@ -376,9 +384,17 @@
                 "common": "Guernsey",
                 "official": "Bail\u00eda de Guernsey"
             },
+            "srp": {
+                "common": "Gernzi",
+                "official": "Bejlivik Gernzi"
+            },
             "swe": {
                 "common": "Guernsey",
                 "official": "Guernsey"
+            },
+            "tur": {
+                "common": "Guernsey",
+                "official": "Guernsey Muhaf\u0131zl\u0131\u011f\u0131"
             },
             "urd": {
                 "common": "\u06af\u0631\u0646\u0632\u06cc",
@@ -779,6 +795,14 @@
             ".gg"
         ],
         "translations": {
+            "ara": {
+                "common": "\u063a\u064a\u0631\u0646\u0632\u064a",
+                "official": "\u063a\u064a\u0631\u0646\u0632\u064a"
+            },
+            "bre": {
+                "common": "Gwernenez",
+                "official": "Gwernenez"
+            },
             "ces": {
                 "common": "Guernsey",
                 "official": "Rycht\u00e1\u0159stv\u00ed Guernsey"
@@ -813,7 +837,7 @@
             },
             "jpn": {
                 "common": "\u30ac\u30fc\u30f3\u30b8\u30fc",
-                "official": "\u30ac\u30fc\u30f3\u30b8\u30fc\u306e\u5f97\u610f\u5206\u91ce"
+                "official": "\u30ac\u30fc\u30f3\u30b8\u30fc\u5cf6"
             },
             "kor": {
                 "common": "\uac74\uc9c0 \uc12c",
@@ -847,9 +871,17 @@
                 "common": "Guernsey",
                 "official": "Bail\u00eda de Guernsey"
             },
+            "srp": {
+                "common": "Gernzi",
+                "official": "Bejlivik Gernzi"
+            },
             "swe": {
                 "common": "Guernsey",
                 "official": "Guernsey"
+            },
+            "tur": {
+                "common": "Guernsey",
+                "official": "Guernsey Muhaf\u0131zl\u0131\u011f\u0131"
             },
             "urd": {
                 "common": "\u06af\u0631\u0646\u0632\u06cc",
@@ -968,6 +1000,14 @@
         ".gg"
     ],
     "translations": {
+        "ara": {
+            "common": "\u063a\u064a\u0631\u0646\u0632\u064a",
+            "official": "\u063a\u064a\u0631\u0646\u0632\u064a"
+        },
+        "bre": {
+            "common": "Gwernenez",
+            "official": "Gwernenez"
+        },
         "ces": {
             "common": "Guernsey",
             "official": "Rycht\u00e1\u0159stv\u00ed Guernsey"
@@ -1036,9 +1076,17 @@
             "common": "Guernsey",
             "official": "Bail\u00eda de Guernsey"
         },
+        "srp": {
+            "common": "Gernzi",
+            "official": "Bejlivik Gernzi"
+        },
         "swe": {
             "common": "Guernsey",
             "official": "Guernsey"
+        },
+        "tur": {
+            "common": "Guernsey",
+            "official": "Guernsey Muhaf\u0131zl\u0131\u011f\u0131"
         },
         "urd": {
             "common": "\u06af\u0631\u0646\u0632\u06cc",
@@ -1299,6 +1347,14 @@
             ".gg"
         ],
         "translations": {
+            "ara": {
+                "common": "\u063a\u064a\u0631\u0646\u0632\u064a",
+                "official": "\u063a\u064a\u0631\u0646\u0632\u064a"
+            },
+            "bre": {
+                "common": "Gwernenez",
+                "official": "Gwernenez"
+            },
             "ces": {
                 "common": "Guernsey",
                 "official": "Rycht\u00e1\u0159stv\u00ed Guernsey"
@@ -1333,7 +1389,7 @@
             },
             "jpn": {
                 "common": "\u30ac\u30fc\u30f3\u30b8\u30fc",
-                "official": "\u30ac\u30fc\u30f3\u30b8\u30fc\u306e\u5f97\u610f\u5206\u91ce"
+                "official": "\u30ac\u30fc\u30f3\u30b8\u30fc\u5cf6"
             },
             "kor": {
                 "common": "\uac74\uc9c0 \uc12c",
@@ -1367,9 +1423,17 @@
                 "common": "Guernsey",
                 "official": "Bail\u00eda de Guernsey"
             },
+            "srp": {
+                "common": "Gernzi",
+                "official": "Bejlivik Gernzi"
+            },
             "swe": {
                 "common": "Guernsey",
                 "official": "Guernsey"
+            },
+            "tur": {
+                "common": "Guernsey",
+                "official": "Guernsey Muhaf\u0131zl\u0131\u011f\u0131"
             },
             "urd": {
                 "common": "\u06af\u0631\u0646\u0632\u06cc",

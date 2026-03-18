@@ -291,6 +291,14 @@
         "\u0642\u0637\u0631."
     ],
     "translations": {
+        "ara": {
+            "common": "\u0642\u0637\u0631",
+            "official": "\u062f\u0648\u0644\u0629 \u0642\u0637\u0631"
+        },
+        "bre": {
+            "common": "Katar",
+            "official": "Stad Katar"
+        },
         "ces": {
             "common": "Katar",
             "official": "St\u00e1t Katar"
@@ -359,9 +367,17 @@
             "common": "Catar",
             "official": "Estado de Qatar"
         },
+        "srp": {
+            "common": "Katar",
+            "official": "Dr\u017eava Katar"
+        },
         "swe": {
             "common": "Qatar",
             "official": "Staten Qatar"
+        },
+        "tur": {
+            "common": "Katar",
+            "official": "Katar Devleti"
         },
         "urd": {
             "common": "\u0642\u0637\u0631",

@@ -303,6 +303,14 @@
         ".np"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0646\u064a\u0628\u0627\u0644",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0646\u064a\u0628\u0627\u0644 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629"
+        },
+        "bre": {
+            "common": "Nepal",
+            "official": "Republik Demokratel Kevreadel Nepal"
+        },
         "ces": {
             "common": "Nep\u00e1l",
             "official": "Federativn\u00ed demokratick\u00e1 republika Nep\u00e1l"
@@ -371,9 +379,17 @@
             "common": "Nepal",
             "official": "Rep\u00fablica Democr\u00e1tica Federal de Nepal"
         },
+        "srp": {
+            "common": "Nepal",
+            "official": "Savezna Demokratska Republika Nepal"
+        },
         "swe": {
             "common": "Nepal",
             "official": "Demokratiska f\u00f6rbundsrepubliken Nepal"
+        },
+        "tur": {
+            "common": "Nepal",
+            "official": "Nepal Federal Demokratik Cumhuriyeti"
         },
         "urd": {
             "common": "\u0646\u06cc\u067e\u0627\u0644",

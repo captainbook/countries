@@ -434,13 +434,17 @@
             ".bm"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0628\u0631\u0645\u0648\u062f\u0627",
+                "official": "\u0628\u0631\u0645\u0648\u062f\u0627"
+            },
+            "bre": {
+                "common": "Bermuda",
+                "official": "Bermuda"
+            },
             "ces": {
                 "common": "Bermudy",
                 "official": "Bermudsk\u00e9 ostrovy"
-            },
-            "cym": {
-                "common": "Bermiwda",
-                "official": "Bermiwda"
             },
             "deu": {
                 "common": "Bermuda",
@@ -472,7 +476,7 @@
             },
             "jpn": {
                 "common": "\u30d0\u30df\u30e5\u30fc\u30c0",
-                "official": "\u30d0\u30df\u30e5\u30fc\u30c0"
+                "official": "\u30d0\u30df\u30e5\u30fc\u30c0\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ubc84\ubba4\ub2e4",
@@ -506,7 +510,15 @@
                 "common": "Bermudas",
                 "official": "Bermuda"
             },
+            "srp": {
+                "common": "Bermudi",
+                "official": "Bermuda"
+            },
             "swe": {
+                "common": "Bermuda",
+                "official": "Bermuda"
+            },
+            "tur": {
                 "common": "Bermuda",
                 "official": "Bermuda"
             },
@@ -618,6 +630,14 @@
         ".bm"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0631\u0645\u0648\u062f\u0627",
+            "official": "\u0628\u0631\u0645\u0648\u062f\u0627"
+        },
+        "bre": {
+            "common": "Bermuda",
+            "official": "Bermuda"
+        },
         "ces": {
             "common": "Bermudy",
             "official": "Bermudsk\u00e9 ostrovy"
@@ -690,7 +710,15 @@
             "common": "Bermudas",
             "official": "Bermuda"
         },
+        "srp": {
+            "common": "Bermudi",
+            "official": "Bermuda"
+        },
         "swe": {
+            "common": "Bermuda",
+            "official": "Bermuda"
+        },
+        "tur": {
             "common": "Bermuda",
             "official": "Bermuda"
         },
@@ -941,13 +969,17 @@
             ".bm"
         ],
         "translations": {
+            "ara": {
+                "common": "\u0628\u0631\u0645\u0648\u062f\u0627",
+                "official": "\u0628\u0631\u0645\u0648\u062f\u0627"
+            },
+            "bre": {
+                "common": "Bermuda",
+                "official": "Bermuda"
+            },
             "ces": {
                 "common": "Bermudy",
                 "official": "Bermudsk\u00e9 ostrovy"
-            },
-            "cym": {
-                "common": "Bermiwda",
-                "official": "Bermiwda"
             },
             "deu": {
                 "common": "Bermuda",
@@ -979,7 +1011,7 @@
             },
             "jpn": {
                 "common": "\u30d0\u30df\u30e5\u30fc\u30c0",
-                "official": "\u30d0\u30df\u30e5\u30fc\u30c0"
+                "official": "\u30d0\u30df\u30e5\u30fc\u30c0\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ubc84\ubba4\ub2e4",
@@ -1013,7 +1045,15 @@
                 "common": "Bermudas",
                 "official": "Bermuda"
             },
+            "srp": {
+                "common": "Bermudi",
+                "official": "Bermuda"
+            },
             "swe": {
+                "common": "Bermuda",
+                "official": "Bermuda"
+            },
+            "tur": {
                 "common": "Bermuda",
                 "official": "Bermuda"
             },

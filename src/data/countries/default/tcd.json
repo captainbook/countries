@@ -242,7 +242,7 @@
         "common": "Chad",
         "native": {
             "ara": {
-                "common": "\u062a\u0634\u0627\u062f\u200e",
+                "common": "\u062a\u0634\u0627\u062f",
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0634\u0627\u062f"
             },
             "fra": {
@@ -275,6 +275,20 @@
     "name_nl": "Tsjaad",
     "name_pl": "Czad",
     "name_pt": "Chade",
+    "name_rinvex": {
+        "common": "Chad",
+        "native": {
+            "ara": {
+                "common": "\u062a\u0634\u0627\u062f\u200e",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0634\u0627\u062f"
+            },
+            "fra": {
+                "common": "Tchad",
+                "official": "R\u00e9publique du Tchad"
+            }
+        },
+        "official": "Republic of Chad"
+    },
     "name_ru": "\u0427\u0430\u0434",
     "name_sort": "Chad",
     "name_sv": "Tchad",
@@ -306,6 +320,14 @@
         ".td"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062a\u0634\u0627\u062f",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0634\u0627\u062f"
+        },
+        "bre": {
+            "common": "Tchad",
+            "official": "Republik Tchad"
+        },
         "ces": {
             "common": "\u010cad",
             "official": "\u010cadsk\u00e1 republika"
@@ -378,9 +400,17 @@
             "common": "Chad",
             "official": "Rep\u00fablica de Chad"
         },
+        "srp": {
+            "common": "\u010cad",
+            "official": "Republika \u010cad"
+        },
         "swe": {
             "common": "Tchad",
             "official": "Republiken Tchad"
+        },
+        "tur": {
+            "common": "\u00e7ad",
+            "official": "\u00e7ad Cumhuriyeti"
         },
         "urd": {
             "common": "\u0686\u0627\u0688",

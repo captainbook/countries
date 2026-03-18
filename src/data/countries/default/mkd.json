@@ -45,7 +45,8 @@
         "The former Yugoslav Republic of Macedonia",
         "Republic of North Macedonia",
         "Macedonia, The Former Yugoslav Republic of",
-        "\u0420\u0435\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u0421\u0435\u0432\u0435\u0440\u043d\u0430 \u041c\u0430\u043a\u0435\u0434\u043e\u043d\u0438\u0458\u0430"
+        "\u0420\u0435\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u0421\u0435\u0432\u0435\u0440\u043d\u0430 \u041c\u0430\u043a\u0435\u0434\u043e\u043d\u0438\u0458\u0430",
+        "Macedonia"
     ],
     "alt_spellings_rinvex": [
         "MK",
@@ -318,6 +319,14 @@
         ".mk"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0634\u0645\u0627\u0644 \u0645\u0642\u062f\u0648\u0646\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0634\u0645\u0627\u0644 \u0645\u0642\u062f\u0648\u0646\u064a\u0627"
+        },
+        "bre": {
+            "common": "Makedonia an Norzh",
+            "official": "Republik Makedonia an Norzh"
+        },
         "ces": {
             "common": "Severn\u00ed Makedonie",
             "official": "Republika Severn\u00ed Makedonie"
@@ -386,9 +395,17 @@
             "common": "Macedonia",
             "official": "Rep\u00fablica de Macedonia"
         },
+        "srp": {
+            "common": "Severna Makedonija",
+            "official": "Republika Severna Makedonija"
+        },
         "swe": {
             "common": "Nordmakedonien",
             "official": "Republiken Nordmakedonien"
+        },
+        "tur": {
+            "common": "Kuzey Makedonya",
+            "official": "Kuzey Makedonya Cumhuriyeti"
         },
         "urd": {
             "common": "\u0634\u0645\u0627\u0644\u06cc \u0645\u0642\u062f\u0648\u0646\u06cc\u06c1",

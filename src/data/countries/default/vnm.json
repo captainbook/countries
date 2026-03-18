@@ -298,6 +298,14 @@
         ".vn"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0641\u064a\u062a\u0646\u0627\u0645",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0641\u064a\u062a\u0646\u0627\u0645 \u0627\u0644\u0627\u0634\u062a\u0631\u0627\u0643\u064a\u0629"
+        },
+        "bre": {
+            "common": "Vi\u00eat Nam",
+            "official": "Republik Sokialour Vi\u00eat Nam"
+        },
         "ces": {
             "common": "Vietnam",
             "official": "Vietnamsk\u00e1 socialistick\u00e1 republika"
@@ -366,9 +374,17 @@
             "common": "Vietnam",
             "official": "Rep\u00fablica Socialista de Vietnam"
         },
+        "srp": {
+            "common": "Vijetnam",
+            "official": "Socijalisti\u010dka Republika Vijetnam"
+        },
         "swe": {
             "common": "Vietnam",
             "official": "Socialistiska republiken Vietnam"
+        },
+        "tur": {
+            "common": "Vietnam",
+            "official": "Vietnam Sosyalist Cumhuriyeti"
         },
         "urd": {
             "common": "\u0648\u06cc\u062a\u0646\u0627\u0645",

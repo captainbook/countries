@@ -300,6 +300,14 @@
         ".py"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0628\u0627\u0631\u0627\u063a\u0648\u0627\u064a",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0627\u0631\u0627\u063a\u0648\u0627\u064a"
+        },
+        "bre": {
+            "common": "Paraguay",
+            "official": "Republik Paraguay"
+        },
         "ces": {
             "common": "Paraguay",
             "official": "Paraguaysk\u00e1 republika"
@@ -368,9 +376,17 @@
             "common": "Paraguay",
             "official": "Rep\u00fablica de Paraguay"
         },
+        "srp": {
+            "common": "Paragvaj",
+            "official": "Republika Paragvaj"
+        },
         "swe": {
             "common": "Paraguay",
             "official": "Republiken Paraguay"
+        },
+        "tur": {
+            "common": "Paraguay",
+            "official": "Paraguay Cumhuriyeti"
         },
         "urd": {
             "common": "\u067e\u06cc\u0631\u0627\u06af\u0648\u0626\u06d2",

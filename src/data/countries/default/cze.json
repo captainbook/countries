@@ -323,6 +323,14 @@
         ".cz"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u062a\u0634\u064a\u0643",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u062a\u0634\u064a\u0643"
+        },
+        "bre": {
+            "common": "Tchekia",
+            "official": "Republik Tchek"
+        },
         "ces": {
             "common": "\u010cesko",
             "official": "\u010cesk\u00e1 republika"
@@ -395,9 +403,17 @@
             "common": "Rep\u00fablica Checa",
             "official": "Rep\u00fablica Checa"
         },
+        "srp": {
+            "common": "\u010ce\u0161ka",
+            "official": "\u010ce\u0161ka Republika"
+        },
         "swe": {
             "common": "Tjeckien",
             "official": "Republiken Tjeckien"
+        },
+        "tur": {
+            "common": "\u00e7ekya",
+            "official": "\u00e7ek Cumhuriyeti"
         },
         "urd": {
             "common": "\u0686\u064a\u06a9",

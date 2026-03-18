@@ -238,8 +238,8 @@
         "common": "Somalia",
         "native": {
             "ara": {
-                "common": "\u0627\u0644\u0635\u0648\u0645\u0627\u0644\u200e\u200e",
-                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u0648\u0645\u0627\u0644\u200e\u200e"
+                "common": "\u0627\u0644\u0635\u0648\u0645\u0627\u0644",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u0648\u0645\u0627\u0644 \u0627\u0644\u0641\u064a\u062f\u0631\u0627\u0644\u064a\u0629"
             },
             "som": {
                 "common": "Soomaaliya",
@@ -271,6 +271,20 @@
     "name_nl": "Somali\u00eb",
     "name_pl": "Somalia",
     "name_pt": "Som\u00e1lia",
+    "name_rinvex": {
+        "common": "Somalia",
+        "native": {
+            "ara": {
+                "common": "\u0627\u0644\u0635\u0648\u0645\u0627\u0644\u200e\u200e",
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u0648\u0645\u0627\u0644\u200e\u200e"
+            },
+            "som": {
+                "common": "Soomaaliya",
+                "official": "Jamhuuriyadda Federaalka Soomaaliya"
+            }
+        },
+        "official": "Federal Republic of Somalia"
+    },
     "name_ru": "\u0421\u043e\u043c\u0430\u043b\u0438",
     "name_sort": "Somalia",
     "name_sv": "Somalia",
@@ -302,6 +316,14 @@
         ".so"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u0635\u0648\u0645\u0627\u0644",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u0648\u0645\u0627\u0644 \u0627\u0644\u0641\u064a\u062f\u0631\u0627\u0644\u064a\u0629"
+        },
+        "bre": {
+            "common": "Somalia",
+            "official": "Republik Kevreadel Somalia"
+        },
         "ces": {
             "common": "Som\u00e1lsko",
             "official": "Som\u00e1lsk\u00e1 demokratick\u00e1 republika"
@@ -370,9 +392,17 @@
             "common": "Somalia",
             "official": "Rep\u00fablica Federal de Somalia"
         },
+        "srp": {
+            "common": "Somalija",
+            "official": "Savezna Republika Somalija"
+        },
         "swe": {
             "common": "Somalia",
             "official": "F\u00f6rbundsrepubliken Somalia"
+        },
+        "tur": {
+            "common": "Somali",
+            "official": "Somali Federal Cumhuriyeti"
         },
         "urd": {
             "common": "\u0635\u0648\u0645\u0627\u0644\u06cc\u06c1",

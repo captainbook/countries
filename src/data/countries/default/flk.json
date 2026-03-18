@@ -294,6 +294,14 @@
             ".fk"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f",
+                "official": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f"
+            },
+            "bre": {
+                "common": "Inizi Malo\u00f9",
+                "official": "Inizi Malo\u00f9"
+            },
             "ces": {
                 "common": "Falklandy",
                 "official": "Falklandsk\u00e9 ostrovy"
@@ -327,8 +335,8 @@
                 "official": "Isole Falkland"
             },
             "jpn": {
-                "common": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\uff08\u30de\u30eb\u30d3\u30ca\u30b9\uff09\u8af8\u5cf6",
-                "official": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9"
+                "common": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\u8af8\u5cf6",
+                "official": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\uff08\u30de\u30eb\u30d3\u30ca\u30b9\uff09\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud3ec\ud074\ub79c\ub4dc \uc81c\ub3c4",
@@ -362,9 +370,17 @@
                 "common": "Islas Malvinas",
                 "official": "islas Malvinas"
             },
+            "srp": {
+                "common": "Folklandska ostrva",
+                "official": "Folklandska ostrva"
+            },
             "swe": {
                 "common": "Falklands\u00f6arna",
                 "official": "Falklands\u00f6arna"
+            },
+            "tur": {
+                "common": "Falkland (Malvina) Adalar\u0131",
+                "official": "Falkland (Malvina) Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u0641\u0627\u06a9\u0644\u06cc\u0646\u0688",
@@ -755,6 +771,14 @@
             ".fk"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f",
+                "official": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f"
+            },
+            "bre": {
+                "common": "Inizi Malo\u00f9",
+                "official": "Inizi Malo\u00f9"
+            },
             "ces": {
                 "common": "Falklandy",
                 "official": "Falklandsk\u00e9 ostrovy"
@@ -788,8 +812,8 @@
                 "official": "Isole Falkland"
             },
             "jpn": {
-                "common": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\uff08\u30de\u30eb\u30d3\u30ca\u30b9\uff09\u8af8\u5cf6",
-                "official": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9"
+                "common": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\u8af8\u5cf6",
+                "official": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\uff08\u30de\u30eb\u30d3\u30ca\u30b9\uff09\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud3ec\ud074\ub79c\ub4dc \uc81c\ub3c4",
@@ -823,9 +847,17 @@
                 "common": "Islas Malvinas",
                 "official": "islas Malvinas"
             },
+            "srp": {
+                "common": "Folklandska ostrva",
+                "official": "Folklandska ostrva"
+            },
             "swe": {
                 "common": "Falklands\u00f6arna",
                 "official": "Falklands\u00f6arna"
+            },
+            "tur": {
+                "common": "Falkland (Malvina) Adalar\u0131",
+                "official": "Falkland (Malvina) Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u0641\u0627\u06a9\u0644\u06cc\u0646\u0688",
@@ -934,6 +966,14 @@
         ".fk"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f",
+            "official": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f"
+        },
+        "bre": {
+            "common": "Inizi Malo\u00f9",
+            "official": "Inizi Malo\u00f9"
+        },
         "ces": {
             "common": "Falklandy",
             "official": "Falklandsk\u00e9 ostrovy"
@@ -1002,9 +1042,17 @@
             "common": "Islas Malvinas",
             "official": "islas Malvinas"
         },
+        "srp": {
+            "common": "Folklandska ostrva",
+            "official": "Folklandska ostrva"
+        },
         "swe": {
             "common": "Falklands\u00f6arna",
             "official": "Falklands\u00f6arna"
+        },
+        "tur": {
+            "common": "Falkland (Malvina) Adalar\u0131",
+            "official": "Falkland (Malvina) Adalar\u0131"
         },
         "urd": {
             "common": "\u062c\u0632\u0627\u0626\u0631 \u0641\u0627\u06a9\u0644\u06cc\u0646\u0688",
@@ -1251,6 +1299,14 @@
             ".fk"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f",
+                "official": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f"
+            },
+            "bre": {
+                "common": "Inizi Malo\u00f9",
+                "official": "Inizi Malo\u00f9"
+            },
             "ces": {
                 "common": "Falklandy",
                 "official": "Falklandsk\u00e9 ostrovy"
@@ -1284,8 +1340,8 @@
                 "official": "Isole Falkland"
             },
             "jpn": {
-                "common": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\uff08\u30de\u30eb\u30d3\u30ca\u30b9\uff09\u8af8\u5cf6",
-                "official": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9"
+                "common": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\u8af8\u5cf6",
+                "official": "\u30d5\u30a9\u30fc\u30af\u30e9\u30f3\u30c9\uff08\u30de\u30eb\u30d3\u30ca\u30b9\uff09\u8af8\u5cf6"
             },
             "kor": {
                 "common": "\ud3ec\ud074\ub79c\ub4dc \uc81c\ub3c4",
@@ -1319,9 +1375,17 @@
                 "common": "Islas Malvinas",
                 "official": "islas Malvinas"
             },
+            "srp": {
+                "common": "Folklandska ostrva",
+                "official": "Folklandska ostrva"
+            },
             "swe": {
                 "common": "Falklands\u00f6arna",
                 "official": "Falklands\u00f6arna"
+            },
+            "tur": {
+                "common": "Falkland (Malvina) Adalar\u0131",
+                "official": "Falkland (Malvina) Adalar\u0131"
             },
             "urd": {
                 "common": "\u062c\u0632\u0627\u0626\u0631 \u0641\u0627\u06a9\u0644\u06cc\u0646\u0688",

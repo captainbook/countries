@@ -308,6 +308,14 @@
         ".hr"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0643\u0631\u0648\u0627\u062a\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0631\u0648\u0627\u062a\u064a\u0627"
+        },
+        "bre": {
+            "common": "Kroatia",
+            "official": "Republik Kroatia"
+        },
         "ces": {
             "common": "Chorvatsko",
             "official": "Chorvatsk\u00e1 republika"
@@ -380,9 +388,17 @@
             "common": "Croacia",
             "official": "Rep\u00fablica de Croacia"
         },
+        "srp": {
+            "common": "Hrvatska",
+            "official": "Republika Hrvatska"
+        },
         "swe": {
             "common": "Kroatien",
             "official": "Republiken Kroatien"
+        },
+        "tur": {
+            "common": "H\u0131rvatistan",
+            "official": "H\u0131rvatistan Cumhuriyeti"
         },
         "urd": {
             "common": "\u06a9\u0631\u0648\u06cc\u0626\u0634\u0627",

@@ -303,6 +303,14 @@
         "\u0627\u0644\u062c\u0632\u0627\u0626\u0631."
     ],
     "translations": {
+        "ara": {
+            "common": "\u0627\u0644\u062c\u0632\u0627\u0626\u0631",
+            "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629 \u0627\u0644\u0634\u0639\u0628\u064a\u0629 \u0627\u0644\u062c\u0632\u0627\u0626\u0631\u064a\u0629"
+        },
+        "bre": {
+            "common": "Aljeria",
+            "official": "Republik Aljerian Demokratel ha Poblel"
+        },
         "ces": {
             "common": "Al\u017e\u00edrsko",
             "official": "Al\u017e\u00edrsk\u00e1 demokratick\u00e1 a lidov\u00e1 republika"
@@ -375,9 +383,17 @@
             "common": "Argelia",
             "official": "Rep\u00fablica Argelina Democr\u00e1tica y Popular"
         },
+        "srp": {
+            "common": "Al\u017eir",
+            "official": "Narodna Demokratska Republika Al\u017eir"
+        },
         "swe": {
             "common": "Algeriet",
             "official": "Demokratiska folkrepubliken Algeriet"
+        },
+        "tur": {
+            "common": "Cezayir",
+            "official": "Cezayir Demokratik Halk Cumhuriyeti"
         },
         "urd": {
             "common": "\u0627\u0644\u062c\u0632\u0627\u0626\u0631",

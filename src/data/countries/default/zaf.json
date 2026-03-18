@@ -353,6 +353,14 @@
         ".za"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0646\u0648\u0628 \u0623\u0641\u0631\u064a\u0642\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062c\u0646\u0648\u0628 \u0623\u0641\u0631\u064a\u0642\u064a\u0627"
+        },
+        "bre": {
+            "common": "Suafrika",
+            "official": "Republik Suafrika"
+        },
         "ces": {
             "common": "Jihoafrick\u00e1 republika",
             "official": "Jihoafrick\u00e1 republika"
@@ -421,9 +429,17 @@
             "common": "Rep\u00fablica de Sud\u00e1frica",
             "official": "Rep\u00fablica de Sud\u00e1frica"
         },
+        "srp": {
+            "common": "Ju\u017enoafri\u010dka Republika",
+            "official": "Republika Ju\u017ena Afrika"
+        },
         "swe": {
             "common": "Sydafrika",
             "official": "Republiken Sydafrika"
+        },
+        "tur": {
+            "common": "G\u00fcney Afrika",
+            "official": "G\u00fcney Afrika Cumhuriyeti"
         },
         "urd": {
             "common": "\u062c\u0646\u0648\u0628\u06cc \u0627\u0641\u0631\u06cc\u0642\u0627",

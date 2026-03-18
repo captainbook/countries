@@ -294,6 +294,14 @@
             ".gi"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642",
+                "official": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642"
+            },
+            "bre": {
+                "common": "Jibraltar",
+                "official": "Jibraltar"
+            },
             "ces": {
                 "common": "Gibraltar",
                 "official": "Gibraltar"
@@ -362,9 +370,17 @@
                 "common": "Gibraltar",
                 "official": "Gibraltar"
             },
+            "srp": {
+                "common": "Gibraltar",
+                "official": "Gibraltar"
+            },
             "swe": {
                 "common": "Gibraltar",
                 "official": "Gibraltar"
+            },
+            "tur": {
+                "common": "Cebelitar\u0131k",
+                "official": "Cebelitar\u0131k"
             },
             "urd": {
                 "common": "\u062c\u0628\u0644 \u0627\u0644\u0637\u0627\u0631\u0642",
@@ -757,6 +773,14 @@
             ".gi"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642",
+                "official": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642"
+            },
+            "bre": {
+                "common": "Jibraltar",
+                "official": "Jibraltar"
+            },
             "ces": {
                 "common": "Gibraltar",
                 "official": "Gibraltar"
@@ -825,9 +849,17 @@
                 "common": "Gibraltar",
                 "official": "Gibraltar"
             },
+            "srp": {
+                "common": "Gibraltar",
+                "official": "Gibraltar"
+            },
             "swe": {
                 "common": "Gibraltar",
                 "official": "Gibraltar"
+            },
+            "tur": {
+                "common": "Cebelitar\u0131k",
+                "official": "Cebelitar\u0131k"
             },
             "urd": {
                 "common": "\u062c\u0628\u0644 \u0627\u0644\u0637\u0627\u0631\u0642",
@@ -936,6 +968,14 @@
         ".gi"
     ],
     "translations": {
+        "ara": {
+            "common": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642",
+            "official": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642"
+        },
+        "bre": {
+            "common": "Jibraltar",
+            "official": "Jibraltar"
+        },
         "ces": {
             "common": "Gibraltar",
             "official": "Gibraltar"
@@ -1004,9 +1044,17 @@
             "common": "Gibraltar",
             "official": "Gibraltar"
         },
+        "srp": {
+            "common": "Gibraltar",
+            "official": "Gibraltar"
+        },
         "swe": {
             "common": "Gibraltar",
             "official": "Gibraltar"
+        },
+        "tur": {
+            "common": "Cebelitar\u0131k",
+            "official": "Cebelitar\u0131k"
         },
         "urd": {
             "common": "\u062c\u0628\u0644 \u0627\u0644\u0637\u0627\u0631\u0642",
@@ -1253,6 +1301,14 @@
             ".gi"
         ],
         "translations": {
+            "ara": {
+                "common": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642",
+                "official": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642"
+            },
+            "bre": {
+                "common": "Jibraltar",
+                "official": "Jibraltar"
+            },
             "ces": {
                 "common": "Gibraltar",
                 "official": "Gibraltar"
@@ -1321,9 +1377,17 @@
                 "common": "Gibraltar",
                 "official": "Gibraltar"
             },
+            "srp": {
+                "common": "Gibraltar",
+                "official": "Gibraltar"
+            },
             "swe": {
                 "common": "Gibraltar",
                 "official": "Gibraltar"
+            },
+            "tur": {
+                "common": "Cebelitar\u0131k",
+                "official": "Cebelitar\u0131k"
             },
             "urd": {
                 "common": "\u062c\u0628\u0644 \u0627\u0644\u0637\u0627\u0631\u0642",

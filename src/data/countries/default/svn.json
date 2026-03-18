@@ -304,6 +304,14 @@
         ".si"
     ],
     "translations": {
+        "ara": {
+            "common": "\u0633\u0644\u0648\u0641\u064a\u0646\u064a\u0627",
+            "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0644\u0648\u0641\u064a\u0646\u064a\u0627"
+        },
+        "bre": {
+            "common": "Slovenia",
+            "official": "Republik Slovenia"
+        },
         "ces": {
             "common": "Slovinsko",
             "official": "Slovinsk\u00e1 republika"
@@ -372,9 +380,17 @@
             "common": "Eslovenia",
             "official": "Rep\u00fablica de Eslovenia"
         },
+        "srp": {
+            "common": "Slovenija",
+            "official": "Republika Slovenija"
+        },
         "swe": {
             "common": "Slovenien",
             "official": "Republiken Slovenien"
+        },
+        "tur": {
+            "common": "Slovenya",
+            "official": "Slovenya Cumhuriyeti"
         },
         "urd": {
             "common": "\u0633\u0644\u0648\u0648\u06cc\u0646\u06cc\u0627",
